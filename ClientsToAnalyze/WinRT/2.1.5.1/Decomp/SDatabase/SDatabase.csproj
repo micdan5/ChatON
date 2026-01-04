@@ -2,7 +2,7 @@
   <PropertyGroup>
     <AssemblyName>SDatabase</AssemblyName>
     <GenerateAssemblyInfo>False</GenerateAssemblyInfo>
-    <TargetFramework>netcore45</TargetFramework>
+    <TargetFramework>net48</TargetFramework>
   </PropertyGroup>
   <PropertyGroup>
     <LangVersion>12.0</LangVersion>
@@ -22,5 +22,6 @@
     <Reference Include="System.Linq" />
     <Reference Include="System.Text.Encoding.Extensions" />
     <Reference Include="System.Text.Encoding" />
+    <Reference Include="mscorlib" />
   </ItemGroup>
 </Project>
