@@ -1,0 +1,126 @@
+@page
+@model RegisterModel
+@{
+    ViewData["Title"] = "Error";
+    Layout = null;
+}
+
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+		<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en" class="wrap wrapNcom">
+<head>
+
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+<meta name="autocomplete" content="off">
+<meta name="Description" content="Samsung account"/>
+<meta http-equiv="X-UA-Compatible" content="IE=edge"/>
+<meta name="ROBOTS" content="NOINDEX,NOFOLLOW">
+<title>Samsung Account</title>
+<link rel="stylesheet" href="/css/style.css" type="text/css"/>
+<link rel="stylesheet" href="/css/sign.css" type="text/css"/>
+<link rel="stylesheet" type="text/css" href="/js/fancybox/jquery.fancybox-1.3.4.css"/>
+<script language="javascript" type="text/javascript" src="/js/IDMCommonUtils.min.js"></script>
+<script language="javascript" type="text/javascript" src="/js/fancybox/jquery.fancybox-1.3.4.pack.js" charset="utf-8"></script>
+
+
+		<script language="javascript" type="text/javascript" src="/js/jquery.poshytip-1.2.js"></script>
+	
+<link href="/3.5.1575567/css_gz/webui.css" rel="stylesheet" type="text/css">
+<link rel="stylesheet" type="text/css" href="/css/tip-yellowsimple.css"/>
+
+<script type="text/javascript">
+//<![CDATA[
+var staticCssLocaleURL    = "/";
+var staticImagesLocaleURL = "/";
+var staticJsLocaleURL     = "/";
+
+//]]>    
+</script>
+
+</head>
+
+<body class="wrap wrapNcom">
+
+<div class="contents loginArea">
+  <div class="signSec">
+    <div class="rBoxTop"></div>
+
+    <div class="rBoxMid">
+      <div class="rBoxInner">
+        <p class="signMsg">
+          Create a new ChatON Account
+        </p>
+
+        <form method="post" class="signForm">
+
+          <div class="formSet">
+            <label for="userId">Email address</label><br />
+            <input id="userId" style="width: 100%;" name="userId" type="text" value="" />
+          </div>
+
+          <div class="formSet">
+            <label for="username">Username</label><br />
+            <input id="username" style="width: 100%;" name="username" type="text" value="" />
+          </div>
+
+          <div class="formSet">
+            <label for="password">Password</label><br />
+            <input id="password" style="width: 100%;" name="password" type="password" value="" />
+          </div>
+
+          <div class="keeping">
+            <input id="remember" name="remember" type="checkbox" />
+            <label for="remember">Keep me signed in</label>
+          </div>
+
+          <div class="nextStep">
+            <p>
+              <a href="/ForgotPassword">Forgot password?</a>
+            </p>
+          </div>
+
+        <style>
+        .loginArea .signSec {
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            box-sizing: border-box;
+            box-shadow: 1px 2px 5px;
+        }
+        .contents {
+            text-align: left;
+        }
+
+        .contents .signSec {
+            float: none;
+            /*width: 440px; */
+            margin: 0 auto;
+            display: block;
+        }
+
+        </style>
+          <div class="btnCreateAcc">
+          <input class="btnLogin" type="submit" value="Sign Up" style="width: 100%;">
+            <!-- <button class="btnLogin" type="submit" style="width: 100%;"><span>Sign In</span></button> -->
+          </div>
+            @if (!string.IsNullOrEmpty(Model.ErrorMessage))
+            {
+            <div class="iCheckErr iCheck" style="display: block; margin-bottom: 10px;">
+              <p class="infoErr">@Model.ErrorMessage</p>
+            </div>
+            }
+        </form>
+      </div>
+    </div>
+
+    <div class="forget">
+      <p class="infoMsg">
+        Already have an account? <a href="/Login">Sign in</a>
+      </p>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>

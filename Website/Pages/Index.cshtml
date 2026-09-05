@@ -1,0 +1,3363 @@
+﻿@{
+    Layout = null;
+}
+
+<head>
+	<title>ChatON | Samsung Content &amp; Services</title>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+<meta http-equiv="Content-Script-Type" content="text/javascript"/>
+<meta http-equiv="Content-Style-Type" content="text/css"/>
+
+
+	<meta http-equiv="X-UA-Compatible" content="IE=10"/>
+
+<meta http-equiv="application-name" content="chatonweb-p-3.5.1575567"/>
+<meta http-equiv="P3P" content="policyref='http://www.samsung.com/w3c/p3p.xml'"/>
+<meta http-equiv="Pragma" content="no-cache">
+<meta name="description" content="ChatON - Make your chat life more than just a chat. Chat across the platforms, chat across the world and chat creatively. ">
+<meta name="og:title" content="ChatON Messenger">
+<meta name="og:image" content="/1.5.3/fb_logo.jpg">
+<meta name="og:site_name" content="chaton.com">
+<meta name="og:description" content="ChatON - Make your chat life more than just a chat. Chat across the platforms, chat across the world and chat creatively. ">
+<meta name="p:domain_verify" content="20c16d8d1aa5fc300717dcf58ba50056"/>
+
+
+	<link href="/3.5.1575567/css_gz/webui.css" rel="stylesheet" type="text/css">
+	
+
+
+<script type="text/javascript">
+	/*중국 IDC 대응 Start*/
+	var iFrameDomain = window.location.href.match(/:\/\/(.[^/]+)/)[1];
+	iFrameDomain = iFrameDomain.substring(iFrameDomain.indexOf("samsungchaton"));
+	document.domain = iFrameDomain; 
+	//document.domain = "samsungchaton.com";
+	/*중국 IDC 대응 End*/
+	function $import(f) {
+		var r = "";
+		
+		document.write("<script type=\"text/javascript\" src=\"https://s0.chatoncdn.com/3.5.1575567/js_gz/"+f+r+"\"></s"+"cript>");
+	}
+	function $importcss(f) {
+		var r = "";
+		
+		document.write("<link href=\"https://s0.chatoncdn.com/3.5.1575567/css_gz/"+f+r+"\" rel=\"stylesheet\" type=\"text/css\">");
+	}
+</script>
+<script type="text/javascript" src="/3.5.1575567/js_gz/common.js"></script>
+<!--[if lt IE 9]>
+<script src="https://html5shiv.googlecode.com/svn/trunk/html5.js"></script>
+<![endif]-->
+
+<script type="text/javascript">
+	//not english
+	if("en" == "bg" || "en" == "cs" || "en" == "da" || "en" == "de" || "en" == "el" || "en" == "es" || "en" == "es-es" || "en" == "et" || "en" == "fi" || "en" == "fr" || "en" == "fr-ca" || "en" == "gd" || "en" == "hr" || "en" == "hu" || "en" == "in" || "en" == "it" || "en" == "kk" || "en" == "lt" || "en" == "lv" || "en" == "mk" || "en" == "ms" || "en" == "ni" || "en" == "nl" || "en" == "no" || "en" == "pl" || "en" == "pt" || "en" == "pt-br" || "en" == "ro" || "en" == "ru" || "en" == "sr" || "en" == "sk" || "en" == "sl" || "en" == "sv" || "en" == "tr" || "en" == "uk" || "en" == "uz" || "en" == "vi" ){
+		document.write("<link href=\"https://s0.chatoncdn.com/3.5.1575567/css_gz/lang/lang_noen.css\" rel=\"stylesheet\" type=\"text/css\">");
+	} else if("en" == "kr" || "en" == "ko"){
+		document.write("<link href=\"https://s0.chatoncdn.com/3.5.1575567/css_gz/lang/lang_ko.css\" rel=\"stylesheet\" type=\"text/css\">");
+	} else if("en" == "zh" || "en" == "zh-cn" || "en" == "zh-tw"){
+		document.write("<link href=\"https://s0.chatoncdn.com/3.5.1575567/css_gz/lang/lang_zh-cn.css\" rel=\"stylesheet\" type=\"text/css\">");
+	} else if("en" == "ar" || "en" == 'iw' || "en" == 'fa'){
+		document.write("<link href=\"https://s0.chatoncdn.com/3.5.1575567/css_gz/lang/lang_ar.css\" rel=\"stylesheet\" type=\"text/css\">");
+	} else if("en" == "iw") {
+		document.write("<link href=\"https://s0.chatoncdn.com/3.5.1575567/css_gz/lang/lang_iw.css\" rel=\"stylesheet\" type=\"text/css\">");
+	}
+	if("" == "ar_ae" || "" == "en_gb" || "" == "en_us" || "" == "he" || "" == "ja" || "" == "th"){
+		document.write("<link href=\"https://s0.chatoncdn.com/3.5.1575567/css_gz/lang/lang_.css\" rel=\"stylesheet\" type=\"text/css\">");
+	}
+	var chatonUrl = '/';
+	var isadmin = ("" == "true") ? true : false; 
+	var isIE7 = false;
+	var isIE8 = false;
+	var isIE8compat = false;
+	var isIE9 = false;
+	var isChrome = false;
+	var isSafari = false;
+	var ismozilla = false;
+	var isIE = false;
+	var isHTML5 = true;
+	var browserVersion = $.browser.version.substring(0,2);
+	browserVersion = parseInt(browserVersion);
+	if ($.browser.msie ){isIE = true;}
+	if ($.browser.msie && browserVersion == "7" && (document.documentMode == undefined || document.documentMode == null || document.documentMode == "7" )) {
+		isIE7 = true;	
+	}else if ($.browser.msie && browserVersion == "7" && (document.documentMode == "8" || document.documentMode == "9" || document.documentMode == "10" || document.documentMode == "11" )) {
+		isIE8compat = true;	
+	} else if ( $.browser.msie && browserVersion == "8") {
+		isIE8 = true;
+	} else if ($.browser.msie && (browserVersion == "9" || browserVersion == "10" || browserVersion == "11")) {
+		isIE9 = true;
+	} else if(navigator.userAgent.indexOf("Chrome") > -1 ){
+		isChrome = true;
+	} else if(navigator.userAgent.indexOf("Safari") > -1 ){
+		isSafari = true;
+	} else if($.browser.mozilla){
+		ismozilla = true;
+	}
+	if($.browser.msie && browserVersion <= 9 && browserVersion > 1){
+		isHTML5 = false;
+	}
+	var supportBrower = true;
+	if(isChrome || isSafari || $.browser.msie ){
+		if($.browser.msie){
+			if(browserVersion == "6"  && (document.documentMode == undefined || document.documentMode == null)){
+				supportBrower = false;
+			}
+		}
+		if(isChrome){
+			 if(navigator.userAgent.indexOf("OPR") > -1){
+					supportBrower = false;
+			 }
+		}
+	}
+	
+	
+
+	
+	/*
+	.msie : IE 브라우져
+	.mozilla : 파폭, 카미노, 넷스케이프
+	.safari : 사파리
+	.opera : 오페라
+	.version : 브라우져별 버젼정보 
+	*/
+	// isIE6, opera
+/*	var supportBrower = true;
+	if ($.browser.msie && $.browser.version.substring(0,1) == "6" && (document.documentMode == undefined || document.documentMode == null)) {
+		supportBrower = false;	
+	} else if ($.browser.opera){
+		supportBrower = false;
+	} else if(navigator.userAgent.indexOf("OPR") > -1){
+		supportBrower = false;
+	}
+*/
+	if (!supportBrower) {
+		$(window.location).attr('href', chatonUrl+'/no_support.html');
+	}
+	document.write("<script type=\"text/javascript\" src=\"js/plupload2/plupload.full.min.js?r=20140214\"><\/script>");
+	
+	function getGnbSource(CHATON_HEADER, lang, common_lang) {
+		var GNBurl = "/js/ncomui/"+lang+"/ncomui.js";
+		var cssurl = "/css/ncom/ncomui.css";
+		
+		var cnsURL = "@Context.Request.Host.Value";
+		if(null == cnsURL || "" == cnsURL) cnsURL = "@Context.Request.Host.Value";
+			
+		if(CHATON_HEADER.alert){//알리미
+			GNBurl = "/js/ncomui/"+lang+"/ncomui.js";
+			cssurl = "/css/ncom/ncomui_alert.css";
+		} else {
+			if(CHATON_HEADER.beta) {//beta.web
+				var sCssFile = "US" != "AU" ? "ncomui-1.5.0.css" : "ncomui.css";
+				GNBurl = window.location.protocol+"//"+ cnsURL +"/static/ncomui/"+common_lang+"/ncomui.js";
+				cssurl = window.location.protocol+"//"+ cnsURL +"/static/ncomui/css/" + sCssFile;
+			}
+		}
+		//document.write("<link href=\""+cssurl+"\" rel=\"stylesheet\" type=\"text/css\">");
+		document.write("<script type='text/javascript' src='" + GNBurl + "'><\/script>");
+	}
+
+	function cnsHeaderInit(_common_country, _common_lang, _full_browser, _common_email, serviceID,  c_code) {
+		//$.cookie('_common_country', _common_country);
+		//$.cookie('_common_lang' ,_common_lang);
+		//$.cookie('_full_browser', _full_browser);
+		
+		setCookie('_common_country', _common_country, 0);
+		setCookie('_common_lang' ,_common_lang, 0);
+		setCookie('_full_browser', _full_browser, 0);
+		
+		
+		
+		if(null != "" && "" != "") setCookie('check_save_email', "");
+		
+	
+		ncomui.initialize( {
+			service : "chaton",
+			serviceId : serviceID,
+			email : _common_email,
+			userName: accountName, 
+			country : c_code,
+			eventListener : function(evt) {
+				if(evt.type == ncomui.event.type.COUNTRY_CLICKED_EVENT) {
+					document.location = "/"+ncomui.getCountry().toLowerCase()+"/selectcountry";
+				}
+				else if(evt.type == ncomui.event.type.SIGN_OUT_CLICKED_EVENT) {
+					if(typeof(_cLogin.memberLogout) != 'undefined') _cLogin.memberLogout();
+				}
+				else if(evt.type == ncomui.event.type.ACCOUNT_CLICKED_EVENT){
+					if(typeof(_cLogin.accountmodify) != 'undefined') _cLogin.accountmodify();
+					
+				}else if(evt.type == ncomui.event.type.SIGN_IN_CLICKED_EVENT) {
+					if(typeof(_cLogin.movetosignin) != 'undefined') _cLogin.movetosignin();
+				}
+			}
+		});
+	}
+	</script>
+	<script type="text/javascript" src="/3.5.1575567/js_gz/index.js"></script>
+	<!-- link rel="stylesheet" href="https://www.samsung.com/global/business/semiconductor/css/samsung.css" type="text/css" media="all" 2013.01.07 / -->
+	<script type="text/javascript">
+		//_wm.autoOpenChatRoom에서 사용 - START
+		var chatonweb_hmenu = ""; 
+		var chatonweb_sid = '';				
+		var chatonweb_smenu = '';  
+		var chatonweb_bid = '';		   
+		var chatonweb_isgroup = '';
+		//_wm.autoOpenChatRoom에서 사용 - END
+		
+		var loginCountry = "US"; 
+		var loginLang = 'en';
+		var focusback = null;
+		
+		
+		var CHATON_HEADER = checkHeader(chatonweb_hmenu, '1');
+		if("" == "" || "1" == "") {
+			getGnbSource(CHATON_HEADER, "en", "en_gb");
+		
+			$(document).ready( function(){	
+				if(CHATON_HEADER.beta && !CHATON_HEADER.alert) cnsHeaderInit('', '', '', _common_email, 'zz25ld4511',  'US');
+			});
+		}
+
+		function _indexPage() {
+			var queryString = ("" != window.location.search.substring(1))?"?" + window.location.search.substring(1):"";
+			document.location = "/" + queryString;
+		};
+	</script>
+	
+	
+<script type="text/javascript">
+var _modeblock ="N";
+var Lcode = "US";
+var _common_email = "";
+var accountName = "";
+var silidePlayBtnText1 = "play";
+var silidePlayBtnText2 = "stop";
+if("en" == "ko"){
+	silidePlayBtnText1 = "주요기능안내 재생";
+	silidePlayBtnText2 = "주요기능안내 정지";
+}
+$(document).ready( function(){
+	if(_modeblock == "Y"){
+		singAlert();
+	}	
+	$("#NoticeMoreBtn").attr("href",$(".ncomui-news a").attr("href"));
+	$("#qmenu").find("a").each(function(){
+		$(this).on("focus focusin mousedown focusout",function(e){
+			e = e || window.event;
+			if(e.type == "focus" || e.type == "focusin" || e.type == "mousedown" || e.type == "focusin" || e.type == "focusin"){
+				$(this).siblings("a").removeClass("on");
+				$(this).addClass("on");							
+			}else if(e.type == "focusout"){
+				$(this).removeClass("on");
+			}
+		});
+	});
+	if(CHATON_HEADER.beta && CHATON_HEADER.alert != true){
+		$(".wrap").addClass("wrapNcom");		
+	}
+	//popuplayer 라운딩
+	$( "<span class='hLT'></span>", {
+		}).appendTo(".popupLayer .head ");	
+	$( "<div class='popupBottom'><span class='bLT'></span></div>", {
+		}).appendTo(".popupLayer");	
+	
+	//탭메뉴 첫,끝 구분
+	var tabMenu = $('.tabMenu');
+	tabMenu.find('ul>li:first-child').addClass("first");	
+	tabMenu.find('ul>li:last-child').addClass("last");	
+	//SupportTab
+	$(".tabMenu li a").bind('click', function(){
+		$(".tabMenu li").removeClass("on");
+		$(this).parent().addClass("on");
+	});
+	$(".tabMenu li.contact a").bind('click', function(){
+		$(".ctnSupport").hide();	
+		$(".sendContact").show();	
+	});
+	$(".tabMenu li.faq a").bind('click', function(){
+		$(".ctnSupport").hide();	
+		$(".ctnFaq").show();	
+	});	
+	$('.faqList .hTit').click(function(){
+		// 토글용
+		$(this).parents('li').toggleClass("on");	
+	});	
+	
+	
+	// input:text 포커싱 테두리
+	$(".inputTextWrap .inputText").live("focus", function(){
+		$(this).parent().addClass("inputTextWrapFocus");
+		$(this).addClass("inputTextFocus");
+	});
+	$(".inputTextWrap .inputText").live("blur", function(){
+		$(this).parent().removeClass("inputTextWrapFocus");
+		$(this).removeClass("inputTextFocus");
+	});
+				
+	 // Textarea 포커싱테두리
+	$(".inputTextArea .textArea").live("focus", function(){
+		$(this).parent().addClass("inputTextAreaFocus");
+		$(this).addClass("textAreaFocus");
+	});
+	$(".inputTextArea .textArea").live("blur", function(){
+		$(this).parent().removeClass("inputTextAreaFocus");
+	});
+
+	$(".btn_area").find("a").mouseover(function(){
+		$(this).css("background-position","0 -42px");
+	});
+	$(".btn_area").find("a").mouseout(function(){
+		$(this).css("background-position","0 0");
+	});
+	$(".video1").click(function(){
+		$(".mdScreen").show();
+		var video_pop1url = "http://www.youtube.com/embed/THr1yCsILus?version=&hd=1&autoplay=1&vq=hd720";
+		video_pop1url = video_pop1url.replace(/https?:/i, window.location.protocol);
+		
+		/*
+		if("en" == "zh-cn" ){
+			//video_pop1url = "https://web.archive.org/web/20141213215452/http://player.youku.com/embed/XNTE0NjE2Mzg0";
+		}else if("en" == "ko"){
+			video_pop1url = "https://web.archive.org/web/20141213215452/https://www.youtube.com/embed/7xoXl48f21M?version=&hd=1&autoplay=1&vq=hd720";
+		}
+		*/
+		$(".video_pop2").css("display","none").find("iframe").attr("src","");
+		$(".video_pop3").css("display","none").find("iframe").attr("src","");
+		$(".video_pop1").find("iframe").attr("src",video_pop1url);
+		$(".video_pop1").css({"margin":"-233px 0 0 -292px"}).fadeIn("fast").find(".btn_close").focus();
+		tabindexReturnmain();				
+	});
+	$(".video2").click(function(){
+		$(".mdScreen").show();
+		var video_pop2url = "http://www.youtube.com/embed/7xoXl48f21M?version=&hd=1&autoplay=1&vq=hd720";
+		video_pop2url = video_pop2url.replace(/https?:/i, window.location.protocol);
+		/*
+		if("en" == "zh-cn" ){
+			video_pop2url = "https://web.archive.org/web/20141213215452/https://www.youtube.com/embed/O_EozoWWeh0?version=&hd=1&autoplay=1&vq=hd720";
+		}else if("en" == "ko"){
+			video_pop2url = "https://web.archive.org/web/20141213215452/https://www.youtube.com/embed/O_EozoWWeh0?version=&hd=1&autoplay=1&vq=hd720";
+		}
+		*/
+		$(".video_pop1").css("display","none").find("iframe").attr("src","");
+		$(".video_pop3").css("display","none").find("iframe").attr("src","");
+		$(".video_pop2").find("iframe").attr("src",video_pop2url);
+		$(".video_pop2").css({"margin":"-233px 0 0 -292px"}).fadeIn("fast").find(".btn_close").focus();	
+		tabindexReturnmain();		
+	});
+	$(".video3").click(function(){
+		$(".mdScreen").show();
+		var video_pop3url = "http://www.youtube.com/embed/O_EozoWWeh0?version=&hd=1&autoplay=1&vq=hd720";
+		video_pop3url = video_pop3url.replace(/https?:/i, window.location.protocol);
+		/*
+		if("en" == "ko"){
+			video_pop3url = "https://web.archive.org/web/20141213215452/https://www.youtube.com/embed/O_EozoWWeh0?version=&hd=1&autoplay=1&vq=hd720";
+		}		
+		*/	
+		$(".video_pop1").css("display","none").find("iframe").attr("src","");
+		$(".video_pop2").css("display","none").find("iframe").attr("src","");
+		$(".video_pop3").find("iframe").attr("src",video_pop3url);
+		$(".video_pop3").css({"margin":"-312px 0 0 -407px"}).fadeIn("fast").find(".btn_close").focus();	
+		tabindexReturnmain();		
+	});
+	/*
+	$("#videoMoreBtn").click(function(){
+		$(".mdScreen").show();
+		$("#videoMore").css({"left":($("body").width() - 660)/2 +"px","top":($("body").height() - 687)/2 +"px"}).fadeIn("fast").draggable("enable").draggable({containment:"body",handle:'header.head'})
+		.find(".btn_close").focus();
+	});
+	*/
+	$("#btnClosevideoMore").click(function(){
+		$(".mdScreen").hide();
+		$("#videoMore").fadeOut("fast");
+		$("#videoMoreBtn").focus();
+	});	
+	var focusEl = null;
+	$("#PressVideo .marketing3_ul li a").each(function(){
+		$(this).on("click",function(){
+			focusEl = $(this);
+			$(".mdScreen").show();
+			if($(this).attr("id") == "castwayLink"){
+				var video_pop3url = "https://web.archive.org/web/20141213215452/https://web.samsungchaton.com/chataway/";
+				if("en" == "ko"){
+					video_pop3url = "https://web.archive.org/web/20141213215452/http://dev.chataway.datz.co.kr/";
+				}			
+				$(".video_pop3").find("iframe").attr("src",video_pop3url);
+				$(".video_pop3").css({"margin":"-312px 0 0 -407px"}).fadeIn("fast").find(".btn_close").focus();		
+				return false;		
+			}
+			var videoSrc = $(this).attr("href");
+			var movieTit = $(this).find(".movieTit").html().replace("<br>"," ")
+			$("#video_mode_ifr").attr("src",videoSrc);
+			$("#video_mode_ifr").attr("title",movieTit+" movie");
+			$("#video_mode_play").css({"margin":"-233px 0 0 -292px"}).fadeIn("fast")
+			.find(".video_popup_head h4").html(movieTit).end()
+			.find(".btn_close").focus();
+			tabindexReturnmain();	
+			return false;			
+		});
+		$(".video_area ul li img")
+	});
+	$(".video_pop1 .btn_close").click(function(){
+		$(".mdScreen").hide();
+		$(".video_pop1").fadeOut("fast");
+		$(".video_pop1 iframe").attr("src",""); //20121024 수정
+		$(".video1").focus();
+		tabindexReturnmain();	
+
+	});
+	$("#video_mode_play .btn_close").click(function(){
+		$(".mdScreen").hide();
+		$("#video_mode_play").fadeOut("fast");
+		$("#video_mode_ifr").attr("src","");//20121024 수정
+		//$("#btnClosevideoMore").focus();
+		if(focusEl != null){
+			focusEl.focus();
+			focusEl = null;
+		}
+		tabindexReturnmain();	
+	});
+
+	$(".video_pop3 .btn_close").click(function(){
+		$(".mdScreen").hide();
+		$(".video_pop3").fadeOut("fast");
+		$(".video_pop3 iframe").attr("src","");//20121024 수정
+		$(".video3").focus();
+		tabindexReturnmain();	
+	});
+	$(".video_pop2 .btn_close").click(function(){
+		$(".mdScreen").hide();
+		$(".video_pop2").fadeOut("fast");
+		$(".video_pop2 iframe").attr("src","");//20121024 수정
+		$(".video2").focus();
+		tabindexReturnmain();	
+	});	
+	$("#GuideMoreBtn").click(function(){		
+		$(".indexContents > .contents").hide();
+		$("#UserGuide").show();
+		/*		
+		$('#Userslides').slides({
+			preload: true,
+			play: 5000,
+			pause: 2500,
+			hoverPause: true,
+			prependPagination:true,
+			Newpage:"1"
+		});				
+		*/
+	});
+	$("#videoMoreBtn").click(function(){
+		$(".indexContents > .contents").hide();
+		$("#PressVideo").show();
+		if("en" == "ko"){
+			$("#PressVideo ul li:gt(9)").hide();
+		}
+	});
+	$("#appMoreBtn").click(function(){
+		$(".indexContents > .contents").hide();
+		$("#AppDown").show();			
+	});
+	$(".liveBtn").click(function(){
+		$(".indexContents > .contents").hide();
+		$("#LivePartners").show();	
+		if("en" != "ko" ){
+			$("#LivePartners").find(".global").hide();
+		}else{
+			$("#LivePartners").find(".korea").hide();
+		}
+	});
+	$("#NoticeMoreBtn").click(function(){
+		//$(".indexContents > .contents").hide();
+		document.location = $(".ncomui-news a").attr("href");
+		//$(".ncomui-news a").click();			
+	});
+	$("a[id^='keyFeature0']").live("click",function(){
+		var knum = $(this).attr("id").split("keyFeature0")[1]
+		if(knum == 6){
+			
+		}else{
+			$(".indexContents > .contents").hide();
+			$("#KeyFeature").show();	
+			if(knum > 1){
+				var offsetT = $("#KeyFeature"+knum).offset();
+				$(window).scrollTop(offsetT.top);			
+			}
+		}
+	});	
+	
+	if(CHATON_HEADER.beta && !CHATON_HEADER.alert) {	//beta.web
+			COMM.getNoticeListLocal('US',
+				function(notidata){
+						if(notidata==null){
+							$("#notice_0").find("a").html(DATA.langString("marketing.nonotice"));
+							$("#notice_0").addClass("point");
+						} else {
+							for(var i in notidata) {
+								$("#notice_"+i).find("a").html(notidata[i].noticeSubject);
+								$("#notice_"+i).find("a").attr("href","http://"+notidata[i].noticeDetailUrl);
+								//$("#notice_"+i).find("a").attr("target","_blank");
+								$("#notice_"+i).addClass("point").show();
+							}	
+						}
+				});	
+			document.title  = DATA.langString("home.chaton")+" | "+DATA.langString("common.browsertitle");
+	} else { //알리미와 그 외
+		getNoticeListindex(loginLang+"_"+loginCountry);
+	}
+	
+	setTimeout(function() {
+		var precaches = ["https://web.archive.org/web/20141213215452/https://s0.chatoncdn.com/3.5.1575567/css_gz/main.css", "https://web.archive.org/web/20141213215452/https://s0.chatoncdn.com/3.5.1575567/js_gz/main3.js"];
+		while(precaches.length) {
+			var res = precaches.shift();
+			if($.browser.msie) {
+				new Image().src = res;
+			} else if($.browser.webkit) {
+				$('<link />')
+					.attr({'href': res,'rel':'prerender'})
+					.appendTo($('head'));
+			} else {
+				$("<object />")
+					.attr({'data': res,'width':'0','height':'0'})
+					.appendTo($('body'));
+			}
+			
+		}
+	}, 3000);
+	$("<span class='fr_LT'></span><span class='fr_RT'></span><span class='fr_LB'></span><span class='fr_RB'></span>").appendTo(".video_popup");
+	$("#userGuideContent").find("img").each(function(){
+		if("en" != "ko" ){
+			$(this)
+				.attr("src",$(this).attr("src").replace("kor","Eng"))
+				.attr("alt","");
+		}	
+	});
+	var float = "left";
+	if($("html").attr("dir") == 'rtl'){
+		float = "right";
+	}
+	$("#userGuideNav").add("#userGuideNav2").css(float,"167px");
+	$("#userGuideNav").find("a").each(function(){	
+		$(this).bind("click",function(){
+			var targetcon = $($(this).attr("href"));
+			var num = Number($(this).html()) - 1;
+			$("#userGuideNav").find("a").removeClass("on");
+			$("#userGuideNav2").find("a").removeClass("on");
+			$(this).addClass("on");
+			$("#userGuideNav2").find("a").eq(num).addClass("on");
+			if($("html").attr("dir") == 'rtl'){
+				$("#userGuideContent").stop().animate({"margin-right":-(704*num)},{duration:500,complete:function(){targetcon.focus();}});
+			}else{
+				$("#userGuideContent").stop().animate({"margin-left":-(704*num)},{duration:500,complete:function(){targetcon.focus();}});
+			}	
+			
+			return false;					
+		});
+	});
+	$("#userGuideNav2").find("a").each(function(){	
+		$(this).bind("click",function(){
+			var num = Number($(this).html()) - 1;
+			var targetcon = $($(this).attr("href"));
+			$("#userGuideNav").find("a").removeClass("on");
+			$("#userGuideNav2").find("a").removeClass("on");
+			$(this).addClass("on");
+			$("#userGuideNav").find("a").eq(num).addClass("on");
+			if($("html").attr("dir") == 'rtl'){
+				$("#userGuideContent").stop().animate({"margin-right":-(704*num)},{duration:500,complete:function(){targetcon.focus();}});
+			}else{
+				$("#userGuideContent").stop().animate({"margin-left":-(704*num)},{duration:500,complete:function(){targetcon.focus();}});
+			}
+			return false;
+		});
+	});	
+	$("h2.logo a").on("click",function(){
+		$("#AppDown").add($("#PressVideo")).add($("#UserGuide")).add($("#LivePartners")).add($("#KeyFeature")).hide();
+		$("#aboutChatOn").show();
+		
+	});
+	$(".Guide_area").find("ul").find("a").on("click",function(){		
+		$("#aboutChatOn").hide();
+		$("#UserGuide").show();
+		$("#userGuideNav").find("a").eq($(this).attr("num")).click();
+		return false;
+	});
+	var animateing = null;
+	$(".pagination").find("a").each(function(){
+		$(this).click(function(){			
+			if($(this).hasClass("current")){return false;}
+			if(animateing == "on"){return false;}
+			animateing = "on";
+			clearInterval(mainslide);			
+			var slides_content = $(".slides_control");
+			//var slides_contentLi = slides_content.find("li").length;
+			slides_content.stop();		
+			var nowindex =	slides_content.find("li").eq(0).attr("id").split("slides_contenet0")[1];
+			var indexnum = $(this).attr("href").split("slides_contenet0")[1];
+			var pagination = $(".pagination").find("li");
+			var forcount = indexnum - nowindex;
+			if(forcount < 0){forcount = forcount + slides_content.find("li").length;}
+			slides_content.animate({"left":(-755)*forcount +"px"},{duration:500,complete:function(){
+				for(var i=0; i < forcount; i++){
+					slides_content.find("li").eq(0).clone().appendTo(slides_content);
+					slides_content.find("li").eq(0).remove();
+				}
+				slides_content.css("left",0);	
+				var slides_index = slides_content.find("li").eq(0).attr("id").split("slides_contenet0")[1];
+				//if(slides_index == slides_contentLi){slides_index = 0}		
+				pagination.removeClass("current");
+				pagination.eq(slides_index-1).addClass("current");			
+				mainslidePlay();
+			}});
+			animateing = null;					
+			return false;
+		});
+	});
+	$("#silidePlayBtn")
+	.html("<img src='https://web.archive.org/web/20141213215452/https://i0.chatoncdn.com/2.0.0/blank.png' alt='"+ silidePlayBtnText2 +"'>")
+	.click(function(){
+		if($(this).hasClass("stop")){
+			mainslideStop();
+			$(this).removeClass("stop").addClass("play").html("<img src='https://web.archive.org/web/20141213215452/https://i0.chatoncdn.com/2.0.0/blank.png' alt='"+ silidePlayBtnText1 +"'>");			
+		}else{		
+			$(this).removeClass("play").addClass("stop").html("<img src='https://web.archive.org/web/20141213215452/https://i0.chatoncdn.com/2.0.0/blank.png' alt='"+ silidePlayBtnText2 +"'>");
+			mainslidePlay();
+		}		
+		return false;
+	});	
+	$(".slides_control").find(".next").live("click",function(){
+		if(animateing == "on"){return false;}
+		animateing = "on";		
+		clearInterval(mainslide);
+		var slides_content = $(".slides_control");
+		slides_content.stop();
+		var pagination = $(".pagination").find("li");
+		var slides_index = slides_content.find("li").eq(0).attr("id").split("slides_contenet0")[1];
+		slides_content.animate({"left":(-755) +"px"},{duration:500,complete:function(){
+			slides_content.find("li").eq(0).clone().appendTo(slides_content);
+			slides_content.css("left",0).find("li").eq(0).remove();
+			slides_content.find("li").find("a").attr("tabindex","-1");
+			slides_content.find("li").eq(0).find("a").attr("tabindex","0");						
+			if(slides_index == slides_content.find("li").length){slides_index = 0}			
+			pagination.removeClass("current");
+			pagination.eq(slides_index).addClass("current");		
+		}});	
+		animateing = null;	
+		mainslidePlay();
+	});
+	$(".slides_control").find(".prev").live("click",function(){
+		if(animateing == "on"){return false;}
+		animateing = "on";				
+		clearInterval(mainslide);
+		var slides_content = $(".slides_control");
+		slides_content.stop();
+		var pagination = $(".pagination").find("li");
+		slides_content.find("li").eq(4).clone().prependTo(slides_content);
+		slides_content.css("left",(-755)+"px").find("li").eq(5).remove();					
+		slides_content.animate({"left":0+"px"},{duration:500,complete:function(){
+			slides_content.find("li").find("a").attr("tabindex","-1");
+			slides_content.find("li").eq(0).find("a").attr("tabindex","0");	
+			var slides_index = slides_content.find("li").eq(0).attr("id").split("slides_contenet0")[1];	
+			slides_index--;
+			pagination.removeClass("current");
+			pagination.eq(slides_index).addClass("current");		
+		}});
+		animateing = null;			
+		mainslidePlay();
+	});	
+	mainslidePlay();
+	
+	//국가가 호주일 경우 처리
+	if ("US" == "AU"){
+		$(".content_Lwrap").addClass("aus");	
+	}
+	
+	//SMS 서비스 국가일 경우 배너이미지 변경
+	/*if ("US" == "KR" || "US" == "BR" || "US" == "DE"){
+		$(".slide_area #keyFeature04").hide();
+		$(".slide_area #keyFeature04.sms").show();
+	}*/
+	
+	$("a[currentprotocol='Y']").each(function(){
+		$(this).attr("href", ($(this).attr("href")).replace(/https?:/i, window.location.protocol));
+	});
+	
+});
+mainslide = null;
+function mainslidePlay(){
+	var slides_content = $(".slides_control");
+	var pagination = $(".pagination").find("li");
+	$("#silidePlayBtn").removeClass("play").addClass("stop").html("<img src='https://web.archive.org/web/20141213215452/https://i0.chatoncdn.com/2.0.0/blank.png' alt='"+silidePlayBtnText2+"'>");
+	clearInterval(mainslide);	
+	mainslide = setInterval(
+		function(){
+			var slides_index = slides_content.find("li").eq(0).attr("id").split("slides_contenet0")[1];
+			slides_content.animate({"left":(-755) +"px"},{duration:500,complete:function(){
+				slides_content.find("li").eq(0).clone().appendTo(slides_content);
+				slides_content.css("left",0).find("li").eq(0).remove();				
+				slides_content.find("li").find("a").attr("tabindex","-1");
+				slides_content.find("li").eq(0).find("a").attr("tabindex","0");
+				
+				pagination.removeClass("current");
+				if(slides_index == slides_content.find("li").length){slides_index = 0}
+				pagination.eq(slides_index).addClass("current");
+			}});
+		},5000);		
+}
+function mainslideStop(){
+	clearInterval(mainslide);
+}
+
+
+function bodyScroll(){
+	var popupLayer = $("[class^='popupLayer']:visible");
+	var popupLayerMin = $(".popupLayerMin:visible");
+	if((popupLayer.length - popupLayerMin.length) < 1 ){	
+		if($("#chatTabContents:visible").length > 0){
+			$("body").css("overflow","");
+		}else{
+			$("body").css("overflow","auto");	
+		}			
+		$(".mdScreen").hide();				
+	}else{
+		var de = document.documentElement;
+		var be = document.body;				
+		var wrapHeight = $(".wrap").height();
+		var scrollY = document.all ? (!de.scrollTop ? be.scrollTop : de.scrollTop) : (window.pageYOffset ? window.pageYOffset : window.scrollY);		
+		for(i=0;i < popupLayer.length ;i++){
+			if(popupLayer.eq(i).hasClass("popupLayerMin")){return false;}
+			var popupLayerHeigth = popupLayer.eq(i).height();	
+			var positionT = "fixed"
+			var pTop = ($(window).height() - popupLayerHeigth)/2;	
+
+			if($(window).height() < popupLayerHeigth){
+				pTop = scrollY;
+				positionT = "absolute";
+			}
+			if(wrapHeight - scrollY < popupLayerHeigth){
+				pTop = wrapHeight - popupLayerHeigth;
+				positionT = "absolute";	
+			}
+			if(positionT == "fixed"){
+				$("body").css("overflow","hidden");
+			}else{
+				if($("#chatTabContents:visible").length > 0){
+					$("body").css("overflow","");
+				}else{
+					$("body").css("overflow","auto");	
+				}				
+			}			
+			popupLayer.eq(i).css({"position":positionT,"top":pTop +"px"});	
+		}		
+	}
+}	
+
+var COMM = {
+		_preventCache: function(url){
+			if (url==undefined || url == null || url == "") return null;			
+			var __time = (new Date()).getTime();			
+			if(url.indexOf('?') >= 0){
+				url = url + '&r='+__time;
+			} else {
+				url = url + '?r='+__time;
+			}
+			return url;
+		},		
+		/*
+		 * json object를 query string 값으로 변환한다.
+		 * input arg = { key1 : 'value1', ... }
+		 * @@return Parameter String ( ex) url?key1=value1&key2=value2&...&keyn=valuen )
+		 */
+		getParamString : function(data) {
+			var retVal = '';
+			for (val in data){
+				if (retVal == '') { 
+					retVal = val + '=' + data[val];
+				} else { 
+					retVal = retVal + '&' + val + '=' + data[val];
+				}
+			}
+			return retVal;
+		},
+		localAPIAjax: function(url, param) {
+			if (url == undefined || url == null) {
+				return;
+			}			
+			param.url = COMM._preventCache(url);	
+			
+			if (param.type != 'POST'){
+				if (param.data != undefined && param.data != null){
+					if (param.url.indexOf('?')>-1){
+						param.url = param.url + '&' + COMM.getParamString(param.data);
+					} else {
+						param.url = param.url + '?' + COMM.getParamString(param.data);
+					}
+					param.data = '';
+				}
+			} else if (param.type == 'POST'){
+			}			
+			
+			var success = param.success;
+			var error = param.error;			
+			param.success = function(data){				
+				success(data);
+			},
+			param.error = function(response, status, request){
+				error(response, status, request);
+			};
+			$.ajax(param);
+		},
+		getNoticeListLocal: function(countryCode,callback) {
+			var param = {
+				type: 'GET',
+				//{"countryCode":''};
+				data: {"countryCode":countryCode},
+				success: function(data){
+	//					alert(data);
+					var fcallback = callback;
+					COMM._getNoticeListLocalS(data,fcallback);
+				},
+				error: function(response, status, request){
+					var fcallback = callback;
+					COMM._getNoticeListLocalE(response, status, request,fcallback);
+				}
+			};			
+			COMM.localAPIAjax('/notice.html',param);			
+		},
+		_getNoticeListLocalS: function(data,callback) {
+			//alert(data);
+			callback(data);
+		},
+		_getNoticeListLocalE: function(response, status, request,fcallback) {
+			fcallback(null);
+		}
+		
+};
+
+var DATA ={
+		formatString: function(arguments){
+			if (arguments.length == 0) return null;
+			
+			var formattedString = arguments[0] == undefined ? "" : arguments[0] ;
+			
+			if (arguments.length == 1) { return formattedString; }
+			
+			var formatterRegularExpression = new RegExp(/%[d|s]/g);
+			var formatterMatcher = formattedString.match(formatterRegularExpression);
+			if (formatterMatcher != null)
+			{
+				for (var k = 0 , m = formatterMatcher.length ; k < m; k++) {
+					var expression = formatterMatcher[k];				
+					formattedString = formattedString.replace(expression , arguments[k+1]);
+				}	
+			}		
+			return formattedString;
+		},
+		langString: function(){
+			if (arguments.length == 0) 
+				return null;
+			
+			var formattedString = lang[arguments[0]];
+		
+			if (arguments.length == 1) {
+				return formattedString; 
+			}
+			
+			arguments[0] = formattedString;
+			
+			return DATA.formatString(arguments) ;
+		}	
+};
+
+function gomarket(market) {
+	var downLink = {
+		'androidMarket': "https://market.android.com/details?id=com.sec.chaton",
+		'androidSamsungApps': "https://web.archive.org/web/20141213215452/http://www.samsungapps.com/topApps/topAppsDetail.as?productId=000000408953",
+		'iphoneStore': "",
+		'bada': ""
+	};
+	openUrl(downLink[market] || "");
+}
+
+var messages = {
+		"btn.cancel": "Cancel", //이경진 작업
+		"btn.done": "Done", //이경진 작업
+		"login.connectdevice": "Device connection",
+		"login.enterphonenumber": "Enter phone number",
+		"login.btn.countrycode": "Select country or region code",
+		"voicevalidation.title": "음성인증관련",
+		
+		
+		"voicevalidation.language": "음성인증관련",
+		"voicevalidation.enterCharacters": "음성인증관련",
+		"voicevalidation.getCharacters": "음성인증관련",
+		"voicevalidation.errorImagecode": "음성인증관련",
+		"contactus.address": "Email",
+		"common.password": "Password", //이경진편집
+		"common.blanklogin": "Please enter your email and password",
+		"browser.cookie.notuse": "The Cookies setting in your web browser is set to Disable.\n To use ChatON, you need to enable the Cookies setting.",
+		"marketing.nonotice": "No content.",
+		
+        "wah.facebook": "<s:message code='wah.facebook' javaScriptEscape='true' />",
+        "wah.youtube": "<s:message code='wah.youtube' javaScriptEscape='true' />", 
+        "wah.blog": "<s:message code='wah.blog' javaScriptEscape='true' />"   		
+	};
+
+var lang = {
+		//노원일작업 시작
+		"common.entercontents": "Enter contents" 
+		,"contactus.address": "Email"	
+		,"contactus.contents": "Contents"
+		,"contactus.address": "Email"		
+		,"contactus.thanks": "Thank you for your report, which will be used for improving our service."
+		,"help.enterkeyword": "Enter a keyword or question"
+		,"help.alert.noresult": "No search result found."
+		,"main.help.searchresult": "Search results for %s (search keyword)"
+		,"common.password": "Password"
+		,"common.blanklogin": "Please enter your email and password"
+		,"alert.aftersigning": "Please use after signing in"
+		,"home.chaton": "ChatON"
+		,"common.browsertitle": "Samsung Content & Services"
+		,"browser.cookie.notuse": "The Cookies setting in your web browser is set to Disable.\n To use ChatON, you need to enable the Cookies setting."
+		,"marketing.nonotice": "No content."
+		,"btn.more": "More"
+		,"marketing.keyfeature": "Key feature"
+		//노원일 작업 끝
+};	
+
+function getNoticeListindex(footLang) {
+	
+	if (typeof query =='undefined' || query == null) {
+		query = "";
+	}
+	
+	var options = {
+		url: "https://web.archive.org/web/20141213215452/https://smm.samsung.com/resws/mwv/notice/web/" + footLang +  "/list.json"+ "?callback=?",
+		dataType: 'json',
+		async: false,
+		data: "query="+encodeURIComponent(query),
+		success: function(data) {
+			
+				var now = new Date();
+				var year= now.getFullYear();
+				var mon = (now.getMonth()+1)>9 ? ''+(now.getMonth()+1) : '0'+(now.getMonth()+1);
+				var day = now.getDate()>9 ? ''+now.getDate() : '0'+now.getDate();
+				var today = parseInt(year+mon+day);
+			   
+				var items = data.list;
+				if(items.length == 0 || items.length == undefined){
+					$(".wrap .ncomui-location-nav span.new").hide();
+				}else{
+					var regday = parseInt(items[0].created.replace(".",'').replace(".",''));
+					if((today-regday)<6){$(".wrap .ncomui-location-nav span.new").css("display","inline-block");}					
+				}
+				var items = data.list;
+				
+				for(var i in items) {
+					var title = (query == "")? items[i].title: items[i].title.replace(new RegExp("("+query+")", "gi"), "<b>$1</b>");
+					$("#notice_"+i).find("a").html(title);
+					//$("#notice_"+i).find("a").attr("href",'https'+"://"+notidata[i].noticeDetailUrl);
+					$("#notice_"+i).addClass("point");
+				}
+				for(var i in items) {
+					var title = (query == "")? items[i].title: items[i].title.replace(new RegExp("("+query+")", "gi"), "<b>$1</b>");
+					$("#notice_"+i).find("a").html(title);
+					$("#notice_"+i).attr("noticid",items[i].noticeId);
+					$("#notice_"+i).addClass("point");
+				}
+				$("li[id^='notice_']").each(function(){
+					$(this).bind("click",function(){
+						noticedetali($(this).attr("noticid"));
+					});
+				});
+				
+						
+		},
+		error: function(xhr, ajaxOptions, thrownError) {
+			
+		},
+		complete: function() {
+		}
+	};
+	setTimeout(function(){
+		jQuery.ajax(options);
+	}, 500);
+};
+
+function noticedetali(noticid){
+	_wm.showindexNoticeWindow(noticid);
+}
+
+$(".wrap li.ncomui-news a").live("click",function(){
+	if(!CHATON_HEADER.beta){
+		_wm.showindexNoticeWindow();
+	}
+	
+});
+function singAlert() {	
+	var alertForm = $("article#singoutAlert")
+		.draggable("enable").draggable({containment:"body",handle:'div.handle'})			
+		.find("div.btn a").click(function(){
+			$("div.mdScreen").hide();
+			$("article#singoutAlert").hide();
+			bodyScroll();
+			tabindexReturnmain();	
+		}).end()
+		.find("a#alert_btn_area_btn1").click(function() {
+			$("div.mdScreen").hide();
+			$("article#singoutAlert").hide();
+			bodyScroll();
+			tabindexReturnmain();	
+		}).end()
+		.find(".closeWaBtn").click(function() {
+			$("div.mdScreen").hide();
+			$("article#singoutAlert").hide();
+			bodyScroll();
+			tabindexReturnmain();	
+		}).end();
+	$("div.mdScreen").show();
+	var alertFormWidth = alertForm.width();
+	alertForm
+	.css({
+		"left":($(window).width() - alertFormWidth) / 2 +"px",
+		"top":($(window).height() - alertForm.height()) / 2 +"px",
+		"width":alertFormWidth,
+		"position":"fixed",
+		"z-index":"9999"
+	}).show();		
+	alertForm.find("a.close").focus();
+	tabindexReturnmain();	
+}
+var tabellmain = null;
+var taboldmain = null;
+var slidestate = "";
+function tabindexReturnmain(){
+	var layerLength = $(".mdScreen:visible").length;
+	var wrap = $(".wrap");
+	if(layerLength > 0){
+		if($("#silidePlayBtn").hasClass("stop")){
+			slidestate = "stop";
+		}
+		slideStop();	
+		tabellmain = wrap.find("a").add(wrap.find("input")).add(wrap.find("button")).add($("#accNav").find("a")).add(wrap.find("textarea"));				
+		taboldmain = $("#slides").find("a[tabindex='-1']");		
+		tabellmain.attr("tabindex","-1");	
+		taboldmain.attr("tabindex","-2");									
+	}else{
+		if(tabellmain != null){
+			tabellmain.removeAttr("tabindex");
+			taboldmain.attr("tabindex","-1");	
+			tabellmain = null;
+		}
+		if(slidestate == "stop"){
+			slideStart();	
+			slidestate = "";			
+		}		
+	}	
+}
+function slideStop(){
+	mainslideStop();
+	$("#silidePlayBtn").removeClass("stop").addClass("play").html("<img src='https://web.archive.org/web/20141213215452/https://i0.chatoncdn.com/2.0.0/blank.png' alt='"+ silidePlayBtnText1 +"'>");	
+	return false;
+
+}
+function slideStart(){	
+	$("#silidePlayBtn").removeClass("play").addClass("stop").html("<img src='https://web.archive.org/web/20141213215452/https://i0.chatoncdn.com/2.0.0/blank.png' alt='"+ silidePlayBtnText2 +"'>");
+	mainslidePlay();	
+	return false;
+}
+</script>
+<script>
+var _gaq = _gaq || [];
+_gaq.push(['_setAccount', 'UA-41422509-1']);
+
+(function() {
+	var ga = document.createElement('script'); ga.type = 'text/javascript'; ga.async = true;
+	ga.src = ('https:' == document.location.protocol ? 'https://web.archive.org/web/20141213215452/https://ssl' : 'https://web.archive.org/web/20141213215452/http://www') + '.google-analytics.com/ga.js';
+	var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(ga, s);
+})();
+_gaq.push(['_trackEvent','Menu','Marketing']);
+</script>	
+
+</head>
+<body id="en" class="bodyChaton">
+<!-- 접근성 본문 바로가기 -->
+
+<!-- //접근성 본문 바로가기 -->
+<div class="wrap">
+	<header class="header" id="ncomui-header">
+		<!--div class="gnb"> <img src="https://i0.chatoncdn.com/2.0.0/headImg.png" width="978" height="65"> </div-->
+		
+		
+	</header>
+	<div class="contain" id="lnbMenu">
+		<section class="control">
+			<h2 class="logo"><a href="javascript:;">ChatON</a></h2>
+			<div class="loginArea">
+				
+
+
+
+
+
+
+
+
+
+
+
+<form name="signin" id="signin" method="post" autocomplete="off" action="https://account.samsung.com/account/check.do">
+	<input type="hidden" name="serviceID" value="zz25ld4511">
+	<input type="hidden" name="serviceName" value="ChatOnWeb">
+	<input type="hidden" name="domain" value="www.chaton.com"/>
+	<input type="hidden" name="countryCode" value="US">
+	<input type="hidden" name="languageCode" value="en">
+	<input type="hidden" name="ssoType" value="OPT_VAL"/>
+	
+		
+		
+			<div class="loginBox">
+				  <h3 class="signmsg">Sign in with your Samsung account</h3>
+				  <div class="textField">
+				  	 <label for="svcIptLgnID" id="emailDefault">
+                        		
+                            
+                            
+                            
+								Email
+                            
+                                                            
+                     </label>
+					 <input type="text" class="id inputTextArea" id="svcIptLgnID" name="svcIptLgnID" value="">
+					 <span class="span_signin_passwd" id="span_signin_passwd" dval="Password">
+					 	<label for="svcIptLgnPD" id="PassDefault">Password</label>
+					 	<input type="password" class="pw inputTextArea" id="svcIptLgnPD" name="svcIptLgnPD" value="">
+					 </span>
+				  </div>
+				  <span id="idpwConfirm">                  
+                    		
+                        
+                        
+                        
+							Use an e-mail format
+                        
+                                      
+                  </span>
+				  <div class="loginErrorMsg" id="loginErrorMsg" style="display:none"><font color="red"><b>Please enter your email and password</b></font></div>
+				  <div class="checkBox">
+				 	 <input type="checkbox" name="check_save_email" id="check_save_email" class="emailCheck">
+                     <label for="check_save_email">
+                        		
+                        	
+                            
+                            
+                                Remember my email address
+                            
+                                                  
+                     </label>
+				  </div>			  
+			</div>
+			<a class="btnLogin" href="javascript:signinsubmit();"><span>Sign In</span></a>
+
+			<form></form>
+            		
+            	
+                
+                
+                    <a href="javascript:FindEmail();" class="loginSearch" id="findemailLink">Find email address
+                    </a>/ 
+                    <a href="javascript:findPass();" class="loginSearch" id="findpassLink">Password
+                    </a>
+                
+                    			
+			<form name="signup" id="signup" method="post" action="/account/check.do">
+				<input type="hidden" name="serviceID" value="zz25ld4511"/>
+				<input type="hidden" name="serviceName" value="ChatOnWeb"/>
+				<input type="hidden" name="domain" value="www.chaton.com"/>
+				<input type="hidden" name="countryCode" value="US"/>
+				<input type="hidden" name="languageCode" value="en"/>
+				<div class="loginAccount">Don't you have Samsung account?</div>
+				<a class="loginSignup" href="javascript: signupsubmit();"><span class="signup">Sign Up</span><span class="ico"></span></a>
+			</form>
+	
+</form>
+
+<form name="findemail" id="findemail" method="post" target="_blank" action="https://web.archive.org/web/20141213215452/https://account.samsung.com/account/check.do">
+    <input type="hidden" id="actionID" name="actionID" value="FindEmail">
+	<input type="hidden" name="serviceID" value="zz25ld4511">
+	<input type="hidden" name="serviceName" value="ChatOnWeb">
+	<input type="hidden" name="domain" value="www.chaton.com">
+	<input type="hidden" name="countryCode" value="US">
+	<input type="hidden" name="languageCode" value="en">
+</form>
+
+<form name="findpasswd" id="findpasswd" method="post" target="_blank" action="https://web.archive.org/web/20141213215452/https://account.samsung.com/account/check.do">
+	<input type="hidden" name="serviceID" value="zz25ld4511">
+	<input type="hidden" name="serviceName" value="ChatOnWeb">
+	<input type="hidden" name="domain" value="www.chaton.com">
+	<input type="hidden" name="countryCode" value="US">
+	<input type="hidden" name="languageCode" value="en">
+</form>
+<form name="signout" id="signout" method="post" action="https://web.archive.org/web/20141213215452/https://web.samsungchaton.com/account/signout.html"></form>
+<form name="signoff" id="signoff" method="post" action="https://web.archive.org/web/20141213215452/https://web.samsungchaton.com/account/signoff.html"></form>
+
+<form name="accountmodify" id="accountmodify" method="post" action="https://web.archive.org/web/20141213215452/https://account.samsung.com/account/check.do">
+	<input type="hidden" name="serviceID" value="zz25ld4511">
+	<input type="hidden" name="serviceName" value="ChatOnWeb">
+	<input type="hidden" name="domain" value="www.chaton.com">
+	<input type="hidden" name="countryCode" value="US">
+	<input type="hidden" name="languageCode" value="en">
+	<input type="hidden" name="goBackURL" value="/index.html"/>
+</form>
+
+
+<script type="text/javascript" src="/3.5.1575567/js_gz/wm/SigninForm.js"></script>
+
+<script>
+//$(window).load(function() {
+	$(document).ready( function() {	
+		_cLogin.getAccountFormInfo();
+		if("" == "") {
+			_cLogin.loginBoxEvent();
+		}
+		if("en" == "ko"){
+			$("#findemailLink").attr("title",'이메일 찾기 새창으로 열림');
+			$("#findpassLink").attr("title",'비밀번호 찾기 새창으로 열림');
+		}
+	});
+	
+	function FindEmail(){
+		 var obj = document.getElementById("findemail");
+		 obj.submit();
+	}; 	
+	
+	function findPass() {
+		 var obj = document.getElementById("findpasswd");
+		 obj.submit();
+	};
+	function signupsubmit(){
+		 var obj = document.getElementById("signup");
+		 obj.submit();
+	}; 	
+
+	function signinsubmit() {
+		var isuseCookie = true;
+	    var cookieName = 'testCookie' + (new Date().getTime());
+		    document.cookie = cookieName + '=cookieValue';
+		    var cookiesEnabled = document.cookie.indexOf(cookieName) != -1;
+		   if (cookiesEnabled){
+			   isuseCookie = true;
+			   $.cookie(cookieName,null);
+		   }else{
+			   isuseCookie = false;
+		   }
+	
+		if(isuseCookie) {
+			if($('input[name$="check_save_email"]').is(':checked')) {
+				//$.cookie('check_save_email', $('input[name$="svcIptLgnID"]').val(), {'expires':7});
+				//$.cookie('check_save_email', $('input[name$="svcIptLgnID"]').val(), {'expires':3650});
+				setCookie('check_save_email', $('input[name$="svcIptLgnID"]').val(),3650);
+			} else {
+				//$.cookie('check_save_email', null);
+				setCookie('check_save_email', null, 0);
+			}
+			 var obj = document.getElementById("signin");
+			 if($("#svcIptLgnID").val() == "" || $("#svcIptLgnPD").val() == "" ){				
+				 $("#loginErrorMsg").show();				
+			}else{
+				 $("#svcIptLgnID").val($.trim($("#svcIptLgnID").val()));
+				 obj.submit();
+			}
+		}else{
+			alert(DATA.langString("browser.cookie.notuse"));
+		}
+	}
+</script> 
+
+
+
+			</div>
+			<div class="linkBox">
+				<div class="messagebox" style="display:none;"></div>
+				<!-- <a class="messagebox" href="javascript:;">Message box</a>-->
+				<a class="chatlive" style="display:none;">
+					<span class="ico"></span>
+					<span class="txt">Live</span>
+				</a>
+				<!-- h3 class="leftTitle">ChatON App Download</h3 -->
+				<!-- div class="downloadArea">
+					<a class="download" id="btnChatonDownload" href="#url" onClick="btnChatonDownload(); _gaq.push(['_trackEvent','Marketing','AppDownload_Mobile']);">
+						 <span class="icoA"></span>
+						 <span class="txt" id="mobileTxt">Mobile</span>
+					</a -->
+					<!-- a class="download" id="btnChatonPCDownload" href="#url" onClick="btnChatonPCDownload();">
+						 <span class="icoB"></span>
+						 <span class="txt" id="pcTxt">PC</span>
+					</a -->
+				<!-- /div -->
+                <h3 class="SNSTitle">Follow ChatON</h3>
+                <ul class="SNSLink">
+                    <li class="first">
+                    	<a href="https://www.facebook.com/ChatON.Global" target="_blank" class="faceBook"><img src="/2.0.0/blank.png" alt="faceBook"></a>
+                    </li>
+                    <li>
+                    	<a href="http://www.youtube.com/user/ChatonSamsung" target="_blank" class="youTube"><img src="/2.0.0/blank.png" alt="youTube"></a>
+                    </li>
+                    <li>
+                    	<a href="http://blog.naver.com/chaton_blog" target="_blank" class="Blog"><img src="/2.0.0/blank.png" alt="Blog"></a>
+                    </li>
+                    
+                </ul>                
+			</div>
+			<div class="tracemeZone"></div>
+			<div class="bannerZone">
+			<!-- 임시주석 -->
+				<h3 class="bannerN" id="bannerNh3" style="display:none;"><a href="javascript:;" onclick="_gaq.push(['_trackEvent','Marketing','AboutUs']);"><span class="ico"></span><span class="txt">About Us</span></a></h3>
+				<h3 class="bannerSupport"><a id="bannerSupport" href="javascript:;" onclick="_gaq.push(['_trackEvent','Marketing','CustomerSupport']);"><span class="ico"></span><span class="txt">Customer support</span></a></h3>
+			</div>
+		</section>
+		<div class="workingarea" id="ContentArea">
+		<section class="working">
+			<div class="indexContents">
+				<div class="contents aboutChatOn" id="aboutChatOn">
+					<div class="slide_area">
+						<div id="slides">
+                            <div class="paginationBox">
+                                <ul class="pagination">
+                                	<li class="current">
+                                        <a href="#slides_contenet01"><img src="/2.0.0/blank.png" alt="Key feature 1"></a>
+                                    </li>
+                                    <li>
+                                        <a href="#slides_contenet02"><img src="/2.0.0/blank.png" alt="Key feature 2"></a>
+                                    </li>
+                                    <li>
+                                        <a href="#slides_contenet03"><img src="/2.0.0/blank.png" alt="Key feature 3"></a>
+                                    </li>
+                                    <li>
+                                        <a href="#slides_contenet04"><img src="/2.0.0/blank.png" alt="Key feature 4"></a>
+                                    </li>
+                                    <li>
+                                        <a href="#slides_contenet05"><img src="/2.0.0/blank.png" alt="Key feature 5"></a>
+                                    </li>
+                                </ul>
+                                <a href="#slides" id="silidePlayBtn"><img src="/2.0.0/blank.png" alt="play"></a>
+                            </div>	                        
+							<div class="slides_container">
+                            	<ul class="slides_control" index="0">
+                            		<li id="slides_contenet01">
+                                        <a href="#none" class="prev"><img src="/2.0.0/blank.png" alt="이전배너보기"></a>
+                                        <!-- <a href="#KeyFeature2" id="keyFeature02"> -->
+                                            <h3>Synchronizing using Samsung account</h3>
+                                            <p>&quot;I can continue my conversations from PC on my smartphone?&quot;<br>Conversations from PC can also be checked on smartphones when you connect ChatON to Samsung account registered on web.<br>You can connect ChatON to Samsung account using the settings menu.</p>
+                                            <img src="/2.0.0/img_roll5_2.png" alt="">
+                                        <!-- </a> -->
+                                        <a href="#none" class="next"><img src="/2.0.0/blank.png" alt="다음배너보기"></a>
+                                    </li>
+                                    <li id="slides_contenet02">
+                                        <a href="#none" class="prev"><img src="/2.0.0/blank.png" alt="이전배너보기"></a>
+                                        <a href="#KeyFeature2" id="keyFeature02" tabindex="-1">
+                                            <h3>Meet your LIVEpartner on ChatON.</h3>
+                                            <p>Make friends from Associated Press (AP), History channel, and Archdaily, all on ChatON Liveparnter. <br/>Keep up with the latest news from a wide range of fields including news channels, education, architecture, design, and music.</p>
+                                            <img src="/2.0.0/img_roll1V5_1.png" alt="">
+                                        </a>
+                                        <a href="#none" class="next"><img src="/2.0.0/blank.png" alt="다음배너보기"></a>
+                                    </li>
+                                    <li id="slides_contenet03">
+                                        <a href="#none" class="prev" tabindex="-1"><img src="/2.0.0/blank.png" alt="이전배너보기"></a>
+                                        <a href="#KeyFeature3" id="keyFeature03" tabindex="-1">
+                                            <h3>Have interactive conversations with foreign friends across the world.</h3>
+                                            <p>The handy translation tool is your private translator. <br/>Activate the Auto Translation function in advance, or tap and hold the speech bubble to select a preferred language.</p>
+                                            <img src="/2.0.0/img_roll2V3_1.png" alt=""/>
+                                        </a>
+                                        <a href="#none" class="next" tabindex="-1"><img src="/2.0.0/blank.png" alt="다음배너보기"></a>
+                                    </li>
+                                    <li id="slides_contenet04">
+                                        <a href="#none" class="prev" tabindex="-1"><img src="/2.0.0/blank.png" alt="이전배너보기"></a>
+                                        <a href="#KeyFeature4" id="keyFeature04" tabindex="-1">
+                                            <h3>ChatON can be run not just on Samsung devices, but on different platforms as well.</h3>
+                                            <p>ChatON supports 63 languages for 237 countries. <br/>Available on all of iPhone / iPad, Blackberry, Windows mobile phones, Windows 8 PCs, Web, and Feature phones (only manufactured by Samsung).</p>
+                                            <img src="/2.0.0/img_roll3V3_1.png" alt="">
+                                        </a>
+                                        <a href="#none" class="next" tabindex="-1"><img src="/2.0.0/blank.png" alt="다음배너보기"></a>
+                                    </li>
+                                    <li id="slides_contenet05">
+                                        <a href="#none" class="prev" tabindex="-1"><img src="/2.0.0/blank.png" alt="이전배너보기"></a>
+                                        <a href="#KeyFeature1" id="keyFeature01" tabindex="-1">
+                                            <h3>Make your chat more interesting with new and various anicons.</h3>
+                                            <p>Enjoy your chat with our dynamic anicons. <br/> You can also meet ChatON's character 'Chatty' on anicon. <br/> Visit the ChatON Shop now!</p>
+                                            <img src="/2.0.0/img_roll4V4_3.png" alt="">
+                                                <!-- span style="left:106px; top:204px;">Creativity leads <br/>ChatON's Art!</span>
+                                                <span style="right:110px; top:364px; text-align:right;">POSITVE / NEGATIVE <br>Always keep up with your friends with ChatON!</span -->
+                                        </a>
+                                        <!-- SMS 서비스 국가용  -->
+                                        <!-- a href="#KeyFeature4" id="keyFeature04" class="sms" style="display:none">
+											<h3>Use ChatON to send text messages (SMS/MMS) now!</h3>
+                                            <p>With ChatON, start a chat with everybody in your contacts. <br/> Enrich your SMS/MMS with Anicons & Emoticons.</p>
+                                            <img src="https://i0.chatoncdn.com/2.0.0/img_roll4V3_4.png" alt="">
+                                        </a -->
+                                        <a href="#none" class="next" tabindex="-1"><img src="/2.0.0/blank.png" alt="다음배너보기"></a>
+                                    </li>
+                                </ul>
+							</div>													
+						</div>
+					</div>
+					<div class="content_area">
+                    	<div class="content_Lwrap">
+                            <div class="Guide_area">
+                                <h4>User guide</h4>
+                                <ul>
+                                    <li>
+                                    	<!-- span class="bulNew">new</span -->
+                                    	<a href="#Chapter01" num="0">
+                                        	<img src="/2.0.0/marketingV2/ChatON_web3.0_Userguide_1.png" alt="">
+                                            <span class="frame"></span>
+                                            <span>
+                                            	1. Animessage
+                                            </span>
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="#Chapter02" num="1">
+                                        	<img src="/2.0.0/marketingV2/ChatON_web3.0_Userguide_2.png" alt="">
+                                        	<span class="frame"></span>
+                                            <span>
+                                            	2. Add buddy
+                                            </span>
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="#Chapter03" num="2">
+                                        	<img src="/2.0.0/marketingV2/ChatON_web3.0_Userguide_3.png" alt="">
+                                        	<span class="frame"></span>
+                                            <span>
+                                            	3. Change font
+                                            </span>
+                                        </a>
+                                    </li>
+                                    <li class="aus">
+                                    	<a href="#none" num="3">
+                                        	<img src="/2.0.0/marketingV2/ChatON_web3.0_Userguide_4.png" alt="">
+                                            <span class="frame"></span>
+                                            <span>
+                                            	4. Anicon
+                                            </span>
+                                        </a>
+                                    </li>
+                                    <li class="aus">
+                                        <a href="#none" num="4">
+                                        	<img src="/2.0.0/marketingV2/ChatON_web3.0_Userguide_5.png" alt="">
+                                        	<span class="frame"></span>
+                                            <span>
+                                            	5. Translation
+                                            </span>
+                                        </a>
+                                    </li>
+                                    <li class="aus">
+                                        <a href="#none" num="5">
+                                        	<img src="/2.0.0/marketingV2/ChatON_web3.0_Userguide_6.png" alt="">
+                                        	<span class="frame"></span>
+                                            <span>
+                                            	6. Multi screen
+                                            </span>
+                                        </a>
+                                    </li>
+                                </ul>
+								<a href="#UserGuide" id="GuideMoreBtn" class="MoreBtn">
+                                    <span class="indent">User guide</span>
+                                    <span>More</span>
+                                    <span class="ico"></span>
+                                </a>                                
+                            </div>
+                            <div class="video_area">
+                                <h4>ChatON Video</h4>
+                                <ul> 
+                                    <li>
+                                    	<a href="#none" class="video1" onclick="_gaq.push(['_trackEvent','Marketing','Tutorial']);">
+                                            
+                                            <img src="/2.0.0/video_thumnail_15V3.png" alt="ChatON Tutorial Video">
+                                            <span class="play"><img src="/2.0.0/blank.png" alt="재생하기"></span>
+                                            <span>Tutorial Video</span>
+                                        </a>
+                                    </li>                                                                          
+                                    <li>
+                                        <!-- span class="bulNew">new</span -->
+                                        <a href="#none" class="video2" onclick="_gaq.push(['_trackEvent','Marketing','LifestlyeVideo']);">
+                                            <img src="/2.0.0/video_thumnail_01V3.png" alt="일상 속 ChatON 활용법(Lifestyle Video)">
+                                            <span class="play"><img src="/2.0.0/blank.png" alt="재생하기"></span>
+                                            <span>Lifestyle Video<br>(Lifestyle Video)</span>
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="#none" class="video3" onclick="_gaq.push(['_trackEvent','Marketing','ViralVideo']);">
+                                            <img src="/2.0.0/video_thumnail_03V3.png" alt="Samsung ATIV">
+                                            <span class="play"><img src="/2.0.0/blank.png" alt="재생하기"></span>
+                                            <span>Samsung ATIV</span>
+                                        </a>
+                                    </li>                                   
+                                </ul>    
+                                <a href="#PressVideo" id="videoMoreBtn" class="MoreBtn" onclick="_gaq.push(['_trackEvent','Marketing','moreVideo']);">
+                                    <span class="indent">ChatON Video</span>
+                                    <span>More</span>
+                                    <span class="ico"></span>
+                                </a>                            
+                            </div>
+                        </div>
+                        <div class="content_Rwrap">
+                        	<div class="appArea">
+                                <h4>App Download</h4>
+								<ul>
+									<li>
+                                    	<a href="/http://www.samsungapps.com/topApps/topAppsDetail.as?productId=000000408953" target="_blank" class="SamsungApp">
+                                        	<span class="ico"></span>
+                                            <span>GALAXY Apps</span>                                        
+                                        </a>                         	
+                                    </li>  
+									<li>
+                                    	<a href="https://play.google.com/store/apps/details?id=com.sec.chaton" target="_blank" class="GooglePlay">
+                                        	<span class="ico"></span>
+                                            <span>Google Play</span>                                        
+                                        </a>                         	
+                                    </li>  
+									<li>
+                                    	<a href="http://itunes.apple.com/app/chaton/id486344680" target="_blank" class="iOSApp">
+                                        	<span class="ico"></span>
+                                            <span>Apple App store</span>                                        
+                                        </a>                         	
+                                    </li>                                                                                                        
+                                
+                                </ul>
+								<a href="#AppDown" id="appMoreBtn" class="MoreBtn">
+                                    <span class="indent">App Download</span>
+                                    <span>More</span>
+                                    <span class="ico"></span>
+                                </a>                                
+                                <a href="#" class="liveBtn"><img src="/2.0.0/blank.png" alt="Live partner"></a>
+                            </div>
+						<!-- notice -->
+                            <div class="notice_area">
+                                
+                                <!--iframe width="220" height="150" src="/notice.html" frameborder="0" ></iframe-->
+                                <h4>Notice</h4>
+                                <ul>
+                                    <li id="notice_0">
+                                    	<a href="javascript:;" onclick="_gaq.push(['_trackEvent','Marketing','Notice1']);"></a>
+                                        <!-- span class="bulNew">new</span -->
+                                    </li>
+                                    <li id="notice_1" style="display:none">
+                                    	<a href="javascript:;" onclick="_gaq.push(['_trackEvent','Marketing','Notice2']);"></a>
+                                        <!-- span class="bulNew">new</span -->
+                                    </li>                                   
+                                </ul>
+                                 <a href="javascript:;" id="NoticeMoreBtn" class="MoreBtn">
+                                     <span class="indent">Notice</span>
+                                     <span>More</span>
+                                     <span class="ico"></span>
+                                 </a>                                
+                            </div>
+                            <!-- // notice -->
+                        </div>
+					</div>
+				</div>
+                <div class="contents AppDown" id="AppDown">
+                    <h3 class="marketing3_h3">App Download</h3>
+                	<ul class="appdownList">
+                    	<li>
+                        	<a href="/http://www.samsungapps.com/topApps/topAppsDetail.as?productId=000000408953" target="_blank" class="Samsung">
+                            	<span class="ico"></span>
+                                <span class="txt">GALAXY Apps</span>
+                            </a>
+                        </li>
+                    	<li>
+                        	<a href="/https://play.google.com/store/apps/details?id=com.sec.chaton" target="_blank" class="Google">
+                            	<span class="ico"></span>
+                                <span class="txt2">GoogleAndroid<br>Google Play</span>
+                            </a>
+                        </li>
+                    	<li>
+                        	<a href="/http://itunes.apple.com/app/chaton/id486344680" target="_blank" class="Apple">
+                            	<span class="ico"></span>
+                                <span class="txt2">Apple iOS<br>App store</span>
+                            </a>
+                        </li>
+                    	<li>
+                        	<a href="/http://www.samsungapps.com/topApps/topAppsDetail.as?productId=G00001956962" target="_blank" class="Bada">
+                            	<span class="ico"></span>
+                                <span class="txt2">Samsung Bada<br>GALAXY Apps</span>
+                            </a>
+                        </li>
+                    	<li>
+                        	<a href="/http://appworld.blackberry.com/webstore/content/84368/" target="_blank" class="Blackberry">
+                            	<span class="ico"></span>
+                                <span class="txt2">Blackberry<br>App world</span>
+                            </a>
+                        </li>
+                    	<li>
+                        	<a href="/http://www.chaton.com/wm65" target="_blank" class="MS">
+                            	<span class="ico"></span>
+                                <span class="txt2">MS Windows<br>Mobile download</span>
+                            </a>
+                        </li>                                                                                         
+                    </ul>
+                    <h4>If you are in Canada, click the Download button.</h4>
+                    <ul class="appdownList2">
+                    	<li>
+                        	<a href="http://apps.samsung.com/mercury/topApps/topAppsDetail.as?COUNTRY_CODE=CAN&amp;productId=000000409078" target="_blank" class="Samsung">
+                            	<span class="ico"></span>
+                                <span class="txt">GALAXY Apps</span>
+                            </a>
+                        </li>
+                    	<li>
+                        	<a href="https://play.google.com/store/apps/details?id=com.sec.chatonforcanada" target="_blank" class="Google">
+                            	<span class="ico"></span>
+                                <span class="txt2">GoogleAndroid<br>Google Play</span>
+                            </a>
+                        </li>
+                    	<li>
+                        	<a href="http://itunes.apple.com/ca/app/chaton-canada/id517867848" target="_blank" class="Apple">
+                            	<span class="ico"></span>
+                                <span class="txt2">Apple iOS<br>App store</span>
+                            </a>
+                        </li>                                                                                       
+                    </ul>  
+                    <h4>Supported devices</h4>
+                    <ul class="deviceList">
+                    	<li>
+                        	<h5>Android</h5>
+                            <p>All devices above OS<br>(Foryo)<br><br>Ex. Galaxy-S/S2/S3/S4/Note/Tab10.1/Tab7.7/Tab8.0							</p>
+                        </li>
+                    	<li>
+                        	<h5>iOS</h5>
+                            <p>All devices above iOS 4.3<br><br>Ex. iPhone3GS/iPhone4<br>/iPhone4S/iPhone5/iPad/iPod touch</p>
+                        </li>
+                    	<li>
+                        	<h5>BB</h5>
+                            <p>All devices with <br>OS 5, 6, and 7.x<br><br>Ex. <br>Torch/Curve/Bold/Pearl/Tour/Storm/Storm2/Bold(Touch)/Curve(Touch)</p>
+                        </li>
+                    	<li class="half">
+                        	<h5>Windows Phone</h5>
+                            <p>Windows phone 7<br>/Windows phone 8 </p>
+                        </li>
+                    	<li class="half">
+                        	<h5>Windows PC</h5>
+                            <p>Windows 8</p>
+                        </li>                                                                                                
+                    </ul>
+                </div>
+                <div class="contents PressVideo" id="PressVideo">
+                    <h3 class="marketing3_h3">ChatON Video</h3>
+                    <ul class="marketing3_ul">
+						<li>
+                            <a href="http://www.youtube.com/embed/THr1yCsILus?version=&amp;hd=1&amp;autoplay=1&amp;vq=hd720" currentprotocol="Y">
+                                <img src="/2.0.0/video_thumnail_15V3.png" alt="ChatON Tutorial Video">
+                                <span class="play"><img src="/2.0.0/blank.png" alt="재생하기"></span>
+                                <span class="movieTit">Tutorial Video</span>
+                            </a>
+                        </li>                        
+                        <li>
+                        	<!-- span class="bulNew">new</span -->
+                            <a href="http://www.youtube.com/embed/7xoXl48f21M?version=&amp;hd=1&amp;autoplay=1&amp;vq=hd720" currentprotocol="Y">
+                            	<span class="play"></span>
+                                <img src="/2.0.0/video_thumnail_01V3.png" alt="일상 속 ChatON 활용법(Lifestyle Video)">
+                                <span class="play"><img src="/2.0.0/blank.png" alt="재생하기"></span>
+                                <span class="movieTit">Lifestyle Video<br>(Lifestyle Video)</span>
+                            </a>
+                        </li>
+                        <!-- li>
+                            <a href="javascript:;" id="castwayLink">
+                                <img src="https://i0.chatoncdn.com/2.0.0/video_thumnail_02V3.png" alt="모험 속 ChatON 활용법(Viral Video)" />
+                                <span class="play"><img src="https://i0.chatoncdn.com/2.0.0/blank.png" alt="재생하기"></span>
+                                <span>Viral Video<br>(Viral Video)</span>
+                            </a>
+                        </li -->
+                        <li>
+                            <a href="http://www.youtube.com/embed/O_EozoWWeh0?version=&amp;hd=1&amp;autoplay=1&amp;vq=hd720" currentprotocol="Y">
+                                <img src="/2.0.0/video_thumnail_03V3.png" alt="Samsung ATIV">
+                                <span class="play"><img src="/2.0.0/blank.png" alt="재생하기"></span>
+                                <span class="movieTit">Samsung ATIV</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="http://www.youtube.com/embed/K1gGCPPkTJs?version=&amp;hd=1&amp;autoplay=1&amp;vq=hd720" currentprotocol="Y">
+                                <img src="/2.0.0/video_thumnail_04V3.png" alt="Samsung Galaxy Camera with 3G Visu..">
+                                <span class="play"><img src="/2.0.0/blank.png" alt="재생하기"></span>
+                                <span class="movieTit">Samsung Galaxy<br>Camera with 3G</span>
+                            </a>
+                        </li>  
+                        <li>
+                            <a href="http://www.youtube.com/embed/JF9FWBFkAj4?version=&amp;hd=1&amp;autoplay=1&amp;vq=hd720" currentprotocol="Y">
+                            	<span class="play"></span>
+                                <img src="/2.0.0/video_thumnail_05V3.png" alt="Samsung Galaxy Camera with 3G Visu..">
+                                <span class="play"><img src="/2.0.0/blank.png" alt="재생하기"></span>
+                                <span class="movieTit">Samsung Galaxy<br>Camera with 3G</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="http://www.youtube.com/embed/_LDvVLMAQPc?version=&amp;hd=1&amp;autoplay=1&amp;vq=hd720" currentprotocol="Y">
+                                <img src="/2.0.0/video_thumnail_06V3.png" alt="Samsung Galaxy Camera with 3G Visu.."/>
+                                <span class="play"><img src="/2.0.0/blank.png" alt="재생하기"></span>
+                                <span class="movieTit">Samsung Galaxy<br>Camera with 3G Visu...</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="http://www.youtube.com/embed/1Xy_0IiiNcE?version=&amp;hd=1&amp;autoplay=1&amp;vq=hd720" currentprotocol="Y">
+                            	<span class="play"></span>
+                                <img src="/2.0.0/video_thumnail_07V3.png" alt="Samsung Galaxy Camera with 3G Visu..">
+                                <span class="play"><img src="/2.0.0/blank.png" alt="재생하기"></span>
+                                <span class="movieTit">Samsung Galaxy<br>Camera with 3G Visu..</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="http://www.youtube.com/embed/sZJxqgPBVTA?version=&amp;hd=1&amp;autoplay=1&amp;vq=hd720" currentprotocol="Y">
+                                <img src="/2.0.0/video_thumnail_08V3.png" alt="Samsung Galaxy Camera with 3G Visu..">
+                                <span class="play"><img src="/2.0.0/blank.png" alt="재생하기"></span>
+                                <span class="movieTit">Samsung Galaxy<br>Camera with 3G Visu..</span>
+                            </a>
+                        </li>  
+                        <li>
+                            <a href="http://www.youtube.com/embed/6wdIpKmMQjo?version=&amp;hd=1&amp;autoplay=1&amp;vq=hd720" currentprotocol="Y">
+                            	<span class="play"></span>
+                                <img src="/2.0.0/video_thumnail_09V3.png" alt="Samsung Galaxy NoteII">
+                                <span class="play"><img src="/2.0.0/blank.png" alt="재생하기"></span>
+                                <span class="movieTit">Samsung Galaxy NoteII</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="http://www.youtube.com/embed/KJQA95tm8No?version=&amp;hd=1&amp;autoplay=1&amp;vq=hd720" currentprotocol="Y">
+                                <img src="/2.0.0/video_thumnail_10V3.png" alt="Samsung Galaxy Pocket">
+                                <span class="play"><img src="/2.0.0/blank.png" alt="재생하기"></span>
+                                <span class="movieTit">Samsung Galaxy Pocket</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="http://www.youtube.com/embed/2ZOC0kSiCrA?version=&amp;hd=1&amp;autoplay=1&amp;vq=hd720" currentprotocol="Y">
+                            	<span class="play"></span>
+                                <img src="/2.0.0/video_thumnail_11V3.png" alt="Samsung Champ Deluxe">
+                                <span class="play"><img src="/2.0.0/blank.png" alt="재생하기"></span>
+                                <span class="movieTit">Samsung Champ Deluxe</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="http://www.youtube.com/embed/BdBJ2GYhiHY?version=&amp;hd=1&amp;autoplay=1&amp;vq=hd720" currentprotocol="Y">
+                                <img src="/2.0.0/video_thumnail_12V3.png" alt="Samsung Champ Deluxe">
+                                <span class="play"><img src="/2.0.0/blank.png" alt="재생하기"></span>
+                                <span class="movieTit">Samsung Champ Deluxe<br>[Thailand]</span>
+                            </a>
+                        </li>  
+                        <li>
+                            <a href="http://www.youtube.com/embed/ztLAfDk9oCw?version=&amp;hd=1&amp;autoplay=1&amp;vq=hd720" currentprotocol="Y">
+                                <img src="/2.0.0/video_thumnail_13V3.png" alt="Samsung Champ Deluxe">
+                                <span class="play"><img src="/2.0.0/blank.png" alt="재생하기"></span>
+                                <span class="movieTit">Samsung Champ Deluxe<br>[India]</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="http://www.youtube.com/embed/XbIC64dHdn8?version=&amp;hd=1&amp;autoplay=1&amp;vq=hd720" currentprotocol="Y">
+                                <img src="/2.0.0/video_thumnail_14V3.png" alt="Samsung Metro 2252">
+                                <span class="play"><img src="/2.0.0/blank.png" alt="재생하기"></span>
+                                <span class="movieTit">Samsung Metro 2252</span>
+                            </a>
+                        </li>                                                       
+                    </ul> 
+                </div>
+                <div class="contents UserGuide" id="UserGuide">
+                    <h3 class="marketing3_h3">User guide</h3>
+                    <div class="userGuideNav">
+                    	<!-- a href="#none" class="prev" title="Previous">Previous</a -->
+                        <div class="navBox">  
+                            <ul id="userGuideNav">
+                                <li>
+                                    <a class="on" href="#Chapter01">1</a>
+                                </li>
+                                <li>
+                                    <a href="#Chapter02">2</a>
+                                </li>
+                                <li>
+                                    <a href="#Chapter03">3</a>
+                                </li>
+                                <li>
+                                    <a href="#Chapter04">4</a>
+                                </li>
+                                <li>
+                                    <a href="#Chapter05">5</a>
+                                </li>
+                                <li>
+                                    <a href="#Chapter06">6</a>
+                                </li>
+                                <li>
+                                    <a href="#Chapter07">7</a>
+                                </li>
+                                <li>
+                                    <a href="#Chapter08">8</a>
+                                </li>
+                                <li>
+                                    <a href="#Chapter09">9</a>
+                                </li>
+                            </ul>
+                        </div>
+                    	<!-- a href="#none" class="next" title="Next">Next</a -->
+                	</div>                                     
+                    <div class="Userslides">
+                    	<ul id="userGuideContent">
+                            <li>
+                                <a href="#Chapter01_con" id="Chapter01"><h4 class="marketing3_h4">Chapter 1. Animessage</h4></a>
+                                <p id="Chapter04_con"><img src="/2.0.0/marketingV2/ChatON_web3.0_Userguide_1_kor.png" alt="챗온의 애니메시지 기능입니다. 첨부 파일 버튼을 선택하고 애니메시지를 선택한 후, 그림을 그리면 내가 그린 그림이 애니메이션으로 만들어집니다."></p>
+                            </li>
+                            <li>
+                                <a href="#Chapter02_con" id="Chapter02"><h4 class="marketing3_h4">Chapter 2. Add buddy</h4></a>
+                                <p id="Chapter02_con"><img src="/2.0.0/marketingV2/ChatON_web3.0_Userguide_2_kor.png" alt="챗온의 친구 추가 기능입니다. 친구 목록에서 친구 추가 버튼을 눌러서 친구를 찾아 추가할 수 있습니다. 챗온을 사용하지 않는 친구들에게도 초대 메시지를 보낼 수 있습니다.">
+                            </li>
+                            <li>
+                                <a href="#Chapter03_con" id="Chapter03"><h4 class="marketing3_h4">Chapter 3. Change font</h4></a>
+                                <p id="Chapter03_con"><img src="/2.0.0/marketingV2/ChatON_web3.0_Userguide_3_kor.png" alt="챗온의 폰트 바꾸기 기능입니다. 설정 메뉴에서 대화방 및 화면 설정을 클릭하여 폰트 스타일을 변경할 수 있습니다."></p>
+                            </li>
+                            <li>
+                                <a href="#Chapter04_con" id="Chapter04"><h4 class="marketing3_h4">Chapter 4. Anicon</h4></a>
+                                <p id="Chapter04_con"><img src="/2.0.0/marketingV2/ChatON_web3.0_Userguide_4_kor.png" alt="챗온의 애니콘 기능입니다. 대화창에서 애니콘 버튼을 클릭하여 다운받았던 애니콘을 사용하거나 새로운 애니콘을 다운받을 수 있습니다."></p>
+                            </li>
+                            <li>
+                                <a href="#Chapter05_con" id="Chapter05"><h4 class="marketing3_h4">Chapter 5. Translation</h4></a>
+                                <p id="Chapter05_con"><img src="/2.0.0/marketingV2/ChatON_web3.0_Userguide_5_kor.png" alt="챗온의 번역 기능입니다. 대화 말풍선을 길게 눌어서 번역하고 싶은 언어를 선택하여 번역할 수 있습니다."></p>
+                            </li>
+                            <li>
+                                <a href="#Chapter06_con" id="Chapter06"><h4 class="marketing3_h4">Chapter 6. Multi screen</h4></a>
+                                <p id="Chapter06_con"><img src="/2.0.0/marketingV2/ChatON_web3.0_Userguide_6_v2_kor.png" alt="챗온의 멀티스크린 기능입니다. 삼성 계정 하나로 5개의 단말에서 같은 채팅방으로 이어서 채팅할 수 있습니다."></p>
+                            </li>
+                            <li>
+                                <a href="#Chapter07_con" id="Chapter07"><h4 class="marketing3_h4">Chapter 7. Big letter</h4></a>
+                                <p id="Chapter07_con"><img src="/2.0.0/marketingV2/ChatON_web3.0_Userguide_7_kor.png" alt="챗온의 큰 글씨 보내기 기능입니다. 전송하려는 텍스트 앞에 #을 붙이면 큰 글씨로 보내집니다."></p>
+                            </li>
+                            <li>
+                                <a href="#Chapter08_con" id="Chapter08"><h4 class="marketing3_h4">Chapter 8. PostON</h4></a>
+                                <p id="Chapter08_con"><img src="/2.0.0/marketingV2/ChatON_web3.0_Userguide_8_kor.png" alt="챗온의 포스트온 기능입니다. 챗온의 마이페이지에서 나만의 프로필을 꾸미고 상태 메시지도 입력할 수 있습니다."></p>
+                            </li>
+                            <li>
+                                <a href="#Chapter09_con" id="Chapter09"><h4 class="marketing3_h4">Chapter 9. Voice and Video Chat</h4></a>
+                                <p id="Chapter09_con"><img src="/2.0.0/marketingV2/ChatON_web3.0_Userguide_9_kor.png" alt="챗온의 음성 및 영상 통화 기능입니다. 통화할 친구를 선택하여 음성 및 영상 통화를 할 수 있습니다."></p>
+                            </li>
+                        </ul>                            
+                    </div>
+                    <div class="userGuideNav bottomnav">
+                    	<!-- a href="#none" class="prev" title="Previous">Previous</a -->
+                        <div class="navBox">  
+                            <ul id="userGuideNav2">
+                                <li>
+                                    <a class="on" href="#Chapter01">1</a>
+                                </li>
+                                <li>
+                                    <a href="#Chapter02">2</a>
+                                </li>
+                                <li>
+                                    <a href="#Chapter03">3</a>
+                                </li>
+                                <li>
+                                    <a href="#Chapter04">4</a>
+                                </li>
+                                <li>
+                                    <a href="#Chapter05">5</a>
+                                </li>
+                                <li>
+                                    <a href="#Chapter06">6</a>
+                                </li>
+                                <li>
+                                    <a href="#Chapter07">7</a>
+                                </li>
+                                <li>
+                                    <a href="#Chapter08">8</a>
+                                </li>
+                                <li>
+                                    <a href="#Chapter09">9</a>
+                                </li>
+                            </ul>
+                        </div>
+                    	<!-- a href="#none" class="next" title="Next">Next</a -->
+                	</div>                                                                  
+                </div> 
+                <div class="contents LivePartners" id="LivePartners">
+                    <h3 class="marketing3_h3">Live partner</h3>
+                    <p class="marketing3_p">
+                    	ChatON의 Live Partner가 되고 싶으시면 클릭해주세요.
+                    </p>
+                    <a href="http://partners.samsungchaton.com/" target="_blank" class="PartnersBtn">
+                        <span class="ico"></span>
+                        <span class="txt">Partners Portal</span>
+                    </a>      
+                    <div class="marketing3_ul2">                 
+                        <ul>
+                        	<li>
+                                <a href="http://www.fcbayern.telekom.de/en/" target="_blank">
+                                    <img src="/2.0.0/partner/partners_075.png" alt="">
+                                    <span class="tit">FC Bayern Munich</span>
+                                    <span class="des">FC Bayern Munich - daily news &amp; more.</span>
+                                </a>                        
+                            </li>
+                            <li>
+                                <a href="https://web.archive.org/web/20141213215452/http://www.ibuzzkorea.com/" target="_blank">
+                                    <img src="/2.0.0/partner/partners_074.png" alt="">
+                                    <span class="tit">buzz KOREA</span>
+                                    <span class="des">Korea Tourism Organization's global campaigns.</span>
+                                </a>                        
+                            </li>
+                            <li>
+                                <a href="https://web.archive.org/web/20141213215452/http://korean.visitkorea.or.kr/" target="_blank">
+                                    <img src="/2.0.0/partner/partners_073.png" alt="">
+                                    <span class="tit">대한민국 구석구석</span>
+                                    <span class="des">다양한 대한민국 관광 정보</span>
+                                </a>                        
+                            </li>
+                            <li>
+                                <!-- a href="#" target="_blank" -->
+                                    <img src="/2.0.0/partner/partners_032.png" alt="">
+                                    <span class="tit">Strobist</span>
+                                    <span class="des">Learning how to use off-camera flash</span>
+                                <!-- /a -->
+                            </li>
+                            <li>
+                                <a href="https://web.archive.org/web/20141213215452/http://www.starbucks.com.my/" target="_blank">
+                                    <img src="/2.0.0/partner/partners_031.png" alt="">
+                                    <span class="tit">StarbucksMY</span>
+                                    <span class="des">Start Your Summer Journey at Starbucks! </span>
+                                </a>                        
+                            </li>
+                            <li>
+                                <!-- a href="#" target="_blank" -->
+                                    <img src="/2.0.0/partner/partners_008.png" alt="">
+                                    <span class="tit">韩流世界</span>
+                                    <span class="des">"网罗最前沿韩流资讯"</span>
+                                <!-- /a -->                     
+                            </li>
+                            <li>
+                                <!-- a href="#" target="_blank" -->
+                                    <img src="/2.0.0/partner/partners_014.png" alt="">
+                                    <span class="tit">Arirang News</span>
+                                    <span class="des">Arirang News provides latest news every 2hours.</span>
+                                <!-- /a -->                      
+                            </li>
+                            <li>
+                                <!-- a href="#" target="_blank" -->
+                                    <img src="/2.0.0/partner/partners_065.png" alt="">
+                                    <span class="tit">中超联赛榜样评选</span>
+                                    <span class="des">三星中超"联赛榜样"通过球迷网络投票评出当周联赛榜样。</span>
+                                <!-- /a -->                    
+                            </li>
+                            <li>
+                                <a href="https://web.archive.org/web/20141213215452/http://www.samsungchaton.com/" target="_blank">
+                                    <img src="/2.0.0/partner/partners_015.png" alt="">
+                                    <span class="tit">Chat Your Way - ChatON</span>
+                                    <span class="des">欢迎来到ChatON的官方页面</span>
+                                </a>                        
+                            </li>
+                            <li>
+                                <a href="https://web.archive.org/web/20141213215452/http://golfhankook.hankooki.com/" target="_blank">
+                                    <img src="/2.0.0/partner/partners_043.png" alt="">
+                                    <span class="tit">골프한국</span>
+                                    <span class="des">골프매거진의 레슨과 사진 동영상을 만나보세요.</span>
+                                </a>                        
+                            </li>
+                            <li>
+                                <a href="https://web.archive.org/web/20141213215452/http://sports.hankooki.com/" target="_blank">
+                                    <img src="/2.0.0/partner/partners_058.png" alt="">
+                                    <span class="tit">스포츠한국</span>
+                                    <span class="des">스포츠한국은 스포츠,연예뉴스 등을 제공합니다.</span>
+                                </a>                        
+                            </li>
+                            <li>
+                                <a href="https://web.archive.org/web/20141213215452/http://economy.hankooki.com/" target="_blank">
+                                    <img src="/2.0.0/partner/partners_054.png" alt="">
+                                    <span class="tit">서울경제</span>
+                                    <span class="des">서울경제신문은 중산층의 포트폴리오를 책임집니다.</span>
+                                </a>                        
+                            </li>
+                            <li>
+                                <a href="https://web.archive.org/web/20141213215452/http://news.hankooki.com/" target="_blank">
+                                    <img src="/2.0.0/partner/partners_069.png" alt="">
+                                    <span class="tit">한국일보</span>
+                                    <span class="des">한국일보는 편향되지 않는 공정한 정보를 제공해 드립니다.</span>
+                                </a>                        
+                            </li>
+                            <li>
+                                <a href="https://web.archive.org/web/20141213215452/http://www.uacinemas.com.hk/" target="_blank">
+                                    <img src="/2.0.0/partner/partners_035.png" alt="">
+                                    <span class="tit">UA Cinemas</span>
+                                    <span class="des">UA Cinemas登陸ChatON啦!</span>
+                                </a>                        
+                            </li>
+                            <li>
+                                <a href="https://web.archive.org/web/20141213215452/http://www.redmr.com/" target="_blank">
+                                    <img src="/2.0.0/partner/partners_028.png" alt="">
+                                    <span class="tit">Red MR紅人派對</span>
+                                    <span class="des">「總有一個開Party的理由...」</span>
+                                </a>                        
+                            </li>
+                            <li>
+                                <a href="https://web.archive.org/web/20141213215452/http://www.archdaily.com/" target="_blank">
+                                    <img src="/2.0.0/partner/partners_013.png" alt="">
+                                    <span class="tit">ArchDaily</span>
+                                    <span class="des">Architecture news, projects and new buildings every day.</span>
+                                </a>                        
+                            </li>
+                            <li>
+                                <!-- a href="#" target="_blank" -->
+                                    <img src="/2.0.0/partner/partners_038.png" alt="">
+                                    <span class="tit">WSJ India</span>
+                                    <span class="des">Global news, market insights and information.</span>
+                                <!-- /a -->                      
+                            </li>
+                            <li>
+                                <!-- a href="#" target="_blank" -->
+                                    <img src="/2.0.0/partner/partners_012.png" alt="">
+                                    <span class="tit">AFCON</span>
+                                    <span class="des">Bringing you the latest AFCON news and match results.</span>
+                                <!-- /a -->                    
+                            </li>
+                            <li>
+                                <a href="https://web.archive.org/web/20141213215452/http://www.yonhapnews.co.kr/" target="_blank">
+                                    <img src="/2.0.0/partner/partners_061.png" alt="">
+                                    <span class="tit">연합뉴스</span>
+                                    <span class="des">국내외 다양한 소식을 지금 바로 만나보세요!</span>
+                                </a>                        
+                            </li>
+                            <li>
+                                <a href="https://web.archive.org/web/20141213215452/http://www.history.co.uk/" target="_blank">
+                                    <img src="/2.0.0/partner/partners_022.png" alt="">
+                                    <span class="tit">History Channel</span>
+                                    <span class="des">Provides original, non-fiction series and specials.</span>
+                                </a>                        
+                            </li>                    	
+                            <li>
+                                <a href="https://web.archive.org/web/20141213215452/http://chinese.yonhapnews.co.kr/" target="_blank">
+                                    <img src="/2.0.0/partner/partners_005.png" alt="">
+                                    <span class="tit">韩联社 - 韩国娱乐</span>
+                                    <span class="des">"您可在韩联社查看最新韩流新闻。"</span>
+                                </a>                        
+                            </li>
+                            <li>
+                                <a href="https://web.archive.org/web/20141213215452/http://www.viki.com/" target="_blank">
+                                    <img src="/2.0.0/partner/partners_037.png" alt="">
+                                    <span class="tit">Viki TV: NBC Universal</span>
+                                    <span class="des">Collection of Hollywood contents.</span>
+                                </a>                        
+                            </li>
+                            <li>
+                                <a href="https://web.archive.org/web/20141213215452/http://www.viki.com/" target="_blank">
+                                    <img src="/2.0.0/partner/partners_036.png" alt="">
+                                    <span class="tit">Viki Music: DFSB Kollective</span>
+                                    <span class="des">Songs from DFSB Kollective, ranging from artists.</span>
+                                </a>                        
+                            </li>
+                            <li>
+                                <!-- a href="#" target="_blank" -->
+                                    <img src="/2.0.0/partner/partners_020.png" alt="">
+                                    <span class="tit">Fox Sports</span>
+                                    <span class="des">Copa Bridgestone Libertadores</span>
+                                <!-- /a -->
+                            </li>
+                            <!-- li>
+                                <a href="#" target="_blank">
+                                    <img src="https://i0.chatoncdn.com/2.0.0/partner/partners_029.png" alt="">
+                                    <span class="tit">Samsung Learning</span>
+                                    <span class="des">Samsung servizio di mobile learning</span>
+                                </a>                        
+                            </li>
+                            <li>
+                                <a href="#" target="_blank">
+                                    <img src="https://i0.chatoncdn.com/2.0.0/partner/partners_029.png" alt="">
+                                    <span class="tit">Samsung Learning</span>
+                                    <span class="des">Samsung layanan pembelajaran...</span>
+                                </a>                        
+                            </li>
+                            <li>
+                                <a href="#" target="_blank">
+                                    <img src="https://i0.chatoncdn.com/2.0.0/partner/partners_029.png" alt="">
+                                    <span class="tit">Samsung Learning</span>
+                                    <span class="des">Smasung บริการการเรียนรู้มือถือ</span>
+                                </a>                        
+                            </li>
+                            <li>
+                                <a href="#" target="_blank">
+                                    <img src="https://i0.chatoncdn.com/2.0.0/partner/partners_029.png" alt="">
+                                    <span class="tit">Samsung Learning</span>
+                                    <span class="des">Samsung mobiles lernen service</span>
+                                </a>                        
+                            </li -->
+                            <li>
+                                <a href="https://web.archive.org/web/20141213215452/http://content.samsung.com/cn/contents/aboutn/learningHubIntro.do" target="_blank">
+                                    <img src="/2.0.0/partner/partners_029.png" alt="">
+                                    <span class="tit">Samsung Learning</span>
+                                    <span class="des">Courses in many educational categories</span>
+                                </a>                        
+                            </li>
+                            <!-- li>
+                                <a href="#" target="_blank">
+                                    <img src="https://i0.chatoncdn.com/2.0.0/partner/partners_029.png" alt="">
+                                    <span class="tit">Samsung Learning</span>
+                                    <span class="des">Samsung mobile learning service</span>
+                                </a>                        
+                            </li>
+                            <li>
+                                <a href="#" target="_blank">
+                                    <img src="https://i0.chatoncdn.com/2.0.0/partner/partners_029.png" alt="">
+                                    <span class="tit">Samsung Learning</span>
+                                    <span class="des">Samsung Learning,mobil...</span>
+                                </a>                        
+                            </li>                    	
+                            <li>
+                                <a href="#" target="_blank">
+                                    <img src="https://i0.chatoncdn.com/2.0.0/partner/partners_029.png" alt="">
+                                    <span class="tit">Samsung Learning</span>
+                                    <span class="des">Samsung serviço de mobile learning</span>
+                                </a>                        
+                            </li>
+                            <li>
+                                <a href="#" target="_blank">
+                                    <img src="https://i0.chatoncdn.com/2.0.0/partner/partners_029.png" alt="">
+                                    <span class="tit">Samsung Learning</span>
+                                    <span class="des">Serviço Samsung Mobile Learning</span>
+                                </a>                        
+                            </li>
+                            <li>
+                                <a href="#" target="_blank">
+                                    <img src="https://i0.chatoncdn.com/2.0.0/partner/partners_029.png" alt="">
+                                    <span class="tit">Samsung Learning</span>
+                                    <span class="des">Samsung mobile learning service</span>
+                                </a>                        
+                            </li -->
+                            <li>
+                                <a href="https://web.archive.org/web/20141213215452/http://design-milk.com/" target="_blank">
+                                    <img src="/2.0.0/partner/partners_018.png" alt="">
+                                    <span class="tit">Design Milk</span>
+                                    <span class="des">Official Design Milk ChatON account run by Jaime.</span>
+                                </a>                        
+                            </li>
+                            <li>
+                                <a href="https://web.archive.org/web/20141213215452/http://www.3piggy.com/" target="_blank">
+                                    <img src="/2.0.0/partner/partners_011.png" alt="">
+                                    <span class="tit">3Piggy (3國小豬)</span>
+                                    <span class="des">3國小豬登陸ChatON, 砵砵~~</span>
+                                </a>                        
+                            </li>
+                            <li>
+                                <a href="https://web.archive.org/web/20141213215452/http://www.tmall.com/" target="_blank">
+                                    <img src="/2.0.0/partner/partners_067.png" alt="">
+                                    <span class="tit">天猫</span>
+                                    <span class="des">天猫购物新风尚</span>
+                                </a>                        
+                            </li>
+                            <li>
+                                <a href="https://web.archive.org/web/20141213215452/http://www.samsungchaton.com/" target="_blank">
+                                    <img src="/2.0.0/partner/partners_017.png" alt="">
+                                    <span class="tit">ChatON HK</span>
+                                    <span class="des">ChatON多元化的聊天互動功能，讓您與好友交談更有趣！</span>
+                                </a>                        
+                            </li>
+                            <li>
+                                <a href="https://web.archive.org/web/20141213215452/http://apps.samsung.com/" target="_blank">
+                                    <img src="/2.0.0/partner/partners_025_v2.png" alt="">
+                                    <span class="tit">GALAXY Apps</span>
+                                    <span class="des">GALAXY Apps</span>
+                                </a>                        
+                            </li>                    	
+                            <li class="global">
+                                <a href="https://web.archive.org/web/20141213215452/http://www.samsungchaton.com/" target="_blank">
+                                    <img src="/2.0.0/partner/partners_016.png" alt="">
+                                    <span class="tit">Chat Your Way with ChatON</span>
+                                    <span class="des">A global communication service. </span>
+                                </a>                        
+                            </li>
+                            <li>
+                                <a href="https://web.archive.org/web/20141213215452/http://japanese.yonhapnews.co.kr/" target="_blank">
+                                    <img src="/2.0.0/partner/partners_048.png" alt="">
+                                    <span class="tit">聯合ニュース｜韓国エンタメ</span>
+                                    <span class="des">最新韓国芸能情報は聯合ニュース。</span>
+                                </a>                        
+                            </li>
+                            <li>
+                                <a href="https://web.archive.org/web/20141213215452/http://mptraveler.edaily.co.kr/" target="_blank">
+                                    <img src="/2.0.0/partner/partners_027.png" alt="">
+                                    <span class="tit">MP트래블러</span>
+                                    <span class="des">이데일리 모바일 증권거래 어플리케이션 MP트래블러</span>
+                                </a>                        
+                            </li>
+                            <li>
+                                <a href="https://web.archive.org/web/20141213215452/http://www.koreaherald.com/" target="_blank">
+                                    <img src="/2.0.0/partner/partners_034.png" alt="">
+                                    <span class="tit">The Korea Herald</span>
+                                    <span class="des">The nation's top English-language newspaper. </span>
+                                </a>                        
+                            </li>
+                            <li>
+                                <a href="https://web.archive.org/web/20141213215452/http://biz.heraldcorp.com/" target="_blank">
+                                    <img src="/2.0.0/partner/partners_071.png" alt="">
+                                    <span class="tit">헤럴드경제</span>
+                                    <span class="des">국내 최초의 대중경제문화지</span>
+                                </a>                        
+                            </li>
+                            <li>
+                                <a href="https://web.archive.org/web/20141213215452/http://www.maxmovie.com/" target="_blank">
+                                    <img src="/2.0.0/partner/partners_026.png" alt="">
+                                    <span class="tit">(주) 맥스무비</span>
+                                    <span class="des">영화, 연예, 방송, 공연 등 종합문화 컨텐츠를 제공</span>
+                                </a>                        
+                            </li>
+                            <li>
+                                <!-- a href="#" target="_blank" -->
+                                    <img src="/2.0.0/partner/partners_021.png" alt="">
+                                    <span class="tit">GALAXY Studio 百校行</span>
+                                    <span class="des">玩年轻 就玩GALAXY</span>
+                                <!-- /a -->
+                            </li>
+                            <li>
+                                <a href="https://web.archive.org/web/20141213215452/http://www.etnews.com/" target="_blank">
+                                    <img src="/2.0.0/partner/partners_019.png" alt="">
+                                    <span class="tit">전자신문(etnews)</span>
+                                    <span class="des">미래 기술에 대한 심도 깊고 발빠른 정보를 제공합니다.</span>
+                                </a>                        
+                            </li>
+                            <li>
+                                <a href="https://web.archive.org/web/20141213215452/http://woman.chosun.com/" target="_blank">
+                                    <img src="/2.0.0/partner/partners_059.png" alt="">
+                                    <span class="tit">여성조선</span>
+                                    <span class="des">트렌디하고 품격 있는 라이프 스타일 소식을 제공합니다.</span>
+                                </a>                        
+                            </li>
+                            <li class="korea">
+                                <a href="https://web.archive.org/web/20141213215452/http://content.samsung.com/kr/contents/aboutn/learningHubIntro.do" target="_blank">
+                                    <img src="/2.0.0/partner/partners_029.png" alt="">
+                                    <span class="tit">Samsung Learning</span>
+                                    <span class="des">다양한 교육 컨텐츠를 제공합니다.</span>
+                                </a>                        
+                            </li>                    	
+                            <li>
+                                <a href="https://web.archive.org/web/20141213215452/http://story.golfzon.com/" target="_blank">
+                                    <img src="/2.0.0/partner/partners_042.png" alt="">
+                                    <span class="tit">골프존(GOLFZON)</span>
+                                    <span class="des">우리는 세상에 없던 골프를 만듭니다. Play Different!</span>
+                                </a>                        
+                            </li>
+                            <li class="korea">
+                                <a href="https://web.archive.org/web/20141213215452/http://www.samsungchaton.com/" target="_blank">
+                                    <img src="/2.0.0/partner/partners_016.png" alt="">
+                                    <span class="tit">Chat Your Way - ChatON</span>
+                                    <span class="des">다양한 기능과 소식을 전달하는 ChatON Team입니다! </span>
+                                </a>                        
+                            </li>
+                            <li>
+                                <a href="https://web.archive.org/web/20141213215452/http://smartdevice.kr/" target="_blank">
+                                    <img src="/2.0.0/partner/partners_030.png" alt="">
+                                    <span class="tit">Smart Device (스마트디바이스)</span>
+                                    <span class="des">스마트 기기와 모바일 트렌드의 최근 뉴스와 정보공유</span>
+                                </a>                        
+                            </li>
+                            <li>
+                                <!-- a href="#" target="_blank" -->
+                                    <img src="/2.0.0/partner/partners_009.png" alt="">
+                                    <span class="tit">时事热点</span>
+                                    <span class="des">24小时热点新闻，聚焦世界，关注时事</span>
+                                <!-- /a -->
+                            </li>
+                            <li>
+                                <!-- a href="#" target="_blank" -->
+                                    <img src="/2.0.0/partner/partners_072.png" alt="">
+                                    <span class="tit">酷玩科技</span>
+                                    <span class="des">网聚数码产品及各类APP应用，IT动态实时分享</span>
+                                <!-- /a -->
+                            </li>
+                            <li>
+                                <!-- a href="#" target="_blank" -->
+                                    <img src="/2.0.0/partner/partners_007.png" alt="">
+                                    <span class="tit">韩流 Korean wave</span>
+                                    <span class="des">独家同步韩流信息和娱乐新闻，尽享韩国当下的最新流行服饰和美容养生资讯</span>
+                               <!-- /a -->
+                            </li>
+                            <li>
+                                <!-- a href="#" target="_blank" -->
+                                    <img src="/2.0.0/partner/partners_006.png" alt="">
+                                    <span class="tit">娱乐星闻</span>
+                                    <span class="des">明星即时追踪，乐坛人气盘点，最新鲜最热辣的影视信息</span>
+                                <!-- /a -->                       
+                            </li>
+                            <li>
+                                <!-- a href="#" target="_blank" -->
+                                    <img src="/2.0.0/partner/partners_010.png" alt="">
+                                    <span class="tit">畅游世界</span>
+                                    <span class="des">全面的全球旅游资讯、美食美景应季推荐</span>
+                                <!-- /a -->                     
+                            </li>
+                            <li>
+                                <!-- a href="#" target="_blank" -->
+                                    <img src="/2.0.0/partner/partners_004.png" alt="">
+                                    <span class="tit">时尚风向球</span>
+                                    <span class="des">最IN潮流资讯、最受关注的时尚资讯</span>
+                                 <!-- /a -->    
+                            </li>
+                            <li>
+                                <a href="https://web.archive.org/web/20141213215452/http://www.sangsangmadang.com/" target="_blank">
+                                    <img src="/2.0.0/partner/partners_023.png" alt="">
+                                    <span class="tit">KT&amp;G 상상마당</span>
+                                    <span class="des">KT&amp;G 상상마당은 복합문화공간입니다.</span>
+                                </a>                        
+                            </li>                    	
+                            <li>
+                                <!-- a href="#" target="_blank" -->
+                                    <img src="/2.0.0/partner/partners_024.png" alt="">
+                                    <span class="tit">La Fleur Style Challenge</span>
+                                    <span class="des">Lifestyle &amp; Beauty</span>
+                                 <!-- /a -->      
+                            </li>
+                            <li>
+                                <a href="https://web.archive.org/web/20141213215452/http://www.coexblog.co.kr/" target="_blank">
+                                    <img src="/2.0.0/partner/partners_068.png" alt="">
+                                    <span class="tit">코엑스(COEX)</span>
+                                    <span class="des">대한민국 최고의 전시 컨벤션센터</span>
+                                </a>                        
+                            </li>
+                            <li>
+                                <a href="https://web.archive.org/web/20141213215452/http://www.hanssem.com/" target="_blank">
+                                    <img src="/2.0.0/partner/partners_003.png" alt="">
+                                    <span class="tit">(주)(주)한샘</span>
+                                    <span class="des">건강,화목, 성공의 집꾸밈 아이디어를 나눕니다.</span>
+                                </a>                        
+                            </li>
+                            <li>
+                                <!-- a href="#" target="_blank" -->
+                                    <img src="/2.0.0/partner/partners_050.png" alt="">
+                                    <span class="tit">무스패밀리의 소소한 일상</span>
+                                    <span class="des">맞벌이 부부가 공감할 수 있는 웹툰! </span>
+                                <!-- /a -->                         
+                            </li>
+                            <li>
+                                <a href="https://web.archive.org/web/20141213215452/http://www.seri.org/" target="_blank">
+                                    <img src="/2.0.0/partner/partners_052.png" alt="">
+                                    <span class="tit">삼성경제연구소</span>
+                                    <span class="des">경제, 경영, 산업, 정책 관련 신간보고서를 제공합니다.</span>
+                                </a>                        
+                            </li>
+                            <li>
+                                <a href="https://web.archive.org/web/20141213215452/http://www.ap.org/" target="_blank">
+                                    <img src="/2.0.0/partner/partners_033.png" alt="">
+                                    <span class="tit">The Associated Press</span>
+                                    <span class="des">AP is the essential global news network.</span>
+                                </a>                        
+                            </li>
+                            <!-- li>
+                                <a href="#" target="_blank">
+                                    <img src="https://i0.chatoncdn.com/2.0.0/partner/partners_066.png" alt="">
+                                    <span class="tit">智学堂</span>
+                                    <span class="des">智学堂</span>
+                                </a>                        
+                            </li -->
+                            <li>
+                                <!-- a href="#" target="_blank" -->
+                                    <img src="/2.0.0/partner/partners_053.png" alt="">
+                                    <span class="tit">三星智学堂</span>
+                                    <span class="des">三星智学堂</span>
+                                <!-- /a -->
+                            </li>
+                            <li>
+                                <a href="https://web.archive.org/web/20141213215452/http://www.hanatour.com/" target="_blank">
+                                    <img src="/2.0.0/partner/partners_002.png" alt="">
+                                    <span class="tit">(주)하나투어</span>
+                                    <span class="des">세계를 향한 글로벌 여행기업, 하나투어입니다.</span>
+                                </a>                        
+                            </li>
+                            <li>
+                                <a href="https://web.archive.org/web/20141213215452/http://www.ildongmall.kr/" target="_blank">
+                                    <img src="/2.0.0/partner/partners_045.png" alt="">
+                                    <span class="tit">국민들의 건강연구소 by 일동 몰</span>
+                                    <span class="des">국민 건강을 위해 건강 정보 를 전달하는 일동 몰입니다.</span>
+                                </a>                        
+                            </li>                    	
+                            <li>
+                                <a href="https://web.archive.org/web/20141213215452/http://tattermedia.com/category/digital_device_gadget" target="_blank">
+                                    <img src="/2.0.0/partner/partners_047.png" alt="">
+                                    <span class="tit">디지털 포커스</span>
+                                    <span class="des">얼리어답터 전문 블로거들의 생생한 글들을 확인하세요.</span>
+                                </a>                        
+                            </li>
+                            <li>
+                                <a href="https://web.archive.org/web/20141213215452/http://tattermedia.com/category/economy_business" target="_blank">
+                                    <img src="/2.0.0/partner/partners_040.png" alt="">
+                                    <span class="tit">경제와 비즈니스의 모든것</span>
+                                    <span class="des">경제, 경영, 마케팅 블로그</span>
+                                </a>                        
+                            </li>
+                            <li>
+                                <a href="https://web.archive.org/web/20141213215452/http://tattermedia.com/category/motor_travel" target="_blank">
+                                    <img src="/2.0.0/partner/partners_063.png" alt="">
+                                    <span class="tit">자동차 생활 블로그 모음</span>
+                                    <span class="des">매월 신규 출시되는 모델 리뷰와 각종 시승기 알짜팁까지</span>
+                                </a>                        
+                            </li>
+                            <li>
+                                <a href="https://web.archive.org/web/20141213215452/http://tattermedia.com/category/entertainment" target="_blank">
+                                    <img src="/2.0.0/partner/partners_055.png" alt="">
+                                    <span class="tit">스타 연예 음악 영화 소식</span>
+                                    <span class="des">한류바람과 함께 하는 대한민국 연예계의 모든것</span>
+                                </a>                        
+                            </li>
+                            <li>
+                                <a href="https://web.archive.org/web/20141213215452/http://tattermedia.com/category/technology" target="_blank">
+                                    <img src="/2.0.0/partner/partners_044.png" alt="">
+                                    <span class="tit">과학기술 Top 블로그</span>
+                                    <span class="des">최첨단을 달리고 있는 과학기술 분야</span>
+                                </a>                        
+                            </li>
+                            <li>
+                                <a href="https://web.archive.org/web/20141213215452/http://tattermedia.com/category/global" target="_blank">
+                                    <img src="/2.0.0/partner/partners_046.png" alt="">
+                                    <span class="tit">글로벌 구석구석</span>
+                                    <span class="des">세계 새로운소식 매일 업데이트</span>
+                                </a>                        
+                            </li>
+                            <li>
+                                <a href="https://web.archive.org/web/20141213215452/http://tattermedia.com/category/travel" target="_blank">
+                                    <img src="/2.0.0/partner/partners_060.png" alt="">
+                                    <span class="tit">여행이야기</span>
+                                    <span class="des">즐겁고 행복한 여행을 위하여~</span>
+                                </a>                        
+                            </li>
+                            <li>
+                                <a href="https://web.archive.org/web/20141213215452/http://tattermedia.com/category/sports_game" target="_blank">
+                                    <img src="/2.0.0/partner/partners_070.png" alt="">
+                                    <span class="tit">핫 스포츠 &amp; 게임 블로그</span>
+                                    <span class="des">야구, 축구, 농구 등 신속한 신규업데이트</span>
+                                </a>                        
+                            </li>
+                            <li>
+                                <a href="https://web.archive.org/web/20141213215452/http://tattermedia.com/category/health_medical" target="_blank">
+                                    <img src="/2.0.0/partner/partners_039.png" alt="">
+                                    <span class="tit">가족을 생각하는 건강과 의학</span>
+                                    <span class="des">행복한 삶의 밑바탕엔 건강이 숨어있다.</span>
+                                </a>                        
+                            </li>
+                            <li>
+                                <a href="https://web.archive.org/web/20141213215452/http://tattermedia.com/category/living_food" target="_blank">
+                                    <img src="/2.0.0/partner/partners_049.png" alt="">
+                                    <span class="tit">맛과 멋. 생활과 요리</span>
+                                    <span class="des">전문 블로거들의 생생한 리뷰~ 맛집 포스트</span>
+                                </a>                        
+                            </li>
+                            <li>
+                                <a href="https://web.archive.org/web/20141213215452/http://tattermedia.com/category/life_culture" target="_blank">
+                                    <img src="/2.0.0/partner/partners_062.png" alt="">
+                                    <span class="tit">일상에서 문화까지</span>
+                                    <span class="des">어디서도 볼 수 없는 고급 문화컨텐츠</span>
+                                </a>                        
+                            </li>
+                            <li>
+                                <a href="https://web.archive.org/web/20141213215452/http://eto.co.kr/submain/entmain.asp" target="_blank">
+                                    <img src="/2.0.0/partner/partners_041.png" alt="">
+                                    <span class="tit">경제투데이 연예</span>
+                                    <span class="des">경제투데이 연예전문뉴스</span>
+                                </a>                        
+                            </li>
+                            <li>
+                                <a href="https://web.archive.org/web/20141213215452/http://kstarfashion.com/" target="_blank">
+                                    <img src="/2.0.0/partner/partners_057.png" alt="">
+                                    <span class="tit">스타패션</span>
+                                    <span class="des">국내 스타 및 셀러브리티의 패션 정보</span>
+                                </a>                        
+                            </li>
+                        </ul>
+                    </div>                
+                </div>     
+                <div class="contents KeyFeature" id="KeyFeature">
+                    <h3 class="marketing3_h3">Key feature</h3>
+                    <h4 class="marketing3_h4">ChatON Shop</h4>
+                    <p class="marketing3_p"><strong>Enjoy lovely and funny Anicons!</strong><br>
+					The ChatON Shop brings you a dynamic and cheerful chat experience!<br/>Various characters and Anicons deliver real emotion and fun to your chat. <br/>You can visit the ChatON Shop in the Plus menu or through the Anicon button in your chat room.
+					</p>
+                    <img src="/2.0.0/marketingV2/keyfrature_05.png" alt="" class="marketing3_img">
+                	<h4 class="marketing3_h4" id="KeyFeature2">ChatON LIVEpartner</h4>
+                    <p class="marketing3_p"><strong>Have some chat with LIVEpartner and exchange useful information.</strong><br>
+					You can get a wide range of useful information from LIVEpartner from AP, History Channel, Archdaily, Design Milk, and COEX.  <br/>Tap ChatON 'Settings &gt; LIVEpartner' and add a LIVEpartner. This is the easiest way to get the latest news and event and exhibition information.
+					</p>
+                    <img src="/2.0.0/marketingV2/keyfrature_03_v2.png" alt="" class="marketing3_img">                                      
+                	<h4 class="marketing3_h4" id="KeyFeature3">Translation</h4>
+                    <p class="marketing3_p"><strong>Chat with foreign buddies!</strong><br>
+					ChatON supports bi-direction translation of any pair of Korean, English, Chinese, French, Spanish, Italian, German, and Portuguese. <br/>Activate the Auto Translation function in advance, or tap and hold the speech bubble to select a preferred language. Learn foreign languages while having fun chatting.
+					</p>
+                    <img src="/2.0.0/marketingV2/keyfrature_04.png" alt="" class="marketing3_img">
+                	<h4 class="marketing3_h4" id="KeyFeature4">Multi-platform</h4>
+                    <p class="marketing3_p"><strong>Available on multiple platforms!</strong><br>
+					Regular updates are provided for multiple platforms, not only on Samsung devices. <br/>Available on all of iPhone / iPad, Blackberry, Windows mobile phones, Windows 8 PCs, Web, and Feature phones (only manufactured by Samsung). Use ChatON with up to 5 devices.
+					</p>
+                    <img src="/2.0.0/marketingV2/keyfrature_01.png" alt="" class="marketing3_img">
+                    
+                	<!-- h4 class="marketing3_h4" id="KeyFeature5">Anicon</h4>
+                    <p class="marketing3_p"><strong>Add some fun and cute Anicons.</strong><br>
+					Express yourself with a wide collection of character images and hundreds of moving stickers! Send your feelings graphically. <br/>Download Anicons from &quot;More > Download > Anicon&quot; and have an interactive fun chat.
+					</p>
+                    <img src="https://i0.chatoncdn.com/2.0.0/marketingV2/keyfrature_02.png" alt="" class="marketing3_img" -->
+                               
+                </div>
+                            
+			</div>
+		</section>
+		</div>
+	</div>
+	
+
+<script type="text/javascript">
+	var _subwm = {
+			SupportWindowobj : null,
+			PopnoticeWindowobj : null,
+			showSupportWindow : function (){
+				$("div.mdScreen").show();
+				if(_wm.SupportWindowobj == undefined || _wm.SupportWindowobj == null){
+				
+					_wm.SupportWindowobj = new SupportWindow(true);	
+					_wm.SupportWindowobj.initialize();
+					_wm.SupportWindowobj.show();
+					
+					}else{
+						
+						_wm.SupportWindowobj.initialize();
+						_wm.SupportWindowobj.show();
+					}
+			},
+			
+			showindexNoticeWindow : function(noticid) {
+				$("div.mdScreen").show();
+				if(_wm.PopnoticeWindowobj == undefined || _wm.PopnoticeWindowobj == null){
+				
+					_wm.PopnoticeWindowobj = new Popnotice();	
+					_wm.PopnoticeWindowobj.initialize();
+					_wm.PopnoticeWindowobj.show(noticid);
+					
+					}else{
+						
+						_wm.PopnoticeWindowobj.initialize();
+						_wm.PopnoticeWindowobj.show(noticid);
+					}
+			
+			}
+			
+		
+		};
+		function selectlang_submit(){
+			var obj = document.getElementById("selectlang");
+			var params = ("" != window.location.search.substring(1))?"?" + window.location.search.substring(1):"";
+			
+//			params = params.replace(/(\?|\&)+hmenu=[^& ].*|(\?|\&)+smenu=[^& ].*|(\?|\&)+sid=[^& ].*|(\?|\&)+bid=[^& ].*|(\?|\&)+g=[^& ].*|(\?|\&)+_common_check_sso_login=[^& ].*|(\?|\&)+_common_check_sso_logout=[^& ].*/gi, "");
+			params = params.replace(/(\?|\&)+hmenu=[^&]*|(\?|\&)+smenu=[^&]*|(\?|\&)+sid=[^&]*|(\?|\&)+bid=[^&]*|(\?|\&)+g=[^&]*|(\?|\&)+_common_check_sso_login=[^&]*|(\?|\&)+_common_check_sso_logout=[^&]*|(\?|\&)+modeblock=[^&]*/gi, "");	//불필요한 param 제거
+			params = params.replace(/\?|\&/, "?");	 // ?가 없고 &만 있다면 첫번째 &를 ?로 변환 
+				
+			obj.action += params;
+			obj.submit();
+		};
+
+		function supportFrm_submit(){
+			 var obj = document.getElementById("supportFrm");
+		     obj.submit();
+		};
+		function aboutusFrm_submit(){
+			 var obj = document.getElementById("aboutus");
+			 obj.submit();
+		};
+		
+		if(CHATON_HEADER.beta && !CHATON_HEADER.alert){
+			//$("#bannerNh3").find("a").attr("href","https://web.archive.org/web/20141213215452/http://content.samsung.com/kr/contents/aboutn/chatOnIntro.do");
+			$("#bannerNh3").find("a").attr("href","javascript:aboutusFrm_submit();");
+			$("a#bannerSupport").attr("href","javascript:supportFrm_submit();");
+			//$("#bannerNh3").find("a").attr("target","_blank");
+			$("#bannerNh3").show();
+		}else{
+			$("#bannerNh3").hide();
+			$("a#bannerSupport")
+			.bind("click", function() {
+				_subwm.showSupportWindow();
+			});
+		}
+</script>
+<form name="selectlang" id="selectlang" method="post" autocomplete="off" action="selectlang.html">
+	<div id="ncomui-footer">
+		<div class="ncomui-align-content">
+			<div class="ncomui-footer-section">
+			<!-- http://stg.www.samsungn.com/static/common/assets/common/icon_.gif -->
+				<div class="slecetLang">
+					 <a href="javascript:selectlang_submit();" class="btnSelectLang">
+						<span>
+							
+							<strong class="nation">
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									
+								
+									English
+								
+									
+								
+									
+								
+									
+								
+									
+								
+							</strong>
+						</span>
+					</a>
+				</div>
+			</div>
+			<div class="ncomui-footer-nav">
+			</div>
+		</div>
+	</div>
+	</form>
+	<form id="supportFrm" name="supportFrm" method="post" action="https://web.archive.org/web/20141213215452/http://help.content.samsung.com/csweb/auth/gosupport.do">
+	    <input type="hidden" id="serviceCd" name="serviceCd" value="chaton"/>
+	    <input type="hidden" id="targetUrl" name="targetUrl" value="/faq/searchFaq.do"/>
+	    <input type="hidden" id="chnlCd" name="chnlCd" value="web"/>
+	    <input type="hidden" id="_common_check_sso_login" name="_common_check_sso_login" value="false"/>
+	    <input type="hidden" id="_common_check_sso_logout" name="_common_check_sso_logout" value="true"/>
+	    <input type="hidden" id="_common_country" name="_common_country" value="US"/>
+	    <input type="hidden" id="_common_lang" name="_common_lang" value="en_gb"/>
+	</form>
+	<form id="aboutus" name="aboutus" method="post" action="https://web.archive.org/web/20141213215452/http://content.samsung.com/kr/contents/aboutn/chatOnIntro.do">
+	    <input type="hidden" id="_common_country" name="_common_country" value="US"/>
+	    <input type="hidden" id="_common_lang" name="_common_lang" value="en_gb"/>
+	</form>
+</div>
+<!-- Support 시작 -->
+<!-- article class="popupLayer popupLayerSupport" id="popupLayerSupport" style="display:none;">
+	<header  class="head">
+		<h3 class="tit">Support</h3>
+		<div class="btn"><a class="close" href="javascript:;">Close</a></div>
+	</header>
+	<div class="popupBody">
+		<div class="loading" style="display:none;">로딩중....</div>
+		<div class="tabMenu">
+			<ul>
+				<li class="faq on"><a href="javascript:;" class="">Help</a></li>
+				<li class="contact"><a href="javascript:;" class="">Contact us</a></li>
+			</ul>
+			 <h3 class="tit">FAQ</h3>
+		</div>
+		<form  name='' method='post'   action='/setting_sendmail.html'  target='ifraMail' enctype='multipart/form-data' >
+		<input type='hidden' name='msisdn' id="msisdn" value='' />
+		<input type='hidden' name='userAgent'  id="userAgent" value='' />
+		<input type='hidden' name='category'  id="category" value='' />
+		<input type='hidden' name='attached'  id="attached" value='' />
+		<div class="sendContact ctnSupport">
+			<dl class="formItem">
+				<dt class="itemH">Category</dt>
+				<dd class="itemD Category">
+					<div class="uiSelectMenu">
+						<a href="javascript:;" class="btnSel"><span>General</span></a>
+						<ul class="optList">
+							<li val="0"><a href="javascript:;" >General</a></li>
+							<li val="1"><a href="javascript:;">Register</a></li>
+							<li val="2"><a href="javascript:;">Error</a></li>
+							<li val="3"><a href="javascript:;" val="3">Suggestion</a></li>
+						</ul>
+					</div>
+				</dd>
+				<dt class="itemH"><label for="contents">Contents</label></dt>
+				<dd class="itemD Contents">
+					<div class="inputTextArea">
+						<textarea class="textArea textAreaFocus" cols="50" rows="5">Enter contents</textarea>
+					</div>
+					<div class="addFile">
+						<div class="msg">Attach a screenshot of the error <span class="file">(jpg, png)</span></div>
+						<div class="btn">
+							<span style="display:none;"></span>
+							<input class="inputFile" type="file">
+							<a class="btnWhiteNormal btnAddPhoto" href="javascript:;"><span>+ Add photo</span></a>
+						</div>
+						<div class="fileName" style="display:none">
+							<em class="ico"></em>
+							<span class="txt">XXX.jpg</span>
+						</div>
+					</div>
+				</dd>
+				<dt class="itemH"><label for="senderEmail">Sender</label></dt>
+				<dd class="itemD Sender">
+					<div class="inputTextWrap">
+						<input class="inputText inputTextFocus" type="text" value="Email">
+					</div>
+					<p class="msg">Thank you for your report, which will be used for improving our service.</p>
+				</dd>
+			</dl>
+			<div class="btnList">
+				<a href="javascript:;" class="btnSetOrange"><span>Send</span></a>
+			</div>
+		</div>
+		</form>
+		
+		<div class="ctnFaq ctnSupport">
+			<div class="inputSchBox inputSchBoxFaq">
+				<div class="inputTextWrap"><input type="text" class="inputText keyword" value="Enter a keyword or question" title="Enter a keyword or question"></div>
+				<a class="btnDel" href="javascript:;">Delete</a>
+				<a class="btnSch" href="javascript:;">Search</a>
+			</div>
+			
+			<div class="faqListBox">
+				<div class="faqSchResultNo" style="display:none;">
+					<div class="listBack">
+						<a class="btnBack" href="javascript:;"><em class="ico"></em><span class="txt">Back</span></a>
+					</div>
+					<div class="msg">No result</div>
+				</div>
+ 
+						<ul class="faqList">
+					   		 <div id="SupportWindow_ctnFaq_faqList_div" style="display:none;">
+								<li id = "FAQDATAID">
+									<a href="javascript:;" class="hTit"><span class="ico">&gt;</span><span class="tit">FAQTITLEDATA</span></a>
+									<div class="msg">
+										FAQDTLDATA
+									</div>
+								</li>
+							 </div>
+						</ul>
+
+			</div>
+		</div>
+		
+		
+	</div>
+</article -->
+<!-- Support 끝 -->
+<!-- Notice start -->
+<!-- article class="popupLayer popupLayerSupport"  id="popupLayerNotice" style="display:none;">
+	<header  class="head">
+		<h3 class="tit">Notice</h3>
+		<div class="btn"><a class="close" href="javascript:;" title="Close">Close</a></div>
+	</header>
+	<div class="popupBody">
+	
+		<div class="ctnNotice">
+			<div class="inputSchBox inputSchBoxFaq">
+				<div class="inputTextWrap"><input type="text" class="inputText keyword" value="Enter a keyword or question"  title="Enter a keyword or question" /></div>
+				<a class="btnDel" href="javascript:;">Delete</a>
+				<a class="btnSch" href="javascript:;">Search</a>
+			</div>
+			
+			<div class="faqListBox">
+				<div class="faqSchResultNo" style="display:none;">
+					<div class="listBack">
+						<a class="btnBack" href="javascript:;"><em class="ico"></em><span class="txt">Back</span></a>
+					</div>
+					<div class="msg">No result</div>
+				</div>
+                <ul class="faqList">
+                    <div id="NoticeWindow_List_div" style="display:none;">
+                        <li>
+                            <a href="javascript:;" class="hTit"><span class="ico">&gt;</span><span class="icoN"></span><span class="tit">What is ChatOn?</span></a><span class="date">2012/11/05</span>
+                            <div class="msg">
+                                <p><strong class="keyword">ChatON</strong> is a smart messaging application that enables you to have better relationships with your buddies or groups regardless of their device platform.</p>
+                                <p>The phone number based feature allows you to get your friends easily from your contacts without separate buddy registration.</p>
+                            </div>
+                        </li>
+                    </div>
+                </ul>
+			</div>
+		</div>
+	</div>
+</article -->
+<!-- Notice end -->
+<!-- 다운로드 팝업 -->
+
+
+
+<script>
+$(document).ready(function() {	
+	function downloadSelectPop(K) {
+		$(".downloadSelectPop").css("display","none")
+		$(".downloadSelectPop"+K).css("display","block").find(".pClose").focus();
+	};
+	
+	$(".banner .bannerBox1").bind("click", function(){
+		downloadSelectPop(1);
+	});
+	$(".banner .bannerBox2").bind("click", function(){
+		downloadSelectPop(2);
+	});
+	$(".banner .bannerBox3").bind("click", function(){
+		downloadSelectPop(3);
+	});
+	$(".banner .bannerBox4").bind("click", function(){
+		downloadSelectPop(4);
+	});
+	$(".banner .bannerBox5").bind("click", function(){
+		downloadSelectPop(5);
+	});
+	$(".banner .bannerBox6").bind("click", function(){
+		downloadSelectPop(6);
+	});
+	 
+	
+	$(".downloadSelectPop .pClose").bind("click", function(){
+		$(".downloadSelectPop").css("display","none")
+		$("#btnClosePopupLayerDownload").focus();
+	});
+	
+	$(".popupLayerDownload .supportDevice .btnSel").bind("click", function(){
+		$(this).toggleClass("btnSelOn");
+		$(".popupLayerDownload .listBox").toggle();
+	});
+		
+	$("#btnClosePopupLayerDownload").bind("click", function(){
+		$(".popupLayerDownload")
+			.find("btnSel").removeClass("btnSelOn").end()
+			.find(".listBox").hide().end()
+			.hide();
+		$(".mdScreen").hide();
+		$(".downloadSelectPop").hide();
+		$("body").css({"overflow":"auto","overflow-y":"","overflow-x":""});
+		$("#btnChatonDownload").focus();
+		return false;
+	}); 
+	/*
+	$("#btnClosePopupLayerPCDownload").bind("click", function(){
+		$(".popupLayerPCDownload").hide();
+		$(".mdScreen").hide();
+		$("body").css("overflow","auto");
+		return false;
+	}); 	
+	*/
+	/*
+	if(navigator.userAgent.match(/BlackBerry/i)){
+		$("#bbtdown1").attr("href","https://web.archive.org/web/20141213215452/http://www.chaton.com/bbtouch");
+		$("#bbntdown1").attr("href","https://web.archive.org/web/20141213215452/http://www.chaton.com/bbqwerty");
+	}else{
+		$("#bbtdown1").attr("href","https://web.archive.org/web/20141213215452/http://www.chaton.com/bbtouch4pc");
+		$("#bbntdown1").attr("href","https://web.archive.org/web/20141213215452/http://www.chaton.com/bbqwerty4pc");	
+	}
+	*/	
+	/*
+	$("#alarm_win").bind("click", function(){		
+	
+		if (navigator.userAgent.toLowerCase().indexOf("chrome") != -1) {
+			window.open("/alarm_win","_blank"); 
+			return false;
+		}
+	});
+	$("#alarm_mac").bind("click", function(){
+		if (navigator.userAgent.toLowerCase().indexOf("chrome") != -1) {
+			window.open("/alarm_mac","_blank"); 
+			return false;
+		}		
+	});
+	 */
+	 
+});
+function closeDown(){
+	$(".popupLayerPCDownload").hide();
+	$(".mdScreen").hide();
+	$("body").css({"overflow":"auto","overflow-y":"","overflow-x":""});
+	$("#btnChatonPCDownload").focus();
+	return false;
+}
+function btnChatonDownload(){
+//$("#btnChatonDownload").bind("click", function(){
+	$(".downloadSelectPop").hide();
+	var de = document.documentElement;
+	var be = document.body;		
+	var wrapHeight = $(".wrap").height();
+	var scrollY = document.all ? (!de.scrollTop ? be.scrollTop : de.scrollTop) : (window.pageYOffset ? window.pageYOffset : window.scrollY);
+	var overflowH = false;
+	var	overflowW = false;						
+	var positionT = "fixed"
+	var pTop = ($(window).height() - 375)/2;	
+	var pLeft = ($(window).width() - 442)/2;	
+	if($(window).height() < 375){
+		overflowH = true;
+		pTop = scrollY;
+		positionT = "absolute";
+	}
+	if(wrapHeight - scrollY < 375){
+		overflowH = true;
+		pTop = wrapHeight - 375;
+		positionT = "absolute";
+	}
+	if($(window).width() < 442){
+		overflowW = true;
+		pTop = ($(window).height() - 375)/2 + scrollY;
+		pLeft = 0;
+		positionT = "absolute";	
+		if($(window).height() < 375){
+			overflowH = true;
+			pTop = scrollY;
+		}
+		if(wrapHeight - scrollY < 375){
+			overflowH = true;
+			pTop = wrapHeight - 375;
+		}
+	}	
+	if(positionT == "fixed"){
+		$("body").css("overflow","hidden");
+	}else{
+		if($("#chatTabContents:visible").length > 0){
+			$("body").css("overflow","");
+		}else{
+			if(overflowH && overflowW == false){
+				$("body").css({"overflow-y":"auto","overflow-x":"hidden"});	
+			}
+			if(overflowW && overflowH == false){
+				$("body").css({"overflow-y":"hidden","overflow-x":"auto"});	
+			}
+			if(overflowH && overflowW){
+				$("body").css("overflow","auto");
+			}
+		}				
+	}		
+	$(".mdScreen ").show()
+	$(".popupLayerDownload")
+	.css({"position":positionT,"left":pLeft +"px","top":pTop +"px"})
+	.draggable("enable").draggable({containment:"body",handle:'header.head'}).show();
+	$("#btnClosePopupLayerDownload").focus();
+}
+//}); 
+function btnChatonPCDownload(){
+//$("#btnChatonPCDownload").bind("click", function(){
+	var de = document.documentElement;
+	var be = document.body;		
+	var wrapHeight = $(".wrap").height();
+	var scrollY = document.all ? (!de.scrollTop ? be.scrollTop : de.scrollTop) : (window.pageYOffset ? window.pageYOffset : window.scrollY);
+	var overflowH = false;
+	var	overflowW = false;						
+	var positionT = "fixed"
+	var pTop = ($(window).height() - 315)/2;	
+	var pLeft = ($(window).width() - 442)/2;	
+	if($(window).height() < 315){
+		overflowH = true;
+		pTop = scrollY;
+		positionT = "absolute";
+	}
+	if(wrapHeight - scrollY < 315){
+		overflowH = true;
+		pTop = wrapHeight - 315;
+		positionT = "absolute";
+	}
+	if($(window).width() < 442){
+		overflowW = true;
+		pTop = ($(window).height() - 315)/2 + scrollY;
+		pLeft = 0;
+		positionT = "absolute";	
+		if($(window).height() < 315){
+			overflowH = true;
+			pTop = scrollY;
+		}
+		if(wrapHeight - scrollY < 315){
+			overflowH = true;
+			pTop = wrapHeight - 315;
+		}
+	}	
+	if(positionT == "fixed"){
+		$("body").css("overflow","hidden");
+	}else{
+		if($("#chatTabContents:visible").length > 0){
+			$("body").css("overflow","");
+		}else{
+			if(overflowH && overflowW == false){
+				$("body").css({"overflow-y":"auto","overflow-x":"hidden"});	
+			}
+			if(overflowW && overflowH == false){
+				$("body").css({"overflow-y":"hidden","overflow-x":"auto"});	
+			}
+			if(overflowH && overflowW){
+				$("body").css("overflow","auto");
+			}
+		}				
+	}				
+	$(".mdScreen ").show()
+	$(".popupLayerPCDownload")
+	.css({"position":positionT,"left":pLeft +"px","top":pTop +"px"})
+	.draggable("enable").draggable({containment:"body",handle:'header.head'}).show();
+	$("#btnClosePopupLayerPCDownload").focus();
+	$(".popupLayerPCDownload").find(".link").each(function(){
+		if($(this).height() < 20){$(this).siblings(".os").css("margin-top","22px")}
+	});
+}
+//}); 	
+</script>
+<article class="popupLayer popupLayerPCDownload" style="display:none">
+	<header class="head">
+		<h3 class="tit">ChatON App Download</h3>
+		<div class="btn"><a class="close" id="btnClosePopupLayerPCDownload" href="#url" onclick="closeDown();" title="Close">Close</a></div>
+	</header>
+	<div class="popupBody">
+		
+		<div class="download">
+			<div class="downloadMsg">ChatON Alarm is an application that gives real-time notifications of new messages on your PC.<br/>You can start a chat with the buddy after you use the application then view new messages through a notification pop-up window on your PC.</div>
+			<div class="bannerWrap">
+				<div class="banner">
+					<a href="/web/20141213215452/https://web.samsungchaton.com/alarm_win" class="bannerBox  bannerBox" id="alarm_win">
+						<div class="ico"></div>
+						<div class="os">For Windows</div>
+						<div class="link">Windows XP or higher version</div>
+					</a>
+					<a href="/web/20141213215452/https://web.samsungchaton.com/alarm_mac" class="bannerBox bannerBox1" id="alarm_mac">
+						<div class="ico"></div>
+						<div class="os">For Mac</div>
+						<div class="link">Mac OS 10.6 or higher version</div>
+					</a>				
+				</div>	
+			</div>
+		</div>
+		
+	</div>
+</article>
+
+<article class="popupLayer popupLayerDownload" style="display:none">
+	<header class="head">
+		<h3 class="tit">ChatON App Download</h3>
+		<div class="btn"><a class="close" id="btnClosePopupLayerDownload" href="javascript:;" title="Close">Close</a></div>
+	</header>
+	<div class="popupBody">
+		
+		<div class="download">
+			<div class="downloadMsg">Enjoy ChatON on your mobile phone.<br/> Download the ChatON app using the link below if you haven't tried yet. Move to the download site, if you click on the app store link.</div>
+			<div class="supportDevice">
+				<a class="btnSel" href="javascript:;"><span class="name">Supported Devices</span><em class="ico"></em></a>
+				<div class="listBox" style="display:none;">
+					<h3>Android</h3> 
+					<p>All devices above OS (Foryo)<br>Ex. Galaxy-<sp>S/S2/S3/S4/Note/Tap</sp></p>
+					<h3>Bada </h3>
+					<p>All devices above OS 2.0<br>Ex. Wave-1/2/3/M/Y </p>
+					<h3>iOS</h3>
+					<p>All devices above OS 4.2<br>Ex. iPhone/iPod/iPad</p>
+					<h3>BB </h3>
+					<p>Touch device  above OS6<br>Non-touch device OS5 <br>Ex. curve -8520/9300/9360 <br><span>Bold - 9780/9700/9900</span><br><span>Torch -9800/9810</span>  </p>
+				</div>
+			</div>
+			<div class="bannerWrap">
+				<div class="banner">
+					<a href="javascript:;" class="bannerBox  bannerBox1">
+						<div class="ico"></div>
+						<!-- <div class="os">Google Android</div> -->
+						<div class="link">Samsung Apps</div>
+					</a>
+					<a href="javascript:;" class="bannerBox bannerBox2">
+						<div class="ico"></div>
+						<div class="os">Samsung Bada</div>
+						<div class="link">Samsung Apps</div>
+					</a>
+					<a href="javascript:;" class="bannerBox bannerBox3">
+						<div class="ico"></div>
+						<div class="os">Google Android</div>
+						<div class="link">Google Play</div>
+					</a>
+					<a href="javascript:;" class="bannerBox bannerBox4">
+						<div class="ico"></div>
+						<div class="os">Blackberry</div>
+						<div class="link">App World</div>
+					</a>
+					<a href="javascript:;" class="bannerBox bannerBox5">
+						<div class="ico"></div>
+						<div class="os">Apple iOS</div>
+						<div class="link">App store</div>
+					</a>
+					<a href="javascript:;" class="bannerBox bannerBox6">
+						<div class="ico"></div>
+						<div class="os">MS Windows mobile</div>
+						<div class="link">Download</div>
+					</a>
+				</div>	
+			</div>			
+			
+			<!-- 팝업1 구글삼성 안드-->
+			<div class="downloadSelectPop downloadSelectPop1">
+				<div class="hTit">
+					<div class="title">ChatON for Android Samsung Apps</div>
+					<div class="btn">
+						<a href="javascript:;" class="pClose" title="Close">Close</a>
+					</div>
+				</div>
+				<div class="ctnBox">
+					<div class="downloadBannerWrap">
+						<a href="https://web.archive.org/web/20141213215452/http://www.samsungapps.com/topApps/topAppsDetail.as?productId=000000408953" target="_blank" class="downloadBtn downloadBtn1">
+							<div class="ico"></div>
+							<div class="tit">Download</div>
+							<div class="msg">for Global</div>
+						</a>
+						<a href="javascript:;" class="downloadBtn downloadBtn2 downloadBtndim">
+							<div class="ico"></div>
+							<div class="tit">Download</div>
+							<div class="msg">for Canada</div>
+						</a>
+					</div>
+				</div>
+				<div class="bot"></div>
+			</div>
+			 
+			<!-- 팝업 삼성바다-->
+			<div class="downloadSelectPop downloadSelectPop2">
+				<div class="hTit">
+					<div class="title">ChatON for Samsung Bada</div>
+					<div class="btn">
+						<a href="javascript:;" class="pClose" title="Close">Close</a>
+					</div>
+				</div>
+				<div class="ctnBox">
+					<div class="downloadBannerWrap">
+						<a href="https://web.archive.org/web/20141213215452/http://www.samsungapps.com/topApps/topAppsDetail.as?productId=G00001956962" target="_blank" class="downloadBtn downloadBtn1">
+							<div class="ico"></div>
+							<div class="tit">Download</div>
+							<div class="msg">for Global</div>
+						</a>
+						<a href="javascript:;" class="downloadBtn downloadBtn2 downloadBtndim">
+							<div class="ico"></div>
+							<div class="tit">Download</div>
+							<div class="msg">for Canada</div>
+						</a>
+					</div>
+				</div>
+				<div class="bot"></div>
+			</div>
+			 
+			<!-- 팝업3 구글 안드로이드 마켓-->
+			<div class="downloadSelectPop downloadSelectPop3">
+				<div class="hTit">
+					<div class="title">ChatON for Android</div>
+					<div class="btn">
+						<a href="javascript:;" class="pClose" title="Close">Close</a>
+					</div>
+				</div>
+				<div class="ctnBox">
+					<div class="downloadBannerWrap">
+						<a href="https://web.archive.org/web/20141213215452/https://play.google.com/store/apps/details?id=com.sec.chaton" target="_blank" class="downloadBtn downloadBtn1">
+							<div class="ico"></div>
+							<div class="tit">Download</div>
+							<div class="msg">for Global</div>
+						</a>
+						<a href="javascript:;" class="downloadBtn downloadBtn2 downloadBtndim">
+							<div class="ico"></div>
+							<div class="tit">Download</div>
+							<div class="msg">for Canada</div>
+						</a>
+					</div>
+				</div>
+				<div class="bot"></div>
+			</div>
+			
+			<!-- 팝업4 블랙베리-->
+			<div class="downloadSelectPop downloadSelectPop4">
+				<div class="hTit">
+					<div class="title">ChatON for Blackberry</div>
+					<div class="btn">
+						<a href="javascript:;" class="pClose" title="Close">Close</a>
+					</div>
+				</div>
+				<div class="ctnBox">
+					<div class="downloadBannerWrap">
+						<a href="https://web.archive.org/web/20141213215452/http://appworld.blackberry.com/webstore/content/84368/" target="_blank" class="downloadBtn downloadBtn1">
+							<div class="ico"></div>
+							<div class="tit">Download</div>
+							<div class="msg">for Global</div>
+						</a>
+						<a href="javascript:;" class="downloadBtn downloadBtn2 downloadBtndim">
+							<div class="ico"></div>
+							<div class="tit">Download</div>
+							<div class="msg">for Canada</div>
+						</a>
+					</div>
+					<div>Please type this URL on your Blackberry.<br/><p><a href="https://web.archive.org/web/20141213215452/http://www.chaton.com/download.html"><font color="blue"><span>http://www.chaton.com/download.html</span></font></a></p></p></div>
+					<div class="bbalert">The APN needs to be set to use this service when connected to 3G network. Ask your service provider for your APN</div>
+				</div>
+				<div class="bot"></div>
+			</div>
+			
+			
+			<!-- 팝업5 애플iOS-->
+			<div class="downloadSelectPop downloadSelectPop5">
+				<div class="hTit">
+					<div class="title">ChatON for Apple iOS</div>
+					<div class="btn">
+						<a href="javascript:;" class="pClose" title="Close">Close</a>
+					</div>
+				</div>
+				<div class="ctnBox">
+					<div class="downloadBannerWrap">
+						<a href="https://web.archive.org/web/20141213215452/http://itunes.apple.com/app/chaton/id486344680" target="_blank" class="downloadBtn downloadBtn1">
+							<div class="ico"></div>
+							<div class="tit">Download</div>
+							<div class="msg">for Global</div>
+						</a>
+						<a href="javascript:;" class="downloadBtn downloadBtn2 downloadBtndim">
+							<div class="ico"></div>
+							<div class="tit">Download</div>
+							<div class="msg">for Canada</div>
+						</a>
+					</div>
+				</div>
+				<div class="bot"></div>
+			</div>
+		
+		
+		
+			<!-- 팝업6 MS-->
+			<div class="downloadSelectPop downloadSelectPop6">
+				<div class="hTit">
+					<div class="title">ChatON for Window Phone</div>
+					<div class="btn">
+						<a href="javascript:;" class="pClose" title="Close">Close</a>
+					</div>
+				</div>
+				<div class="ctnBox">
+					<b>Windows Mobile 6.5</b><br/><br/><p>Windows Mobile 6.5 supports Omnia 2 which is available only in the Republic of Korea.<br/>Please access the URL  <a href="https://web.archive.org/web/20141213215452/http://www.chaton.com/wm65"><font color="blue"><span>http://www.chaton.com/wm65</span></font></a> and download ChatON on your device.</p><br/><b>Windows Phone 7</b><br/><br/><p>Windows Phone 7 is currently supporting only Samsung devices, but we are planning to expand the service to the other devices soon.<br>You can download ChatON with your Samsung Devices at the Samsung Zone in the Market Place.<br/>We hope you will enjoy ChatON’s cross platform experience with your Samsung Windows Phone.</p></div>
+				<div class="bot"></div>
+			</div> 		
+		
+			
+		</div>
+		
+	</div>
+</article>
+ 
+<!-- 모달윈도우 배경 -->
+<div class="mdScreen"></div>
+<!-- video 1 -->
+<div class="video_popup video_pop1">
+	<header class="video_popup_head">      
+        <h4>Tutorial Video</h4>
+        <a href="#none" class="btn_close"><img src="/2.0.0/index_frame_close.png" alt="Close"></a>
+    </header>
+    <div class="video_popup_body">
+    	<iframe width="590" height="332" src="/web/20141213215452if_/https://web.samsungchaton.com/" frameborder="0" style="background:#000;" title="Tutorial Video" allowfullscreen></iframe>
+    </div>
+    <a href="#none" class="btn_close"><img src="/2.0.0/index_frame_close.png" alt="Close"></a>
+</div>
+<!-- // video 1 -->
+
+<!-- video 2 -->
+<div class="video_popup video_pop2">
+	<header class="video_popup_head">      
+        <h4>Lifestyle Video</h4>
+        <a href="#none" class="btn_close"><img src="/2.0.0/index_frame_close.png" alt="Close"></a>
+    </header>
+    <div class="video_popup_body">
+    	<iframe width="590" height="332" src="/web/20141213215452if_/https://web.samsungchaton.com/" frameborder="0" style="background:#000;" title="Lifestyle Video" allowfullscreen></iframe>
+    </div>
+    <a href="#none" class="btn_close"><img src="/2.0.0/index_frame_close.png" alt="Close"></a>
+</div>
+<!-- // video 2 -->
+
+<!-- video 3 -->
+<div class="video_popup video_pop3"> 
+	<header class="video_popup_head">                   
+        <h4>Samsung ATIV</h4>
+        <a href="#none" class="btn_close"><img src="/2.0.0/index_frame_close.png" alt="Close"></a>
+    </header>
+    <div class="video_popup_body">
+    	<iframe width="800" height="450" src="/web/20141213215452if_/https://web.samsungchaton.com/" frameborder="0" style="background:#000;" title="Samsung ATIV" allowfullscreen></iframe>
+    </div>
+    <a href="#none" class="btn_close"><img src="/2.0.0/index_frame_close.png" alt="Close"></a>
+</div>
+<!-- // video 3 -->
+<!-- video 4 -->
+<div class="video_popup" id="video_mode_play"> 
+	<header class="video_popup_head">                   
+        <h4>ChatON Video</h4>
+        <a href="#none" class="btn_close"><img src="/2.0.0/index_frame_close.png" alt="Close"></a>
+    </header>
+    <div class="video_popup_body">
+    	<iframe id="video_mode_ifr" width="590" height="332" src="/web/20141213215452if_/https://web.samsungchaton.com/" frameborder="0" title="ChatON Video" style="background:#000;" allowfullscreen></iframe>
+    </div>
+    <a href="#none" class="btn_close"><img src="/2.0.0/index_frame_close.png" alt="Close"></a>
+</div>
+<!-- // video 4 -->
+<!-- // vedio more -->
+<article class="popupLayer popupLayerAlert" id="singoutAlert" style="display:none">
+	<header class="head">
+		<h5 class="tit">Alert</h5>
+		<div class="handle"></div>
+		<div class="btn">
+            <a class="close" href="javascript:;">
+            	<img src="/2.0.0/blank.png" alt="Close">
+            </a>
+        </div>
+	</header>
+	<div class="popupBody">
+		<div class="msg">The ChatON Admin has prevented your access to ChatON Web due to spam-like or irregular activities. Please contact chatonguard@samsung.com for further detail.</div>
+		<div class="btnList">
+			 <a id="alert_btn_area_btn1" class="btnWhiteNormal" href="javascript:;"><span>OK</span></a>
+		</div>
+	</div>
+    <a class="closeWaBtn" href="javascript:;"><img src="/2.0.0/blank.png" alt="Close"></a>
+</article>
+</body>

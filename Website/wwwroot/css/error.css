@@ -1,0 +1,104 @@
+@charset "utf-8";
+
+
+/* Error Message */
+.errorLayout {
+    width: 700px;
+    margin: 0 auto;
+}
+
+.errorMessage {
+    width: 700px;
+    background: url('/images/common/error/bg_ercenter.gif') repeat-y left;
+    font-weight: normal;
+    text-align: left;
+    color: #333333;
+    margin: 184px auto 0 auto;
+    padding: 0;
+}
+
+.errorMessage .Top {
+    width: 700px;
+    height: 70px;
+    background: url(/images/common/error/bg_ertop.gif) no-repeat left top;
+}
+
+.errorMessage h1 {
+    font-weight: bold;
+    color: #333333;
+    font-size: 20px;
+    font-family: Arial;
+    margin: 20px 0 0 20px;
+    height: 29px;
+    padding: 20px 0 0 0px;
+    *padding: 0 0 0 0;
+}
+
+.errorMessage h1 img {
+    vertical-align: middle;
+}
+
+.errorMessage .Top .InfoImg {
+    margin: 0 15px 0 0;
+}
+
+.errorMessage .contentMessageER {
+    clear: both;
+    font-family: Arial;
+    font-size: 14px;
+    line-height: 22px;
+    margin: 14px 0 29px 66px;
+    width: 566px;
+    color: #333333;
+}
+
+.errorMessage .contentMessageER p {
+    margin: 8px 0 0 0;
+    font-family: Arial;
+}
+
+.errorMessage .contentMessageER p a:link {
+    font-size: 14px;
+    font-weight: bold;
+    color: #356096;
+    text-decoration: underline;
+}
+
+.errorMessage .contentMessageER p a:active {
+    font-size: 14px;
+    font-weight: bold;
+    color: #356096;
+    text-decoration: underline;
+}
+
+.errorMessage .contentMessageER p a:visited {
+    font-size: 14px;
+    font-weight: bold;
+    color: #356096;
+    text-decoration: underline;
+}
+
+.errorMessage .Bottom {
+    width: 700px;
+    height: 4px;
+    background: url('/images/common/error/bg_erbottom.gif') no-repeat left bottom;
+}
+
+
+.appWarning {
+    background: #fef6e2;
+    padding: 10px 10px 10px 10px;
+    margin: 14px 0 0 0;
+    border: 2px solid #E85A13;
+}
+
+.appWarning ul li {
+    zoom: 1;
+    background: url('/images/common/error/ico_warning.gif') no-repeat;
+    padding-left: 22px;
+    font-family: tahoma;
+    font-size: 11px;
+    font-weight: bold;
+    color: #f15202;
+    line-height: 16px;
+}

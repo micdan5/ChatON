@@ -1,0 +1,2755 @@
+  /* NCOMUI modify : 2013-02-13 */
+
+  @font-face {
+      font-family: 'PFSquareSansProBold';
+      src: url("/static/ncomui/font/pfsquaresanspro-bold-webfont.eot");
+      src: url("/static/ncomui/font/pfsquaresanspro-bold-webfont.eot#iefix") format("embedded-opentype"), local(â€»), url("/static/ncomui/font/pfsquaresanspro-bold-webfont.woff") format("woff"), url("/static/ncomui/font/pfsquaresanspro-bold-webfont.ttf") format("truetype"), url("/static/ncomui/font/pfsquaresanspro-bold-webfont.svg#PFSquareSansProBold") format("svg");
+      font-weight: normal;
+      font-style: normal
+  }
+
+  @font-face {
+      font-family: 'PFSquareSansProRegular';
+      src: url("/static/ncomui/font/pfsquaresanspro-regular-webfont.eot");
+      src: url("/static/ncomui/font/pfsquaresanspro-regular-webfont.eot#iefix") format("embedded-opentype"), local(â€»), url("/static/ncomui/font/pfsquaresanspro-regular-webfont.woff") format("woff"), url("/static/ncomui/font/pfsquaresanspro-regular-webfont.ttf") format("truetype"), url("/static/ncomui/font/pfsquaresanspro-regular-webfont.svg#PFSquareSansProRegular") format("svg");
+      font-weight: normal;
+      font-style: normal
+  }
+
+  @font-face {
+      font-family: 'PFSquareSansProMedium';
+      src: url("/static/ncomui/font/pfsquaresanspro-medium-webfont.eot");
+      src: url("/static/ncomui/font/pfsquaresanspro-medium-webfont.eot#iefix") format("embedded-opentype"), local(â€»), url("/static/ncomui/font/pfsquaresanspro-medium-webfont.woff") format("woff"), url("/static/ncomui/font/pfsquaresanspro-medium-webfont.ttf") format("truetype"), url("/static/ncomui/font/pfsquaresanspro-medium-webfont.svg#PFSquareSansProMedium") format("svg");
+      font-weight: normal;
+      font-style: normal
+  }
+
+  @font-face {
+      font-family: 'PFSquareSansProLight';
+      src: url("/static/ncomui/font/pfsquaresanspro-light-webfont.eot");
+      src: url("/static/ncomui/font/pfsquaresanspro-light-webfont.eot#iefix") format("embedded-opentype"), local(â€»), url("/static/ncomui/font/pfsquaresanspro-light-webfont.woff") format("woff"), url("/static/ncomui/font/pfsquaresanspro-light-webfont.ttf") format("truetype"), url("/static/common/font/font/pfsquaresanspro-light-webfont.svg#PFSquareSansProLight") format("svg");
+      font-weight: normal;
+      font-style: normal
+  }
+
+  @font-face {
+      font-family: 'WebNanumGothicBold';
+      font-style: normal;
+      font-weight: 700;
+      src: url(/static/ncomui/font/NanumGothic-Bold.eot);
+      src: url(/static/ncomui/font/NanumGothic-Bold.eot#iefix) format('embedded-opentype'), local(â€»), url(/static/ncomui/font/NanumGothic-Bold.woff2) format('x-woff2'), url(/static/ncomui/font/NanumGothic-Bold.woff) format('woff'), url(/static/ncomui/font/NanumGothic-Bold.ttf) format('truetype')
+  }
+
+  @font-face {
+      font-family: 'WebNanumGothic';
+      font-style: normal;
+      font-weight: 400;
+      src: url(/static/ncomui/font/NanumGothic-Regular.eot);
+      src: url(/static/ncomui/font/NanumGothic-Regular.eot#iefix) format('embedded-opentype'), local(â€»), url(/static/ncomui/font/NanumGothic-Regular.woff2) format('x-woff2'), url(/static/ncomui/font/NanumGothic-Regular.woff) format('woff'), url(/static/ncomui/font/NanumGothic-Regular.ttf) format('truetype')
+  }
+
+  @font-face {
+      font-family: 'WebNanumGothicExtraBold';
+      font-style: normal;
+      font-weight: 800;
+      src: url(/static/ncomui/font/NanumGothic-ExtraBold.eot);
+      src: url(/static/ncomui/font/NanumGothic-ExtraBold.eot#iefix) format('embedded-opentype'), local(â€»), url(/static/ncomui/font/NanumGothic-ExtraBold.woff2) format('x-woff2'), url(/static/ncomui/font/NanumGothic-ExtraBold.woff) format('woff'), url(/static/ncomui/font/NanumGothic-ExtraBold.ttf) format('truetype')
+  }
+
+  @font-face {
+      font-family: 'SamsungIFBlk';
+      font-style: normal;
+      font-weight: normal;
+      src: url(/static/ncomui/font/samsungif_blk-webfont.eot);
+      src: url(/static/ncomui/font/samsungif_blk-webfont.eot#iefix) format('embedded-opentype'), local(â€»), url(/static/ncomui/font/samsungif_blk-webfont.woff) format('woff'), url(/static/ncomui/font/samsungif_blk-webfont.ttf) format('truetype')
+  }
+
+  @font-face {
+      font-family: 'SamsungIFBd';
+      font-style: normal;
+      font-weight: normal;
+      src: url(/static/ncomui/font/samsungif_bd-webfont.eot);
+      src: url(/static/ncomui/font/samsungif_bd-webfont.eot#iefix) format('embedded-opentype'), local(â€»), url(/static/ncomui/font/samsungif_bd-webfont.woff) format('woff'), url(/static/ncomui/font/samsungif_bd-webfont.ttf) format('truetype')
+  }
+
+  @font-face {
+      font-family: 'SamsungIFRg';
+      font-style: normal;
+      font-weight: normal;
+      src: url(/static/ncomui/font/samsungif_rg-webfont.eot);
+      src: url(/static/ncomui/font/samsungif_rg-webfont.eot#iefix) format('embedded-opentype'), local(â€»), url(/static/ncomui/font/samsungif_rg-webfont.woff) format('woff'), url(/static/ncomui/font/samsungif_rg-webfont.ttf) format('truetype')
+  }
+
+  .ncomui-align-content {
+      width: 980px;
+      margin: 0 auto
+  }
+
+  /* section content z-index */
+  #ncomui-header {
+      min-width: 980px;
+      position: relative;
+      z-index: 30;
+      height: 85px;
+      background: url("/static/ncomui/assets/main_renew/ncomui_header_bg.gif") repeat-x 0 0
+  }
+
+  #ncomui-container {
+      z-index: 10
+  }
+
+  #ncomui-footer {
+      min-width: 980px;
+      z-index: 20
+  }
+
+  #ncomui-container {
+      min-width: 980px;
+      background: url("/static/ncomui/assets/bg_patten.gif") repeat
+  }
+
+  #ncomui-container .ncomui-patten-shadow {
+      padding: 10px 0 30px;
+      background: url("/static/ncomui/assets/bg_patten_shadow.png") repeat-x
+  }
+
+  #ncomui-container .ncomui-align-content {
+      position: relative;
+      background: url("/static/ncomui/assets/bg_box_content_body.png") repeat-y;
+      *zoom: 1
+  }
+
+  #ncomui-container .ncomui-align-content:after {
+      content: "";
+      clear: both;
+      display: block
+  }
+
+  #ncomui-container .ncomui-bg-content-top,
+  #ncomui-container .ncomui-bg-content-bottom {
+      position: static;
+      height: 10px
+  }
+
+  #ncomui-container .ncomui-bg-content-top {
+      background: url("/static/ncomui/assets/bg_box_content_top.png") no-repeat 0 0
+  }
+
+  #ncomui-container .ncomui-bg-content-bottom {
+      background: url("/static/ncomui/assets/bg_box_content_bottom.png") no-repeat 0 bottom
+  }
+
+  /*nside*/
+  #ncomui-aside {
+      float: left;
+      width: 218px;
+      margin: -10px 1px -10px
+  }
+
+  /*ncomui-contents*/
+  #ncomui-contents {
+      float: right;
+      width: 758px;
+      margin: -10px 0
+  }
+
+  /* body contents full use */
+  #ncomui-container.centered-content #ncomui-contents {
+      float: none;
+      width: auto;
+      margin: 0
+  }
+
+  /* Logo */
+  .ncomui-logo {
+      float: left;
+      height: 35px
+  }
+
+  .ncomui-logo a {
+      float: left;
+      height: 35px;
+      background-repeat: no-repeat;
+      vertical-align: top;
+      font: 0/0 Dotum
+  }
+
+  .ncomui-logo .cns {
+      width: 300px;
+      height: 35px;
+      background-image: url('/static/ncomui/assets/logo_new/en_GB.gif')
+  }
+
+  html[dir="rtl"] .ncomui-logo {
+      float: right
+  }
+
+  html[dir="rtl"] .ncomui-logo a {
+      float: right;
+      background-position: 100% 0
+  }
+
+  .ncomui-lang-ko .ncomui-logo a.cns {
+      width: 265px;
+      background-image: url('/static/ncomui/assets/logo_new/ko_KR.gif')
+  }
+
+  /*Korean        */
+  .ncomui-lang-en_gb .ncomui-logo a.cns {
+      width: 300px;
+      background-image: url('/static/ncomui/assets/logo_new/en_GB.gif')
+  }
+
+  /* UK English */
+  .ncomui-lang-ar_ae .ncomui-logo a.cns {
+      width: 290px;
+      background-image: url('/static/ncomui/assets/logo_new/ar_AE.gif')
+  }
+
+  /* Arabic (U.A.E) */
+  .ncomui-lang-ar_jo .ncomui-logo a.cns {
+      width: 290px;
+      background-image: url('/static/ncomui/assets/logo_new/ar_JO.gif')
+  }
+
+  /* Jordan */
+  .ncomui-lang-bg .ncomui-logo a.cns {
+      width: 320px;
+      background-image: url('/static/ncomui/assets/logo_new/bg_BG.gif')
+  }
+
+  /* Bulgarian */
+  .ncomui-lang-zh_hk .ncomui-logo a.cns {
+      width: 230px;
+      background-image: url('/static/ncomui/assets/logo_new/zh_HK.gif')
+  }
+
+  /* Chinese HongKong */
+  .ncomui-lang-zh_cn .ncomui-logo a.cns {
+      width: 130px;
+      background-image: url('/static/ncomui/assets/logo_new/zh_CN.gif')
+  }
+
+  /* Chinese Simplified */
+  .ncomui-lang-zh_tw .ncomui-logo a.cns {
+      width: 230px;
+      background-image: url('/static/ncomui/assets/logo_new/zh_HK.gif')
+  }
+
+  /* Chinese Traditional */
+  .ncomui-lang-hr .ncomui-logo a.cns {
+      width: 275px;
+      background-image: url('/static/ncomui/assets/logo_new/hr_HR.gif')
+  }
+
+  /* Croatian */
+  .ncomui-lang-et .ncomui-logo a.cns {
+      width: 275px;
+      background-image: url('/static/ncomui/assets/logo_new/et_EE.gif')
+  }
+
+  /* Estonian */
+  .ncomui-lang-fr_fr .ncomui-logo a.cns {
+      width: 285px;
+      background-image: url('/static/ncomui/assets/logo_new/fr_CH.gif')
+  }
+
+  /* European French */
+  .ncomui-lang-fr_ca .ncomui-logo a.cns {
+      width: 300px;
+      background-image: url('/static/ncomui/assets/logo_new/fr_CA.gif')
+  }
+
+  /* Canadian French */
+  .ncomui-lang-de .ncomui-logo a.cns {
+      width: 285px;
+      background-image: url('/static/ncomui/assets/logo_new/de_DE.gif')
+  }
+
+  /* Germany German */
+  .ncomui-lang-el .ncomui-logo a.cns {
+      background-image: url('/static/ncomui/assets/logo_new/el_GR.gif')
+  }
+
+  /* Greek */
+  .ncomui-lang-he .ncomui-logo a.cns {
+      background-image: url('/static/ncomui/assets/logo_new/he_IL.gif')
+  }
+
+  /* Hebrew */
+  .ncomui-lang-hu .ncomui-logo a.cns {
+      background-image: url('/static/ncomui/assets/logo_new/hu_HU.gif')
+  }
+
+  /* Hungarian */
+  .ncomui-lang-id .ncomui-logo a.cns {
+      background-image: url('/static/ncomui/assets/logo_new/in_ID.gif')
+  }
+
+  /* Indonesian */
+  .ncomui-lang-it .ncomui-logo a.cns {
+      background-image: url('/static/ncomui/assets/logo_new/it_IT.gif')
+  }
+
+  /* Italian */
+  .ncomui-lang-ja .ncomui-logo a.cns {
+      width: 305px;
+      background-image: url('/static/ncomui/assets/logo_new/ja_JP.gif')
+  }
+
+  /* Japanese */
+  .ncomui-lang-lv .ncomui-logo a.cns {
+      width: 320px;
+      background-image: url('/static/ncomui/assets/logo_new/lv_LV.gif')
+  }
+
+  /* Latvian */
+  .ncomui-lang-lt .ncomui-logo a.cns {
+      width: 320px;
+      background-image: url('/static/ncomui/assets/logo_new/lt_LT.gif')
+  }
+
+  /* Lituanian */
+  .ncomui-lang-fa .ncomui-logo a.cns {
+      width: 280px;
+      background-image: url('/static/ncomui/assets/logo_new/fa_IR.gif')
+  }
+
+  /* Persian */
+  .ncomui-lang-pl .ncomui-logo a.cns {
+      width: 280px;
+      background-image: url('/static/ncomui/assets/logo_new/pl_PL.gif')
+  }
+
+  /* Polish */
+  .ncomui-lang-pt_latn .ncomui-logo a.cns {
+      width: 320px;
+      background-image: url('/static/ncomui/assets/logo_new/pt_BR.gif')
+  }
+
+  /* Portuguese (Brazil) */
+  .ncomui-lang-pt_pt .ncomui-logo a.cns {
+      width: 320px;
+      background-image: url('/static/ncomui/assets/logo_new/pt_BR.gif')
+  }
+
+  /* Portuguese (Portuagal) */
+  .ncomui-lang-ro .ncomui-logo a.cns {
+      width: 300px;
+      background-image: url('/static/ncomui/assets/logo_new/ro_RO.gif')
+  }
+
+  /* Romanian */
+  .ncomui-lang-ru .ncomui-logo a.cns {
+      width: 300px;
+      background-image: url('/static/ncomui/assets/logo_new/ru_RU.gif')
+  }
+
+  /* Russian */
+  .ncomui-lang-sr .ncomui-logo a.cns {
+      width: 275px;
+      background-image: url('/static/ncomui/assets/logo_new/sr_RS.gif')
+  }
+
+  /* Serbian */
+  .ncomui-lang-es_latn .ncomui-logo a.cns {
+      width: 225px;
+      background-image: url('/static/ncomui/assets/logo_new/es_AR.gif')
+  }
+
+  /* Latin Spanish */
+  .ncomui-lang-es_es .ncomui-logo a.cns {
+      width: 330px;
+      background-image: url('/static/ncomui/assets/logo_new/es_ES.gif')
+  }
+
+  /* European Spanish */
+  .ncomui-lang-th .ncomui-logo a.cns {
+      width: 345px;
+      background-image: url('/static/ncomui/assets/logo_new/th_TH.gif')
+  }
+
+  /* Thai */
+  .ncomui-lang-tr .ncomui-logo a.cns {
+      width: 280px;
+      background-image: url('/static/ncomui/assets/logo_new/tr_TR.gif')
+  }
+
+  /* Turkish */
+  .ncomui-lang-uk .ncomui-logo a.cns {
+      width: 290px;
+      background-image: url('/static/ncomui/assets/logo_new/uk_UA.gif')
+  }
+
+  /* Ukarainian */
+  .ncomui-lang-vi .ncomui-logo a.cns {
+      width: 305px;
+      background-image: url('/static/ncomui/assets/logo_new/vi_VN.gif')
+  }
+
+  /* Vietnamese */
+  .ncomui-lang-hi_in .ncomui-logo a.cns {
+      width: 270px;
+      background-image: url('/static/ncomui/assets/logo_new/hi_IN.gif')
+  }
+
+  /* Hindi */
+  .ncomui-lang-kk .ncomui-logo a.cns {
+      width: 345px;
+      background-image: url('/static/ncomui/assets/logo_new/kk_KZ.gif')
+  }
+
+  /* Kazakh */
+  .ncomui-lang-mk .ncomui-logo a.cns {
+      width: 340px;
+      background-image: url('/static/ncomui/assets/logo_new/mk_MK.gif')
+  }
+
+  /* Macedonian */
+  .ncomui-lang-sl .ncomui-logo a.cns {
+      width: 290px;
+      background-image: url('/static/ncomui/assets/logo_new/sl_SI.gif')
+  }
+
+  /* Slovenian */
+  .ncomui-lang-uz .ncomui-logo a.cns {
+      width: 285px;
+      background-image: url('/static/ncomui/assets/logo_new/uz_UZ.gif')
+  }
+
+  /* Uzbek */
+  .ncomui-lang-es_ar .ncomui-logo a.cns {
+      width: 225px;
+      background-image: url('/static/ncomui/assets/logo_new/es_AR.gif')
+  }
+
+  /* Argentina */
+  html[dir="rtl"] .ncomui-lang-ur_pk .ncomui-logo a.cns {
+      width: 299px;
+      background-image: url('/static/ncomui/assets/logo_new/ur_PK.gif')
+  }
+
+  /* Pakistan */
+  .ncomui-lang-is_is .ncomui-logo a.cns {
+      width: 288px;
+      background-image: url('/static/ncomui/assets/logo_new/is_IS.gif')
+  }
+
+  /* Iceland */
+  .ncomui-lang-sq_al .ncomui-logo a.cns {
+      width: 375px;
+      background-image: url('/static/ncomui/assets/logo_new/sq_AL.gif')
+  }
+
+  /* Albania */
+
+  /* font ì„¤ì • */
+  #ncomui-header.ncomui-lang-ko {
+      font-family: 'WebNanumGothic';
+      font-weight: normal;
+  }
+
+  /* Location Menu */
+  .ncomui-location-nav {
+      float: right
+  }
+
+  .ncomui-location-nav ul {
+      *zoom: 1
+  }
+
+  .ncomui-location-nav ul:after {
+      content: "";
+      clear: both;
+      display: block
+  }
+
+  .ncomui-location-nav li {
+      float: left;
+      padding: 0 13px;
+      margin: 10px 0
+  }
+
+  .ncomui-location-nav li a {
+      display: block;
+      font-family: 'WebNanumGothic', 'Arial', 'Helvetica', 'sans-serif';
+      font-size: 11px;
+      line-height: 15px;
+      color: #666;
+      text-decoration: none;
+      text-align: center;
+      white-space: nowrap
+  }
+
+  .ncomui-location-nav li a:hover {
+      color: #0051a0
+  }
+
+  .ncomui-location-nav li a em.blind {
+      display: inline-block;
+      *zoom: 1
+  }
+
+  .ncomui-location-nav .ncomui-account {
+      position: relative;
+      border-right: 1px solid #ddd
+  }
+
+  .ncomui-location-nav .ncomui-account>a {
+      color: #0051a0;
+      font-family: 'WebNanumGothic', 'Arial', 'Helvetica', 'sans-serif'
+  }
+
+  .ncomui-location-nav .ncomui-event {
+      background: none
+  }
+
+  .ncomui-location-nav .new {
+      padding-right: 23px;
+      background: url('/static/ncomui/assets/main_renew/gnb_new.gif') no-repeat 100% center;
+  }
+
+  .ncomui-location-nav .ncomui-new {
+      padding-right: 23px;
+      background: url('/static/ncomui/assets/main_renew/gnb_new.gif') no-repeat 100% center;
+  }
+
+  html[dir="rtl"] .ncomui-location-nav {
+      float: left;
+  }
+
+  html[dir="rtl"] .ncomui-location-nav li {
+      float: right;
+      background-position: 0 -15px
+  }
+
+  html[dir="rtl"] .ncomui-location-nav .new {
+      padding-right: 0;
+      padding-left: 15px;
+      background-position: 0 -674px
+  }
+
+  html[dir="rtl"] .ncomui-location-nav .ncomui-new {
+      padding-right: 0;
+      padding-left: 15px;
+      background-position: 0 -674px
+  }
+
+  html[dir="rtl"] .ncomui-location-nav li {
+      *float: none;
+      *display: inline;
+      *zoom: 1
+  }
+
+  /* for IE7 RTL Bug */
+  html[dir="rtl"] .ncomui-location-nav li a {
+      *float: left;
+      *display: inline-block;
+      font-family: 'Tahoma';
+  }
+
+  /* for IE7 RTL Bug */
+  html[lang="ko"] .ncomui-location-nav li a {
+      font-family: 'WebNanumGothic'
+  }
+
+  html[lang="ko"] .ncomui-location-nav .ncomui-account>a {
+      font-family: 'WebNanumGothic', Arial
+  }
+
+  html[lang^="th-"] .ncomui-location-nav li a {
+      font-family: Arial, Helvetica, sans-serif
+  }
+
+  html[lang^="zh"] .ncomui-location-nav li a {
+      font-family: 'Microsoft JhengHei'
+  }
+
+  html[lang^="ja-"] .ncomui-location-nav li a {
+      font-family: 'MS PGothic'
+  }
+
+  html[lang^="ar-"] .ncomui-location-nav li a {
+      font-family: 'Tahoma', sans-serif
+  }
+
+  html[lang="vi-VN"] .ncomui-location-nav li a {
+      font-family: 'Tahoma', sans-serif
+  }
+
+  html[lang^="ko"] .ncomui-location-nav li.ncomui-upoint {
+      padding-right: 0;
+      width: 66px;
+      height: 13px;
+      background: url('/static/ncomui/assets/main_renew/btn_upoint.gif') no-repeat 10px 0
+  }
+
+  html[lang^="ko"] .ncomui-location-nav li.ncomui-upoint a {
+      overflow: hidden;
+      width: 66px;
+      height: 13px;
+      text-indent: -9999px
+  }
+
+  /* Global Menu */
+  .ncomui-global-nav {
+      clear: both;
+      height: 50px;
+      position: relative;
+      width: 980px;
+      margin: 0 auto
+  }
+
+  .ncomui-global-nav>ul {
+      *zoom: 1;
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 980px
+  }
+
+  .ncomui-global-nav>ul:after {
+      content: '';
+      clear: both;
+      display: block
+  }
+
+  .ncomui-global-nav>ul>li {
+      float: left;
+      margin: 0 17px 0 18px
+  }
+
+  .ncomui-global-nav>ul>li:first-child {
+      margin-left: 0
+  }
+
+  .ncomui-global-nav>ul>li.ncomui-hover {
+      padding-right: 19px;
+      background: transparent url('/static/ncomui/assets/main_renew/ncomui_gnb_hover.png') no-repeat 100% center
+  }
+
+  .ncomui-global-nav>ul>li>span {
+      float: left;
+      font-family: 'PFSquareSansProRegular', Tahoma, 'Arial';
+      font-size: 14px;
+      line-height: 50px
+  }
+
+  .ncomui-global-nav>ul>li>span a {
+      color: #fff;
+      white-space: nowrap;
+  }
+
+  .ncomui-global-nav>ul>li>span {
+      position: relative
+  }
+
+  .ncomui-global-nav>ul>li>span * {
+      vertical-align: middle
+  }
+
+  .ncomui-global-nav>ul.new_nav>li>span .ncomui-new {
+      margin: 0 0 0 7px;
+      padding: 0;
+      display: inline-block;
+      overflow: hidden;
+      width: 18px;
+      height: 18px;
+      background: url("/static/ncomui/assets/main_renew/ncomui_service_new.gif") no-repeat 0 0;
+      text-indent: -500px;
+  }
+
+  .ncomui-global-nav>ul>li.ncomui-current>span {
+      color: #3168a0
+  }
+
+  .ncomui-global-nav>ul>li>ul {
+      clear: both;
+      z-index: 99;
+      display: none;
+      position: absolute;
+      top: 50px;
+      width: 130px;
+      background: #303438;
+      opacity: .95;
+      filter: alpha(opacity=95);
+      -ms-filter: "progid:DXImageTransform.Microsoft.Alpha(Opacity=95)"
+  }
+
+  .ncomui-global-nav>ul>li>ul:after {
+      content: "";
+      display: block;
+      clear: both
+  }
+
+  .ncomui-global-nav>ul>li.ncomui-hover:hover>ul {
+      display: block
+  }
+
+  .ncomui-global-nav>ul>li.ncomui-hover:focus>ul {
+      display: block
+  }
+
+  .ncomui-global-nav>ul>li>ul>li:first-child {
+      ;
+      border-bottom: 1px solid #4e575e
+  }
+
+  .ncomui-global-nav>ul>li>ul>li {
+      float: left;
+      width: 130px;
+      text-align: center;
+      height: 35px;
+      line-height: 35px
+  }
+
+  .ncomui-global-nav>ul>li>ul li span a {
+      color: #fff;
+      font-size: 13px;
+      white-space: nowrap
+  }
+
+  .ncomui-global-nav>ul>.ncomui-apps-group>span {
+      margin-left: 0
+  }
+
+  .ncomui-global-nav>ul>li.ncomui-aboutus div.ncomui-service {
+      display: none
+  }
+
+  .ncomui-global-nav>ul.new_nav>li.ncomui-aboutus {
+      background: none;
+      float: right;
+      margin: 0;
+      width: 50px;
+      height: 50px
+  }
+
+  .ncomui-global-nav>ul.new_nav>li.ncomui-aboutus>span {
+      position: absolute;
+      right: 0;
+      top: 0;
+      z-index: 99
+  }
+
+  .ncomui-global-nav>ul.new_nav>li.ncomui-aboutus>span a {
+      display: block;
+      overflow: hidden;
+      padding: 0 30px 0 15px;
+      height: 50px;
+      background: url('/static/ncomui/assets/main_renew/btn_allmenu.png') no-repeat right top #3076c4;
+      font-size: 13px
+  }
+
+  .ncomui-global-nav>ul.new_nav>li.ncomui-aboutus>span a em {
+      display: block;
+      overflow: hidden;
+      text-indent: -5500px
+  }
+
+  .ncomui-global-nav>ul.new_nav>li.ncomui-aboutus>span a:hover,
+  .ncomui-global-nav>ul.new_nav>li.ncomui-aboutus>span a:focus {
+      color: #fff
+  }
+
+  html[lang^="zh"] .ncomui-global-nav>ul.new_nav>li.ncomui-aboutus>span a {
+      font-family: 'Microsoft JhengHei'
+  }
+
+  html[lang^="ja-"] .ncomui-global-nav>ul.new_nav>li.ncomui-aboutus>span a {
+      font-family: 'MS PGothic'
+  }
+
+  .ncomui-service {
+      display: none;
+      width: 100%;
+      font-family: 'Arial', 'Helvetica', sans-serif
+  }
+
+  .ncomui-service a.ncomui-close {
+      z-index: 200;
+      position: absolute;
+      right: 0;
+      top: -50px;
+      padding: 0 30px 0 15px;
+      overflow: hidden;
+      height: 50px;
+      background: url('/static/ncomui/assets/main_renew/btn_allmenu_close.png') no-repeat right top #316aa9;
+      line-height: 50px;
+      color: #fff;
+      font-size: 13px;
+      font-family: 'PFSquareSansProRegular', Tahoma, 'Arial'
+  }
+
+  .ncomui-service a.ncomui-close em {
+      display: block;
+      overflow: hidden;
+      text-indent: -5500px
+  }
+
+  html[lang="ko"] .ncomui-service a.ncomui-close {
+      font-family: 'WebNanumGothic', arial, sans-serif
+  }
+
+  html[lang^="ja-"] .ncomui-service a.ncomui-close {
+      font-family: 'MS PGothic'
+  }
+
+  html[lang^="zh"] .ncomui-service a.ncomui-close {
+      font-family: 'Microsoft JhengHei'
+  }
+
+  html[dir="rtl"] .ncomui-service a.ncomui-close {
+      right: auto;
+      left: 0;
+      font-family: 'Tahoma'
+  }
+
+  .ncomui-global-nav>ul>li.ncomui-tvapps {
+      display: none
+  }
+
+  .ncomui-lang-ko .ncomui-global-nav>ul>li.ncomui-tvapps {
+      display: block
+  }
+
+  .ncomui-service {
+      z-index: 100;
+      position: absolute;
+      left: 0;
+      top: 85px;
+      display: none;
+      width: 100%;
+      background: #454a4f
+  }
+
+  .ncomui-service .ncomui-service-shadow {
+      z-index: 10;
+      position: absolute;
+      bottom: -4px;
+      left: 0;
+      width: 100%;
+      height: 4px;
+      background: url('/static/ncomui/assets/main_renew/ncomui_service_bg.png') repeat-x left bottom
+  }
+
+  .ncomui-service .ncomui-service-cont {
+      padding-top: 32px;
+      position: relative;
+      width: 980px;
+      margin: 0 auto;
+  }
+
+  .ncomui-service .ncomui-service-cont dt {
+      margin: 0 0 30px;
+      font-size: 27px;
+      color: #fff;
+      font-family: 'WebNanumGothic';
+      text-align: center
+  }
+
+  html[lang^="en-"] .ncomui-service .ncomui-service-cont dt {
+      font-family: 'SamsungIFRg'
+  }
+
+  html[lang^="ja-"] .ncomui-service .ncomui-service-cont dt {
+      font-family: 'MS PGothic'
+  }
+
+  html[lang^="zh"] .ncomui-service .ncomui-service-cont dt {
+      font-family: 'Microsoft JhengHei'
+  }
+
+  html[lang="vi-VN"] .ncomui-service .ncomui-service-cont dt {
+      font-family: Helvetica
+  }
+
+  html[dir="rtl"] .ncomui-global-nav>ul>li>span {
+      font-family: 'Tahoma'
+  }
+
+  .ncomui-service .ncomui-service-cont dd.ncomui-service-sum ul {
+      height: 138px;
+      margin-bottom: 25px
+  }
+
+  .ncomui-service .ncomui-service-cont dd.ncomui-service-sum li {
+      position: relative;
+      float: left;
+      margin-left: 20px
+  }
+
+  .ncomui-service .ncomui-service-cont dd.ncomui-service-sum li:first-child {
+      margin: 0
+  }
+
+  .ncomui-service .ncomui-service-cont dd.ncomui-service-sum li a {
+      position: relative;
+      padding: 12px 22px 0;
+      display: block;
+      width: 136px;
+      height: 126px;
+      background: url("/static/ncomui/assets/main_renew/gnb_service_watchon.png") no-repeat left bottom #353a3e;
+      color: #fff;
+      font-family: 'SamsungIFRg';
+      font-size: 14px
+  }
+
+  .ncomui-service .ncomui-service-cont dd.ncomui-service-sum li.watchon a {
+      background-image: url("/static/ncomui/assets/main_renew/gnb_service_watchon.png")
+  }
+
+  .ncomui-service .ncomui-service-cont dd.ncomui-service-sum li.sconsole a {
+      background-image: url("/static/ncomui/assets/main_renew/gnb_service_sconsole.png")
+  }
+
+  .ncomui-service .ncomui-service-cont dd.ncomui-service-sum li.kfs a {
+      background-image: url("/static/ncomui/assets/main_renew/gnb_service_kfs.png")
+  }
+
+  .ncomui-service .ncomui-service-cont dd.ncomui-service-sum li.wallet a {
+      background-image: url("/static/ncomui/assets/main_renew/gnb_service_wallet.png")
+  }
+
+  .ncomui-service .ncomui-service-cont dd.ncomui-service-sum li.swingo a {
+      background-image: url("/static/ncomui/assets/main_renew/gnb_service_swingo.png")
+  }
+
+  .ncomui-service .ncomui-service-cont dd.ncomui-service-sum li.milk a {
+      background-image: url("/static/ncomui/assets/main_renew/gnb_service_milkmusic.png")
+  }
+
+  .ncomui-service .ncomui-service-cont dd.ncomui-service-sum li.shealth a {
+      background-image: url("/static/ncomui/assets/main_renew/gnb_service_shealth.png")
+  }
+
+  .ncomui-service .ncomui-service-cont dd.ncomui-service-sum li.svideo a {
+      background-image: url("/static/ncomui/assets/main_renew/gnb_service_video.png")
+  }
+
+  .ncomui-service .ncomui-service-cont dd.ncomui-service-sum li.pgarden a {
+      background-image: url("/static/ncomui/assets/main_renew/gnb_service_pgarden.png")
+  }
+
+  .ncomui-service .ncomui-service-cont dd.ncomui-service-sum li a span {
+      display: inline-block;
+      margin-top: 12px;
+      padding: 0 15px;
+      width: 130px
+  }
+
+  .ncomui-service .ncomui-service-cont dd.ncomui-service-sum li .ncomui-new {
+      margin: 0;
+      padding: 0;
+      position: absolute;
+      right: 0;
+      top: 0;
+      overflow: hidden;
+      width: 18px;
+      height: 18px;
+      background: url("/static/ncomui/assets/main_renew/ncomui_service_new.gif") no-repeat 0 0;
+      text-indent: -500px;
+  }
+
+  .ncomui-service .ncomui-service-cont dd.ncomui-service-list ul {
+      *zoom: 1;
+      position: relative;
+      padding-bottom: 10px
+  }
+
+  .ncomui-service .ncomui-service-cont dd.ncomui-service-list ul:after {
+      content: "";
+      display: block;
+      clear: both
+  }
+
+  .ncomui-service .ncomui-service-cont dd.ncomui-service-list li {
+      position: relative;
+      float: left;
+      width: 180px;
+      margin-left: 20px;
+      margin-bottom: 25px
+  }
+
+  .ncomui-service .ncomui-service-cont dd.ncomui-service-list li.ncomui-clear {
+      margin-left: 0
+  }
+
+  .ncomui-service .ncomui-service-cont dd.ncomui-service-list li .ncomui-new {
+      vertical-align: middle;
+      margin-left: 7px;
+      display: inline-block;
+      width: 19px;
+      height: 19px;
+      background: url("/static/ncomui/assets/main_renew/ncomui_service_new.gif") no-repeat 0 0;
+      text-indent: -500px;
+      font-size: 0
+  }
+
+  html[dir="rtl"] .ncomui-service .ncomui-service-cont dd.ncomui-service-list li .ncomui-new {
+      left: auto;
+      right: 34px;
+      margin-left: 0;
+      margin-right: 7px;
+  }
+
+  .ncomui-service .ncomui-service-cont dd.ncomui-service-list li.kfs .ncomui-new {
+      margin-left: 0
+  }
+
+  html[lang^="es-"] .ncomui-service .ncomui-service-cont dd.ncomui-service-list li.kfs .ncomui-new {
+      margin-left: 7px
+  }
+
+  html[dir="rtl"] .ncomui-service .ncomui-service-cont dd.ncomui-service-list li.kfs .ncomui-new {
+      margin-right: 0
+  }
+
+  .ncomui-service .ncomui-service-cont dd.ncomui-service-list li a {
+      display: block;
+      padding: 0 0 0 50px;
+      width: 130px;
+      height: 40px;
+      background-repeat: no-repeat;
+      background-position: 0 0;
+      font-size: 14px;
+      color: #fff;
+      font-family: 'WebNanumGothic';
+      line-height: 18px
+  }
+
+  .ncomui-service .ncomui-service-cont dd.ncomui-service-list li.pgarden a {
+      background-image: url("/static/ncomui/assets/main_renew/ncomui_icon_pgarden.png")
+  }
+
+  .ncomui-service .ncomui-service-cont dd.ncomui-service-list li.shealth a {
+      background-image: url("/static/ncomui/assets/main_renew/ncomui_icon_shealth.png")
+  }
+
+  .ncomui-service .ncomui-service-cont dd.ncomui-service-list li.allshare a {
+      overflow: hidden;
+      background-image: url("/static/ncomui/assets/main_renew/ncomui_icon_allshare.png");
+      font-size: 0;
+      text-indent: -500px
+  }
+
+  .ncomui-service .ncomui-service-cont dd.ncomui-service-list li.smusic a {
+      background-image: url("/static/ncomui/assets/main_renew/ncomui_icon_music.png")
+  }
+
+  html[lang^="ko"] .ncomui-service .ncomui-service-cont dd.ncomui-service-list li.smusic a {
+      background-image: url("/static/ncomui/assets/main_renew/ncomui_icon_music_kr.png")
+  }
+
+  .ncomui-service .ncomui-service-cont dd.ncomui-service-list li.svideo a {
+      background-image: url("/static/ncomui/assets/main_renew/ncomui_icon_video.png")
+  }
+
+  .ncomui-service .ncomui-service-cont dd.ncomui-service-list li.smedia a {
+      background-image: url("/static/ncomui/assets/main_renew/ncomui_icon_video.png")
+  }
+
+  .ncomui-service .ncomui-service-cont dd.ncomui-service-list li.sgames a {
+      background-image: url("/static/ncomui/assets/main_renew/ncomui_icon_game.png")
+  }
+
+  .ncomui-service .ncomui-service-cont dd.ncomui-service-list li.slearning a {
+      background-image: url("/static/ncomui/assets/main_renew/ncomui_icon_learning.png")
+  }
+
+  .ncomui-service .ncomui-service-cont dd.ncomui-service-list li.sbooks a {
+      background-image: url("/static/ncomui/assets/main_renew/ncomui_icon_books.png")
+  }
+
+  .ncomui-service .ncomui-service-cont dd.ncomui-service-list li.chaton a {
+      background-image: url("/static/ncomui/assets/main_renew/ncomui_icon_chaton.png")
+  }
+
+  .ncomui-service .ncomui-service-cont dd.ncomui-service-list li.appsmobile a {
+      background-image: url("/static/ncomui/assets/main_renew/ncomui_icon_apps.png")
+  }
+
+  .ncomui-service .ncomui-service-cont dd.ncomui-service-list li.appstv a {
+      background-image: url("/static/ncomui/assets/main_renew/ncomui_icon_apps_tv.png")
+  }
+
+  .ncomui-service .ncomui-service-cont dd.ncomui-service-list li.slink a {
+      background-image: url("/static/ncomui/assets/main_renew/ncomui_icon_link.png")
+  }
+
+  .ncomui-service .ncomui-service-cont dd.ncomui-service-list li.fmm a {
+      background-image: url("/static/ncomui/assets/main_renew/ncomui_icon_fmm.png")
+  }
+
+  .ncomui-service .ncomui-service-cont dd.ncomui-service-list li.group a {
+      background-image: url("/static/ncomui/assets/main_renew/ncomui_icon_groupplay.png")
+  }
+
+  .ncomui-service .ncomui-service-cont dd.ncomui-service-list li.kies a {
+      background-image: url("/static/ncomui/assets/main_renew/ncomui_icon_kies.png")
+  }
+
+  .ncomui-service .ncomui-service-cont dd.ncomui-service-list li.cloudprint a {
+      background-image: url("/static/ncomui/assets/main_renew/ncomui_icon_cloudprint.png")
+  }
+
+  .ncomui-service .ncomui-service-cont dd.ncomui-service-list li.snote a {
+      background-image: url("/static/ncomui/assets/main_renew/ncomui_icon_snote.png")
+  }
+
+  .ncomui-service .ncomui-service-cont dd.ncomui-service-list li.smartswitch a {
+      background-image: url("/static/ncomui/assets/main_renew/ncomui_icon_smartswitch.png")
+  }
+
+  .ncomui-service .ncomui-service-cont dd.ncomui-service-list li.wallet a {
+      background-image: url("/static/ncomui/assets/main_renew/ncomui_icon_wallet.png")
+  }
+
+  .ncomui-service .ncomui-service-cont dd.ncomui-service-list li.swingo a {
+      background-image: url("/static/ncomui/assets/main_renew/ncomui_icon_swingo.png")
+  }
+
+  .ncomui-service .ncomui-service-cont dd.ncomui-service-list li.sconsole a {
+      background-image: url("/static/ncomui/assets/main_renew/ncomui_icon_sconsole.png")
+  }
+
+  .ncomui-service .ncomui-service-cont dd.ncomui-service-list li.kfs a {
+      background-image: url("/static/ncomui/assets/main_renew/ncomui_icon_kfs.png")
+  }
+
+  .ncomui-service .ncomui-service-cont dd.ncomui-service-list li.watchon a {
+      background-image: url("/static/ncomui/assets/main_renew/ncomui_icon_watchon.png")
+  }
+
+  .ncomui-service .ncomui-service-cont dd.ncomui-service-list li.milk a {
+      background-image: url("/static/ncomui/assets/main_renew/ncomui_icon_milkmusic.png")
+  }
+
+  .ncomui-service .ncomui-service-cont dd.ncomui-service-list li.shub a {
+      background-image: url("/static/ncomui/assets/main_renew/ncomui_icon_hub.png")
+  }
+
+  .ncomui-service .ncomui-service-cont dd.ncomui-service-list li.soundcamp a {
+      background-image: url("/static/ncomui/assets/main_renew/ncomui_icon_soundcamp.png")
+  }
+
+  .ncomui-service .ncomui-service-cont dd.ncomui-service-list li.ncomui-more {
+      position: absolute;
+      right: 0;
+      bottom: 10px
+  }
+
+  .ncomui-service .ncomui-service-cont dd.ncomui-service-list li.ncomui-more a {
+      border: 1px solid #878a8e;
+      width: 178px;
+      height: 38px;
+      min-height: 38px;
+      padding: 0;
+      text-align: center;
+      line-height: 38px
+  }
+
+  .ncomui-service .ncomui-service-cont dd.ncomui-service-list li.ncomui-more a span {
+      display: inline-block;
+      padding-right: 17px;
+      background: url("/static/ncomui/assets/main_renew/ncomui_list_morebg.gif") no-repeat 100% center
+  }
+
+  .ncomui-service .ncomui-service-cont dd.ncomui-service-list li.ncomui-more a:hover {
+      color: #2ca0e1;
+      border-color: #2ca0e1
+  }
+
+  .ncomui-service .ncomui-service-cont dd.ncomui-service-list li.ncomui-more a:hover span {
+      background-image: url("/static/ncomui/assets/main_renew/ncomui_list_morebg_over.gif")
+  }
+
+  .ncomui-service .ncomui-service-cont dd.ncomui-service-list li.ncomui-hidden {
+      visibility: hidden
+  }
+
+  .ncomui-service .ncomui-service-cont dd.ncomui-service-sum li a:hover {
+      color: #2ca0e1
+  }
+
+  .ncomui-service .ncomui-service-cont dd.ncomui-service-list li a:hover {
+      color: #2ca0e1
+  }
+
+  .ncomui-service .ncomui-service-cont dd.ncomui-service-list li a {
+      position: relative;
+      min-height: 40px
+  }
+
+  .ncomui-service .ncomui-service-cont dd.ncomui-service-list li a .ncomui-blank {
+      overflow: hidden;
+      display: inline-block;
+      width: 0;
+      height: 40px;
+      vertical-align: middle;
+  }
+
+  .ncomui-service .ncomui-service-cont dd.ncomui-service-list li em {
+      width: 130px;
+      display: inline-block;
+      vertical-align: middle;
+      font-style: normal;
+  }
+
+  /*gnb newë²„íŠ¼*/
+  /* Global Menu rtl */
+  html[dir="rtl"] .ncomui-global-nav>ul>li {
+      float: right
+  }
+
+  html[dir="rtl"] .ncomui-global-nav>ul>li:first-child {
+      margin-left: 18px;
+      margin-right: 0
+  }
+
+  html[dir="rtl"] .ncomui-global-nav>ul.new_nav>li.ncomui-aboutus {
+      float: left
+  }
+
+  html[dir="rtl"] .ncomui-service .ncomui-service-cont dd.ncomui-service-list li {
+      float: right;
+      margin-left: 0;
+      margin-right: 20px
+  }
+
+  html[dir="rtl"] .ncomui-service .ncomui-service-cont dd.ncomui-service-sum li {
+      float: right;
+      margin-left: 0;
+      margin-right: 20px
+  }
+
+  html[dir="rtl"] .ncomui-service .ncomui-service-cont dd.ncomui-service-sum li:first-child {
+      margin: 0
+  }
+
+  html[dir="rtl"] .ncomui-service .ncomui-service-cont dd.ncomui-service-list li.ncomui-clear {
+      margin-right: 0
+  }
+
+  html[dir="rtl"] .ncomui-service .ncomui-service-cont dd.ncomui-service-sum li a span {
+      display: inline-block;
+      margin-top: 16px;
+      padding: 0 16px 0 16px
+  }
+
+  html[dir="rtl"] .ncomui-service .ncomui-service-cont dd.ncomui-service-sum li a span.new {
+      margin-top: 0;
+      padding: 0;
+      line-height: 21px;
+      background: url("/static/ncomui/assets/main_renew/ncomui_service_new.gif") no-repeat 100% 0;
+      right: auto;
+      left: 0
+  }
+
+  html[dir="rtl"] .ncomui-service .ncomui-service-cont dd.ncomui-service-sum li a span.ncomui-new {
+      margin-top: 0;
+      padding: 0;
+      line-height: 21px;
+      background: url("/static/ncomui/assets/main_renew/ncomui_service_new.gif") no-repeat 100% 0;
+      right: auto;
+      left: 0
+  }
+
+  html[dir="rtl"] .ncomui-service .ncomui-service-cont dd.ncomui-service-list li a {
+      padding: 0px 50px 0 0;
+      background-position: 100% 0
+  }
+
+  html[dir="rtl"] .ncomui-service .ncomui-service-cont dd.ncomui-service-list li.ncomui-more {
+      position: absolute;
+      right: auto;
+      left: 0;
+  }
+
+  html[dir="rtl"] .ncomui-service .ncomui-service-cont dd.ncomui-service-list li.ncomui-more a {
+      padding: 0;
+  }
+
+  html[lang="ar-SA"] .ncomui-footer-section-content a {
+      white-space: nowrap
+  }
+
+  html[lang^="zh"] .ncomui-shealth span {
+      font-family: 'Microsoft Yahei';
+      font-weight: bold
+  }
+
+  html[lang^="en-"] .ncomui-service .ncomui-service-cont dd.ncomui-service-sum li a {
+      font-family: 'SamsungIFRg'
+  }
+
+  html[lang^="en-"] .ncomui-service .ncomui-service-cont dd.ncomui-service-list li a {
+      font-family: 'SamsungIFRg'
+  }
+
+  html[lang^="ja-"] .ncomui-service .ncomui-service-cont dd.ncomui-service-sum li a {
+      font-family: 'MS PGothic'
+  }
+
+  html[lang^="ja-"] .ncomui-service .ncomui-service-cont dd.ncomui-service-list li a {
+      font-family: 'MS PGothic'
+  }
+
+  html[lang^="zh"] .ncomui-service .ncomui-service-cont dd.ncomui-service-sum li a {
+      font-family: 'Microsoft JhengHei'
+  }
+
+  html[lang^="zh"] .ncomui-service .ncomui-service-cont dd.ncomui-service-list li a {
+      font-family: 'Microsoft JhengHei'
+  }
+
+  html[dir="rtl"] .ncomui-service .ncomui-service-cont dd.ncomui-service-sum li a {
+      font-family: 'Tahoma'
+  }
+
+  html[dir="rtl"] .ncomui-service .ncomui-service-cont dd.ncomui-service-list li a {
+      font-family: 'Tahoma'
+  }
+
+  html[lang="vi-VN"] .ncomui-service .ncomui-service-cont dd.ncomui-service-list li a {
+      font-family: Helvetica
+  }
+
+  /* N.com Common Footer */
+  #ncomui-footer,
+  #ncomui-footer .ncomui-align-content {
+      position: relative;
+      background-color: #303438;
+      height: 100%;
+      overflow: hidden
+  }
+
+  #ncomui-footer .ncomui-align-content {
+      width: 980px
+  }
+
+  .ncomui-footer-nav {
+      float: left;
+      width: 100%;
+      padding-bottom: 20px;
+      margin-top: 10px
+  }
+
+  .ncomui-footer-nav ul {
+      float: left;
+      padding-top: 10px
+  }
+
+  .ncomui-footer-nav li,
+  .ncomui-footer-nav li>a {
+      display: block;
+      float: left;
+      color: #e4e4e4;
+      cursor: pointer;
+      text-decoration: none;
+      font-size: 12px;
+      line-height: 14px;
+      word-spacing: -1px;
+      font-weight: bold;
+      font-family: 'Arial', 'Helvetica', 'sans-serif';
+      white-space: nowrap;
+  }
+
+  .ncomui-footer-nav li>a:hover {
+      color: #fff;
+      text-decoration: none
+  }
+
+  html[lang^="ko"] .ncomui-footer-nav li,
+  html[lang^="ko"] .ncomui-footer-nav li>a {
+      font-family: 'WebNanumGothicBold', 'AppleGothic', 'ì• í”Œê³ ë”•'
+  }
+
+  html[lang^="th-"] .ncomui-footer-nav li,
+  html[lang^="th-"] .ncomui-footer-nav li>a {
+      font-family: Arial, Helvetica, sans-serif
+  }
+
+  html[lang^="zh"] .ncomui-footer-nav li,
+  html[lang^="zh"] .ncomui-footer-nav li>a {
+      font-family: 'Microsoft JhengHei'
+  }
+
+  html[lang^="ja-"] .ncomui-footer-nav li,
+  html[lang^="ja-"] .ncomui-footer-nav li>a {
+      font-family: 'MS PGothic'
+  }
+
+  html[lang^="ar-"] .ncomui-footer-nav li,
+  html[lang^="ar-"] .ncomui-footer-nav li>a {
+      font-family: 'Tahoma'
+  }
+
+  html[lang^="vi-"] .ncomui-footer-nav li,
+  html[lang^="vi-"] .ncomui-footer-nav li>a {
+      font-family: 'Tahoma'
+  }
+
+  .ncomui-footer-nav li>a:hover,
+  .ncomui-footer-nav li>a:focus {
+      text-decoration: underline
+  }
+
+  .ncomui-footer-nav li {
+      padding-left: 10px;
+      margin: 0 10px 0 0;
+      background: url("/static/ncomui/assets/main_renew/ncomui_footer-nav-bar_bg.gif") no-repeat 0 0
+  }
+
+  .ncomui-footer-nav .ncomui-first,
+  .ncomui-footer-nav .ncomui-facebook,
+  .ncomui-footer-nav .ncomui-twitter {
+      padding: 0 !important;
+      background: none
+  }
+
+  .ncomui-footer-nav .ncomui-facebook,
+  .ncomui-footer-nav .ncomui-twitter {
+      position: absolute;
+      top: 19px;
+      left: 160px
+  }
+
+  .ncomui-footer-nav .ncomui-twitter {
+      left: 180px
+  }
+
+  .ncomui-footer-nav .ncomui-facebook>a,
+  .ncomui-footer-nav .ncomui-twitter>a {
+      width: 14px;
+      height: 14px;
+      background-image: url("/static/ncomui/assets/ncomui-footer-nav-sns_icon.gif");
+      text-indent: -9999em
+  }
+
+  .ncomui-footer-nav .ncomui-twitter>a {
+      background-position: -14px 0
+  }
+
+  .ncomui-footer-nav .ncomui-copyright {
+      float: right;
+      padding-top: 10px;
+      color: #ddd;
+      word-spacing: -1px;
+      font: bold 12px Arial, sans-serif
+  }
+
+  html[lang="es-ES"] .ncomui-footer-nav .ncomui-copyright {
+      float: left;
+      clear: both;
+      width: 100%
+  }
+
+  html[lang^="ko"] .ncomui-footer-nav .ncomui-copyright {
+      clear: both;
+      float: none
+  }
+
+  .ncomui-footer-section {
+      margin-top: 20px;
+      float: left;
+      background: url("/static/ncomui/assets/main_renew/footer_arrow.png") no-repeat 95% 6px #4a4e52
+  }
+
+  .ncomui-footer-section:hover,
+  .ncomui-footer-section:focus {
+      background-color: #55595e
+  }
+
+  .ncomui-footer-section-content a {
+      display: block;
+      padding: 7px 40px 6px 10px;
+      line-height: 13px
+  }
+
+  .ncomui-footer-section-content img {
+      vertical-align: middle;
+      width: 19px;
+      height: 13px;
+      margin: -3px 10px 0 0
+  }
+
+  .ncomui-footer-section-content .current,
+  .ncomui-footer-section-content a {
+      color: #fff;
+      font-size: 12px;
+      line-height: 12px;
+      text-decoration: none
+  }
+
+  .ncomui-footer-section-content .current a {
+      font-family: 'Arial Unicode MS', 'arial', 'sans-serif'
+  }
+
+  html[lang^="ko"] .ncomui-footer-section-content .current a {
+      font-family: 'WebNanumGothic', 'AppleGothic', 'ì• í”Œê³ ë”•'
+  }
+
+  html[dir="rtl"] .ncomui-footer-section-content a {
+      display: block;
+      padding: 6px 10px 6px 40px;
+      white-space: nowrap
+  }
+
+  /* china main footer 20121024 */
+  .ch_main {
+      clear: both;
+      float: none;
+      font-size: 11px;
+      font-family: 'Microsoft JhengHei', 'sans-serif'
+  }
+
+  .ch_main p {
+      padding: 0;
+      margin: 0;
+      margin-top: 15px;
+      color: #A0A0A0;
+      font-size: 11px;
+      font-family: 'Microsoft JhengHei', 'sans-serif';
+      line-height: 1.5
+  }
+
+  .ch_main a {
+      color: #a0a0a0;
+      text-decoration: none
+  }
+
+  /* korea apps footer 20121024 */
+  .kr_apps {
+      clear: both;
+      float: none;
+      font-size: 11px;
+      font-family: 'WebNanumGothic', Arial
+  }
+
+  .kr_apps p {
+      padding: 0;
+      margin: 0;
+      margin-top: 15px;
+      color: #A0A0A0;
+      font-family: 'WebNanumGothic', Arial, sans-serif;
+      font-size: 11px;
+      line-height: 1.5
+  }
+
+  .kr_apps a:link,
+  .kr_apps a:hover,
+  .kr_apps a:active,
+  .kr_apps a:visited {
+      border: 1px solid #A0A0A0;
+      border-radius: 5px;
+      color: #ffffff;
+      text-decoration: none;
+      padding: 1px 5px 1px 5px;
+      line-height: 2;
+      /*background:url('/static/ncomui/css/bg_btn_ico_footer.gif') no-repeat 85px center #2f2f2f;*/
+  }
+
+  .ncomui-privacy .text {
+      color: #ff3538
+  }
+
+  .ncomui-privacy-handle .text {
+      color: #ff3538
+  }
+
+  /** language : RTL* prefix : className html[dir="rtl"]* RTL Layout*/
+  html[dir="rtl"] #ncomui-container .ncomui-align-content {
+      background-image: url("/static/ncomui/assets/bg_box_content_body_RTL.png")
+  }
+
+  html[dir="rtl"] #ncomui-container .ncomui-bg-content-top {
+      background-image: url("/static/ncomui/assets/bg_box_content_top_RTL.png")
+  }
+
+  html[dir="rtl"] #ncomui-container .ncomui-bg-content-bottom {
+      background-image: url("/static/ncomui/assets/bg_box_content_bottom_RTL.png")
+  }
+
+  html[dir="rtl"] #ncomui-aside {
+      float: right
+  }
+
+  html[dir="rtl"] #ncomui-contents {
+      float: left
+  }
+
+  /* N.com Common Footer */
+  html[dir="rtl"] .ncomui-footer-nav {
+      float: right
+  }
+
+  html[dir="rtl"] .ncomui-footer-nav li {
+      float: right
+  }
+
+  html[dir="rtl"] .ncomui-footer-nav ul {
+      float: right
+  }
+
+  html[dir="rtl"] .ncomui-footer-nav li>span {
+      display: inline-block;
+      float: none
+  }
+
+  html[dir="rtl"] .ncomui-footer-nav li {
+      padding-left: 0;
+      padding-right: 10px;
+      margin: 0 0 0 10px;
+      background-position: 100% 50%
+  }
+
+  html[dir="rtl"] .ncomui-footer-nav .ncomui-facebook,
+  html[dir="rtl"] .ncomui-footer-nav .ncomui-twitter {
+      left: auto;
+      right: 160px
+  }
+
+  html[dir="rtl"] .ncomui-footer-nav .ncomui-twitter {
+      left: auto;
+      right: 180px
+  }
+
+  html[dir="rtl"] .ncomui-footer-nav .ncomui-copyright {
+      float: left;
+      direction: ltr
+  }
+
+  html[dir="rtl"] .ncomui-footer-section {
+      float: right;
+      background-image: url("/static/ncomui/assets/main_renew/footer_arrow_rtl.PNG");
+      background-position: 10px 6px
+  }
+
+  html[dir="rtl"] .ncomui-footer-section-content img {
+      margin: -3px 0 0 5px
+  }
+
+  html[dir="rtl"] .ncomui-wa-mark {
+      display: none;
+      right: auto;
+      left: 57px
+  }
+
+  /* china main footer 20121024 */
+  .ch_main {
+      clear: both;
+      float: none;
+      font-size: 11px;
+      font-family: 'WebNanumGothic'
+  }
+
+  .ch_main p {
+      padding: 0;
+      margin: 0;
+      margin-top: 15px;
+      color: #A0A0A0;
+      font: 11px Arial, sans-serif;
+      line-height: 1.5
+  }
+
+  .ch_main a {
+      color: #a0a0a0;
+      text-decoration: none
+  }
+
+  /* profile pop */
+  #SSProfilePop {
+      position: absolute;
+      left: -35px;
+      top: 10px;
+      z-index: 5000;
+      width: 292px;
+      height: 167px;
+      background: transparent url('/static/ncomui/assets/ncomui-gnb-sprites.png') no-repeat 0 -261px;
+      font-size: 12px;
+      font-family: Arial;
+      color: #757575
+  }
+
+  html[lang^="ko"] #SSProfilePop {
+      font-family: 'WebNanumGothic'
+  }
+
+  html[dir="rtl"] #SSProfilePop {
+      left: auto;
+      right: -150px
+  }
+
+  #SSProfilePop .profile-wrap {
+      position: relative
+  }
+
+  #SSProfilePop #pop-profile-close {
+      position: absolute;
+      right: 20px;
+      top: 25px
+  }
+
+  html[dir="rtl"] #SSProfilePop #pop-profile-close {
+      position: absolute;
+      right: auto;
+      left: 20px
+  }
+
+  #SSProfilePop .floatl {
+      float: left;
+      width: 72px;
+      margin: 40px 0 0 15px
+  }
+
+  html[dir="rtl"] #SSProfilePop .floatl {
+      float: right;
+      width: 72px;
+      margin: 40px 19px 0 0
+  }
+
+  html[lang="pt-PT"] #SSProfilePop .floatr div .pp-birth strong {
+      letter-spacing: -1px
+  }
+
+  #SSProfilePop .floatl img {
+      border: 1px solid #d2d2d2
+  }
+
+  html[dir="rtl"] #SSProfilePop .floatl img {
+      direction: ltr
+  }
+
+  #SSProfilePop .floatl a {
+      text-decoration: none;
+      display: block;
+      width: 62px;
+      height: 22px;
+      margin: 7px 0 0 0;
+      line-height: 22px;
+      font-size: 11px;
+      text-align: center;
+      background: url('/static/ncomui/assets/ncomui-gnb-sprites.png') no-repeat -1px -431px;
+      color: #676765;
+      border: 1px solid #d2d2d2;
+      margin: 15px 0 0 180px;
+      float: left
+  }
+
+  html[dir="rtl"] #SSProfilePop .floatl a {
+      float: none;
+      margin: 15px 180px 0 0;
+      direction: ltr
+  }
+
+  html[lang="gd-IE"] #SSProfilePop .floatl a {
+      width: auto;
+      padding: 0 5px;
+      margin-left: 160px
+  }
+
+  html[lang^="ko"] #SSProfilePop .floatl a {
+      letter-spacing: -1px
+  }
+
+  html[lang="el-GR"] #SSProfilePop .floatl a {
+      width: 75px
+  }
+
+  #SSProfilePop .floatl a:hover {
+      background: transparent url('/static/ncomui/assets/ncomui-gnb-sprites.png') no-repeat -1px -465px;
+      color: #fff
+  }
+
+  #SSProfilePop .floatr {
+      float: left;
+      margin: 40px 0 0 0
+  }
+
+  html[dir="rtl"] #SSProfilePop .floatr {
+      float: right
+  }
+
+  #SSProfilePop .floatr .pp-name {
+      margin: 0 0 5px;
+      width: 172px;
+      overflow: hidden;
+      white-space: nowrap;
+      text-overflow: ellipsis
+  }
+
+  #SSProfilePop .floatr .pp-name strong {
+      color: #000;
+      /*background:url('/static/ncomui/assets/bg_pp_line.gif') no-repeat right 50%;*/
+      padding-right: 12px;
+      margin-right: 9px;
+      line-height: 14px !important
+  }
+
+  /*0617 ë¡œê·¸ì¸ í›„ ë ˆì´ì–´íŒì—… ì´ë¦„ë¶€ë¶„(line-height ìˆ˜ì •) */
+  html[dir="rtl"] #SSProfilePop .floatr .pp-name strong {
+      float: right;
+      *zoom: 1;
+      padding-right: 0;
+      padding-left: 12px;
+      margin-right: 0;
+      margin-left: 9px
+  }
+
+  #SSProfilePop .floatr .pp-mail {
+      margin: 0 0 3px;
+      color: #3168a0;
+      line-height: 1.2em
+  }
+
+  #SSProfilePop .floatr .pp-mail span {
+      display: block;
+      width: 172px;
+      overflow: hidden;
+      white-space: nowrap;
+      text-overflow: ellipsis;
+      line-height: 1.6em
+  }
+
+  #SSProfilePop .floatr div p {
+      margin: 0 0 0 0;
+      line-height: 16px;
+      font-size: 11px;
+      width: 172px;
+      overflow: hidden;
+      white-space: nowrap;
+      text-overflow: ellipsis
+  }
+
+  #SSProfilePop .floatr div strong {
+      display: block;
+      float: left;
+      width: auto;
+      padding-right: 3px
+  }
+
+  html[dir="rtl"] #SSProfilePop .floatr div strong {
+      float: right;
+      padding-right: 0;
+      padding-left: 3px
+  }
+
+  /* ë§ˆì´ë””ë°”ì´ìŠ¤ í°íŠ¸ */
+  .ko-ncomui-global-nav .ncomui-findmymobile span {
+      font-family: 'WebNanumGothicExtraBold', NanumGothicExtraBold
+  }
+
+  html[lang^="th-"] .ncomui-findmymobile span {
+      font-family: Arial, Helvetica, sans-serif
+  }
+
+  html[lang^="zh"] .ncomui-findmymobile span {
+      font-family: 'Microsoft Yahei'
+  }
+
+  html[lang^="ja-"] .ncomui-findmymobile span {
+      font-family: 'MS PGothic'
+  }
+
+  html[lang^="ar-"] .ncomui-findmymobile span {
+      font-family: 'Tahoma'
+  }
+
+  html[lang^="hi-"] .ncomui-findmymobile span {
+      font-family: 'arial'
+  }
+
+  /* Sapin Copyright */
+  html[lang="es-ES"] .ncomui-footer-nav .ncomui-copyright {
+      float: left;
+      clear: both;
+      width: 100%
+  }
+
+  /* ncomui reset */
+  #ncomui-contents {
+      margin: 0
+  }
+
+  #sub-inner-wrap {
+      background: transparent url('/static/ncomui/assets/bg_repeat_x2.gif') 0 0 repeat-x;
+      padding: 10px 0
+  }
+
+  #ncomui-aside {
+      margin: 0
+  }
+
+  #ncomui-container .ncomui-align-content {
+      background: none;
+      padding-top: 1px
+  }
+
+  #ncomui-aside {
+      margin: 1px 0 0 1px
+  }
+
+  html[dir="rtl"] #ncomui-aside {
+      margin: 1px 1px 0 0
+  }
+
+  #ncomui-container .ncomui-bg-content-top,
+  #ncomui-container .ncomui-bg-content-bottom {
+      display: none
+  }
+
+  #ncomui-container .ncomui-align-content {
+      position: relative;
+      background: white url('/static/ncomui/assets/bg_index_part_1_1.gif') 0 0 no-repeat
+  }
+
+  html[dir="rtl"] #ncomui-container .ncomui-align-content {
+      background: white url('/static/ncomui/assets/bg_index_part_1_1.gif') 0 0 no-repeat
+  }
+
+  #ncomui-container .ncomui-align-content .sub-background {
+      background: transparent url('/static/ncomui/assets/sub-bg-ltr.gif') 1px 0 repeat-y;
+      overflow: hidden;
+      padding-bottom: 30px
+  }
+
+  html[dir="rtl"] #ncomui-container .ncomui-align-content .sub-background {
+      background: transparent url('/static/ncomui/assets/sub-bg-rtl.gif') 1px 0 repeat-y
+  }
+
+  /* LNB */
+  #service-nav {
+      width: 180px;
+      margin: 0 auto 60px auto
+  }
+
+  #service-nav h1.category-title {
+      border-bottom: 2px solid #0590E5;
+      overflow: hidden;
+      margin-top: 40px;
+      margin-bottom: 35px
+  }
+
+  #service-nav h1.category-title>a {
+      font-size: 14px;
+      font-family: 'PFSquareSansProMedium';
+      color: #000;
+      margin-bottom: 8px;
+      display: block;
+      font-weight: bold
+  }
+
+  #service-nav h2.nav-group-title {
+      font-size: 12px;
+      font-family: 'PFSquareSansProMedium';
+      color: #5A5A5A;
+      margin-bottom: 8px;
+      display: block
+  }
+
+  html[lang^="ko"] #service-nav h1.category-title,
+  html[lang^="ko"] #service-nav h2.nav-group-title {
+      font-family: 'WebNanumGothic'
+  }
+
+  #service-nav div.nav-type-group {
+      margin-top: 36px
+  }
+
+  #service-nav ul.nav-list {
+      border-top: 1px solid #e1e1e1
+  }
+
+  #service-nav ul.nav-list>li {
+      border-bottom: 1px solid #e1e1e1;
+      text-indent: 10px
+  }
+
+  #service-nav ul.nav-list>li>a {
+      font-size: 12px;
+      color: #010101;
+      display: block;
+      width: 100%;
+      height: 100%;
+      line-height: 26px
+  }
+
+  #service-nav ul.nav-list>li ul.sub-list {
+      color: #737574
+  }
+
+  #service-nav ul.nav-list>li ul.sub-list li a {
+      font-size: 11px;
+      font-family: 'WebNanumGothic', Arial;
+      color: #737574;
+      line-height: 26px
+  }
+
+  #service-nav ul.nav-list li a.current {
+      background-color: #0590E5;
+      color: #fff;
+      border-bottom: 1px solid #fff;
+      border-top: 1px solid #fff
+  }
+
+  /* Font */
+  /*
+.ncomui-apps-group > span {font-family: 'PFSquareSansProBold','Arial','Helvetica'}
+html[lang^="zh"] .ncomui-apps-group > span,
+html[lang^="zh"] .ncomui-allshareplay > span {font-family:'Microsoft Yahei'; font-weight:bold} */
+  /* ê°œë³„ì„œë¹„ìŠ¤ : samsung apps TV showcase ì˜ì—­ */
+  .showcase-content-container {
+      z-index: 20 !important
+  }
+
+  /* ì ‘ê·¼ì„± ê³ ëŒ€ë¹„ ìž‘ì—… : 2013-03-20 */
+  .ncomui-location-nav a:hover,
+  .ncomui-location-nav a:focus {
+      color: #0051a0
+  }
+
+  .ncomui-global-nav a:hover,
+  .ncomui-global-nav a:focus {
+      color: #7acfff
+  }
+
+  /* allshareplay -> samsung Link ë¡œ ë³€ê²½ì— ë”°ë¥¸ íˆ´íŒì¶”ê°€ 2013-04-09 */
+  .ncomui-allshareplay {
+      *zoom: 1
+  }
+
+  .ncomui-allshareplay>span {
+      position: relative
+  }
+
+  .ncomui-allshareplay .new {
+      display: block;
+      padding-right: 15px;
+      background: url('/static/ncomui/assets/ncomui-gnb-sprites.png') no-repeat 100% -42px
+  }
+
+  .ncomui-allshareplay .new:hover+.aspTooltip,
+  .ncomui-allshareplay .new:focus+.aspTooltip {
+      display: block
+  }
+
+  html[dir="rtl"] .ncomui-allshareplay .new {
+      padding-right: 0;
+      padding-left: 15px;
+      background: url('/static/ncomui/assets/ncomui-gnb-sprites.png') no-repeat 0 -42px;
+      *zoom: 1
+  }
+
+  .ncomui-allshareplay .aspTooltip span {
+      position: absolute;
+      top: -7px;
+      left: 50%;
+      width: 12px;
+      height: 7px;
+      margin: 0 0 0 -7px !important;
+      background: url('/static/ncomui/assets/bg_ncomTooltip.png') no-repeat 0 0
+  }
+
+  html[dir="rtl"] .ncomui-allshareplay .aspTooltip span {
+      left: auto;
+      right: 50%;
+      margin: 0 -6px 0 0 !important
+  }
+
+  .ncomui-allshareplay .aspTooltip {
+      display: none;
+      position: absolute;
+      top: 28px;
+      right: -41px;
+      padding: 8px;
+      background: #fff;
+      border: 1px solid #c2c2c2;
+      font-family: 'Arial Unicode MS';
+      font-size: 12px;
+      font-weight: normal;
+      line-height: 1.2em;
+      color: #191919;
+      white-space: nowrap
+  }
+
+  html[dir="rtl"] .ncomui-allshareplay .aspTooltip {
+      right: 60px;
+      *right: 68px
+  }
+
+  html[lang^="ko"] .ncomui-allshareplay .aspTooltip {
+      font-family: 'WebNanumGothicExtraBold', NanumGothicExtraBold;
+      font-weight: normal
+  }
+
+  html[lang^="th-"] .ncomui-allshareplay .aspTooltip {
+      font-family: Arial, Helvetica, sans-serif
+  }
+
+  html[lang^="zh"] .ncomui-allshareplay .aspTooltip {
+      font-family: 'Microsoft Yahei'
+  }
+
+  html[lang^="ja-"] .ncomui-allshareplay .aspTooltip {
+      font-family: 'MS PGothic'
+  }
+
+  html[lang^="ar-"] .ncomui-allshareplay .aspTooltip {
+      font-family: 'Tahoma'
+  }
+
+  /* EUêµ­ê°€ ì¿ í‚¤ ìˆ˜ì§‘ ë™ì˜ 2013-04-12 */
+  #ncomui-cookie-notice {
+      background: #fff
+  }
+
+  .ncomui-cookie-notice {
+      position: relative;
+      width: 994px;
+      height: 16px;
+      margin: 0 auto;
+      padding: 6px 12px;
+      background: #d6d6d6;
+      vertical-align: top;
+      line-height: 1em
+  }
+
+  .ncomui-cookie-notice:after {
+      content: "";
+      display: block;
+      clear: both
+  }
+
+  .ncomui-cookie-notice .noti_txt {
+      float: left;
+      font-size: 12px;
+      font-family: 'arial';
+      color: #515151;
+      line-height: 1em
+  }
+
+  .ncomui-cookie-notice .noti_txt a {
+      text-decoration: underline;
+      color: #0c4da2
+  }
+
+  .ncomui-cookie-notice .closer {
+      position: absolute;
+      top: 7px;
+      right: 12px;
+      width: 12px;
+      height: 11px;
+      padding: 0;
+      background: none;
+      border: none;
+      vertical-align: middle;
+      line-height: 1em
+  }
+
+  html[dir="rtl"] .ncomui-cookie-notice .noti_txt {
+      float: right
+  }
+
+  html[dir="rtl"] .ncomui-cookie-notice .closer {
+      right: auto;
+      left: 12px
+  }
+
+  /* footer ì œì•ˆí•˜ê¸° 2013-04-15*/
+  html[lang="vi-VN"] body {
+      font-family: tahoma, sans-serif
+  }
+
+  #ncomui-suggest {
+      overflow: hidden;
+      width: 505px;
+      height: 560px;
+      margin: 0;
+      padding: 0;
+      font-family: 'AppleGothic', 'ì• í”Œê³ ë”•', 'WebNanumGothic', 'Arial', 'sans-serif'
+  }
+
+  html[lang="vi-VN"] #ncomui-suggest {
+      font-family: tahoma, sans-serif
+  }
+
+  #ncomui-suggest .pop_suj {
+      position: relative;
+      width: 505px
+  }
+
+  #ncomui-suggest .pop_suj .pop-body {
+      width: 444px;
+      padding: 26px 29px 43px 32px
+  }
+
+  #ncomui-suggest .pop_suj p {
+      font-size: 12px;
+      line-height: 18px;
+      color: #666
+  }
+
+  #ncomui-suggest .pop_suj p:first-child {
+      margin-bottom: 9px;
+      font-weight: bold;
+      font-size: 14px;
+      color: #3168a0
+  }
+
+  #ncomui-suggest .sj_cont {
+      width: 444px;
+      margin: 16px 0 30px 0;
+      padding: 21px 0 13px 0;
+      background: #eee
+  }
+
+  #ncomui-suggest dl {
+      width: 100%;
+      margin-bottom: 10px;
+      padding: 0 0 0 0
+  }
+
+  #ncomui-suggest dl:after {
+      content: "";
+      display: block;
+      clear: both
+  }
+
+  #ncomui-suggest dl select {
+      width: 365px;
+      height: 20px;
+      border: 1px solid #bdbdbd;
+      color: #666
+  }
+
+  #ncomui-suggest dl input,
+  #ncomui-suggest dl textarea {
+      width: 358px;
+      height: 20px;
+      padding-left: 5px;
+      border: 1px solid #bdbdbd;
+      color: #666
+  }
+
+  #ncomui-suggest dl textarea {
+      height: 98px;
+      width: 358px;
+      padding-left: 5px
+  }
+
+  #ncomui-suggest dl input[type="file"] {
+      width: 363px;
+      height: auto;
+      min-height: 20px;
+      padding: 0;
+      background: #fff
+  }
+
+  #ncomui-suggest dt {
+      position: relative;
+      top: 4px;
+      float: left;
+      width: 64px;
+      font-size: 12px;
+      text-align: center;
+      white-space: normal;
+      word-break: break-all;
+      color: #666
+  }
+
+  #ncomui-suggest dd {
+      float: right;
+      width: 378px
+  }
+
+  #ncomui-suggest .require_noti {
+      display: block;
+      padding: 5px 30px;
+      font-size: 11px;
+      color: #f00;
+      font-style: normal
+  }
+
+  #ncomui-suggest .require {
+      color: #f00
+  }
+
+  #ncomui-suggest .require em {
+      position: absolute;
+      top: -500px;
+      left: 0;
+      font-size: 0;
+      line-height: 0
+  }
+
+  #ncomui-suggest .attach .limit {
+      margin: 5px 0;
+      font-size: 11px;
+      line-height: 14px
+  }
+
+  #ncomui-suggest .attach .limit span {
+      display: block
+  }
+
+  #ncomui-suggest .attach .warning {
+      display: block;
+      padding-top: 10px
+  }
+
+  #ncomui-suggest .attach .warning strong {
+      display: none;
+      font-size: 11px;
+      font-weight: normal;
+      color: red
+  }
+
+  #ncomui-suggest .fileError input {
+      border: 1px solid red !important
+  }
+
+  #ncomui-suggest .fileError .warning strong {
+      display: inline
+  }
+
+  html[lang="ko"] #ncomui-suggest .require_noti {
+      color: #ca2b00
+  }
+
+  html[lang="ko"] #ncomui-suggest .require {
+      color: #ca2b00
+  }
+
+  #ncomui-suggest .pop_suj02 {
+      position: relative;
+      width: 400px;
+      margin: 120px auto 0
+  }
+
+  #ncomui-suggest .pop_suj02 p {
+      margin-bottom: 32px;
+      color: #3168a0;
+      font-size: 12px;
+      line-height: 18px;
+      font-weight: bold;
+      text-align: center
+  }
+
+  #ncomui-suggest .pop_suj02 p a {
+      font-weight: normal
+  }
+
+  #ncomui-suggest .pop_suj02 .pop-body {
+      width: 100%;
+      padding: 54px 0 16px 0
+  }
+
+  #ncomui-suggest .pop_suj03 {
+      position: relative;
+      width: 300px;
+      margin: 120px auto 0
+  }
+
+  #ncomui-suggest .pop_suj03 p {
+      margin-bottom: 32px;
+      color: #666;
+      font-size: 12px;
+      line-height: 18px;
+      text-align: center
+  }
+
+  #ncomui-suggest .pop_suj03 p:first-child {
+      margin-bottom: 0;
+      font-weight: bold;
+      color: #3168a0
+  }
+
+  #ncomui-suggest .pop_suj03 .pop-body {
+      width: 100%;
+      padding: 36px 0 4px
+  }
+
+  #ncomui-suggest .pop_suj03 .mb {
+      margin-bottom: 21px !important
+  }
+
+  #ncomui-suggest .btn {
+      width: auto;
+      margin: 0 auto;
+      text-align: center;
+      *zoom: 1
+  }
+
+  #ncomui-suggest .btn:after {
+      content: "";
+      display: block;
+      clear: both
+  }
+
+  #ncomui-suggest .btn-blue02 {
+      background: url("/static/ncomui/assets/btn_blue02_right.png") no-repeat scroll right top transparent;
+      padding: 0 2px 0 0
+  }
+
+  #ncomui-suggest .btn-blue02,
+  #ncomui-suggest .btn-blue02 a {
+      color: #fff;
+      display: inline-block;
+      font-size: 11px;
+      height: 33px;
+      text-align: center;
+      vertical-align: top
+  }
+
+  #ncomui-suggest .btn-blue02 a {
+      background: url("/static/ncomui/assets/btn_blue02_left.png") no-repeat scroll left top transparent;
+      display: table-cell;
+      padding: 0 31px 0 33px;
+      .padding-top: 6px;
+      vertical-align: middle
+  }
+
+  #ncomui-suggest .btn-gray03 {
+      background: url("/static/ncomui/assets/btn_gray03_right.png") no-repeat scroll right top transparent;
+      padding: 0 2px 0 0
+  }
+
+  #ncomui-suggest .btn-gray03,
+  #ncomui-suggest .btn-gray03 a {
+      color: #5C6166;
+      display: inline-block;
+      font-size: 11px;
+      height: 33px;
+      text-align: center;
+      vertical-align: top
+  }
+
+  #ncomui-suggest .btn-gray03 a {
+      background: url("/static/ncomui/assets/btn_gray03_left.png") no-repeat scroll left top transparent;
+      display: table-cell;
+      padding: 0 31px 0 33px;
+      .padding-top: 6px;
+      vertical-align: middle
+  }
+
+  html[dir="rtl"] #ncomui-suggest dt {
+      float: right
+  }
+
+  html[dir="rtl"] #ncomui-suggest dd {
+      float: left
+  }
+
+  /* ëª¨ë°”ì¼ íƒœë¸”ë¦¿ ì ‘ì†ì‹œ, í•˜ë‹¨ ëª¨ë°”ì¼ë²„ì „ìœ¼ë¡œ ë³´ê¸° ì¶œë ¥ 2013-04-25 */
+  #view_mobile {
+      width: 100%;
+      min-width: 984px;
+      height: 76px;
+      margin: 0 auto;
+      padding-bottom: 35px;
+      background: #000;
+      border-top: 2px solid #c7c7c7;
+      z-index: 9999
+  }
+
+  #view_mobile a {
+      display: block;
+      background-color: #fff;
+      border-bottom: 2px solid #c7c7c7;
+      text-align: center
+  }
+
+  #view_mobile span {
+      display: inline-block;
+      padding: 0 20px 0;
+      font-size: 30px;
+      font-weight: bold;
+      color: #353535;
+      line-height: 76px;
+      background: url('/static/ncomui/assets/bl_view_mobile.png') no-repeat 100% 14px
+  }
+
+  html[dir="rtl"] #view_mobile span {
+      background-position: 0 -37px
+  }
+
+  /* gnb aboutun ì¶”ê°€: 2013.05.14 */
+  html[lang^="ko"] .ncomui-apps-group>span {
+      width: auto
+  }
+
+  html[lang^="ko"] .ncomui-global-nav>ul>li>span {
+      font-family: 'WebNanumGothic'
+  }
+
+  html[dir="rtl"] .ncomui-global-nav>ul>.ncomui-aboutus {
+      background-position: 100% 100%
+  }
+
+  html[dir="rtl"] .ncomui-global-nav>ul>.ncomui-aboutus>span {
+      margin-left: 0;
+      margin-right: 25px;
+      right: auto;
+      left: 0
+  }
+
+  /* 0520 ê°œì¸ì •ë³´ì²˜ë¦¬,ì·¨ê¸‰ë°©ì¹¨ í°íŠ¸ìƒ‰ ë³€ê²½(secì™€ ë™ì¼í•˜ê²Œë³€ê²½) jira */
+  html[lang^="ko"] .ncomui-privacy a,
+  html[lang^="ko"] .ncomui-privacy-handle a {
+      color: #ff6a6c
+  }
+
+  /* 1002 ì´ëž€ gnb í°íŠ¸ìˆ˜ì • */
+  /* Accessvility navigation [cnswa2013] 130821 ljj - ë°”ë¡œê°€ê¸° ë©”ë‰´ style ê³µí†µ ì ìš©*/
+  #accNav {
+      position: absolute;
+      top: 0;
+      left: 0;
+      z-index: 500;
+      width: 100%;
+      height: 0
+  }
+
+  #accNav p,
+  #accNav ul,
+  #accNav ul li {
+      height: 0
+  }
+
+  #accNav p a {
+      position: absolute;
+      left: 0;
+      top: 0;
+      display: block;
+      overflow: hidden;
+      width: 1px;
+      height: 1px;
+      margin-left: -1px;
+      margin-bottom: -1px;
+      text-align: center;
+      color: #000;
+      white-space: nowrap;
+      font-weight: bold;
+      font-size: 14px
+  }
+
+  #accNav p a:focus,
+  #accNav p a:hover,
+  #accNav p a:active {
+      width: 100%;
+      height: auto;
+      padding: 10px 0;
+      background: #0c4da2;
+      color: #fff;
+      z-index: 1000
+  }
+
+  .blind {
+      position: absolute;
+      visibility: hidden;
+      font=size: 0;
+      line-height: 0;
+      width: 0;
+      height: 0
+  }
+
+  /* 1118 ë¡œê·¸ì¸ì •ë³´ - ë©”ì¼,í°ë²ˆí˜¸ ë‘˜ë‹¤ ìžˆëŠ” ê²½ìš° */
+  #SSProfilePop .pp-phone {
+      line-height: 1.6em
+  }
+
+  #SSProfilePop .pp-phone {
+      margin: 0 0 3px;
+      color: #3168a0;
+      line-height: 1.2em
+  }
+
+  #SSProfilePop .pp-phone span {
+      display: block;
+      width: 172px;
+      overflow: hidden;
+      white-space: nowrap;
+      text-overflow: ellipsis;
+      line-height: 1.6em
+  }
+
+  #SSProfilePop.all_info {
+      width: 292px;
+      height: 190px;
+      background: url('/static/ncomui/assets/bg_all_info.png') no-repeat -2px 1px
+  }
+
+  #SSProfilePop.all_info .floatl a {
+      margin-top: 36px
+  }
+
+  #SSProfilePop.all_info .pp-mail {
+      margin-bottom: 0
+  }
+
+  #SSProfilePop.all_info .pp-phone {
+      margin-bottom: 5px;
+      color: #757575
+  }
+
+  #SSProfilePop.all_phone {
+      left: -65px
+  }
+
+  /* 1119 WA ë§ˆí¬ */
+  .ncomui-wa-mark {
+      position: absolute;
+      right: 57px;
+      top: 20px;
+      height: 18px;
+      padding-left: 48px;
+      padding-top: 7px;
+      background: url('/static/ncomui/assets/ico_wa.png') no-repeat left top;
+      font-size: 12px;
+      color: #dddedf;
+      letter-spacing: -1px;
+      font-family: 'WebNanumGothic'
+  }
+
+  /*í”„ë¡œí•„ ì´ë¯¸ì§€*/
+  #image-pop {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 500;
+      font-family: 'WebNanumGothic', 'arial', sans-serif;
+  }
+
+  #image-pop .layer-pop {
+      position: relative;
+      display: block;
+      width: 502px;
+      margin: 0 auto;
+      left: auto;
+      top: auto
+  }
+
+  #image-pop .pop-head {
+      background: #494d55;
+      height: auto;
+      padding: 12px 25px 10px;
+      height: auto !important
+  }
+
+  #image-pop .pop-head h1 {
+      font-family: 'WebNanumGothic';
+      font-size: 13px;
+      color: #fff
+  }
+
+  #image-pop .closePop {
+      position: absolute;
+      top: 11px;
+      right: 11px
+  }
+
+  #image-pop .closePop img {
+      width: 13px;
+      height: 13px
+  }
+
+  #image-pop .profile-pop {
+      width: 322px;
+      margin-top: 170px;
+  }
+
+  #image-pop .profile-pop .pop-inner {
+      position: relative;
+      border-left: 1px solid #888;
+      border-right: 1px solid #888;
+      border-bottom: 1px solid #888
+  }
+
+  #image-pop .profile-pop .image-register {
+      height: 136px;
+      padding: 104px 0 0 0;
+      background: #f1f3f3 url('/static/ncomui/assets/profile_image01.gif') no-repeat 136px 42px
+  }
+
+  #image-pop .profile-pop .image-register p {
+      color: #333;
+      font-family: 'WebNanumGothic';
+      font-size: 13px;
+      text-align: center;
+      line-height: 18px;
+  }
+
+  #image-pop .profile-pop .image-change {
+      height: 240px;
+      padding: 0;
+      background: #fefefe;
+      text-align: center;
+      overflow: hidden
+  }
+
+  #image-pop .profile-pop .image-change img {
+      max-height: 240px;
+      max-width: 320px
+  }
+
+  #image-pop .profile-pop .btn-image {
+      display: block;
+      width: 74px;
+      padding: 6px 0 7px;
+      background: #47617d;
+      color: #fff;
+      font-family: 'WebNanumGothicBold';
+      font-size: 12px;
+      text-align: center
+  }
+
+  #image-pop .profile-pop .image_file {
+      position: absolute;
+      left: 124px;
+      bottom: 10px;
+      width: 74px;
+      height: 25px;
+      overflow: hidden
+  }
+
+  #image-pop .profile-pop .image_file:hover .btn-image {
+      background: #627890
+  }
+
+  #image-pop .profile-pop .picmodify {
+      position: absolute;
+      top: 0;
+      left: -74px;
+      width: 148px;
+      height: 25px;
+      cursor: pointer;
+      filter: alpha(opacity=0);
+      opacity: 0;
+  }
+
+  .ncomui-location-nav li.ncomui-contentclub {
+      margin: 8px 0;
+      padding-right: 0
+  }
+
+  .ncomui-location-nav li.ncomui-contentclub a {
+      padding: 1px 10px;
+      border: 1px solid #6a9bd2;
+      color: #666
+  }
+
+  .ncomui-location-nav li.ncomui-contentclub a:hover {
+      background: #1d77cf;
+      color: #ffffff
+  }
+
+  html[lang="ko"] .ncomui-global-nav>ul>li {
+      margin: 0 13px
+  }
+
+  html[lang="ko"] .ncomui-global-nav>ul>li:first-child {
+      margin-left: 0
+  }

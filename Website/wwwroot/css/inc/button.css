@@ -1,0 +1,123 @@
+@charset "utf-8"; 
+/* Jeong Chan Myeong(dece24@gmail.com) */
+
+
+/* Button */
+
+.button,
+.button *{ position:relative; margin:0; padding:0; display:inline-block; text-decoration:none !important; border:0; font-size:12px; font-family:Tahoma, Sans-serif; white-space:nowrap; vertical-align:top; overflow:visible; cursor:pointer; _cursor:hand; }
+
+.button.blue,
+.button.white,
+.button.gray { background-position:left top; padding-left:4px; }
+
+.button.blue *,
+.button.white *,
+.button.gray *{ padding:0 20px 0 16px; background-position:right top; font-size:12px;}
+
+.button.signBtn { background-position:left 0; font-size:14px;}
+.button.signBtn *{ background-position:right 0; font-size:14px; }
+
+
+.button.blue, .button.blue *{ height:30px; background-image:url('/web/20200604221844im_/https://account.samsung.com/images/common/button/btn_blue_type.gif'); color:#fff; }
+.button.white, .button.white *{ height:30px; background-image:url('/web/20200604221844im_/https://account.samsung.com/images/common/button/btn_white_type.gif'); color:#356096;}
+.button.gray, .button.gray *{ height:30px; background-image:url('/web/20200604221844im_/https://account.samsung.com/images/common/button/btn_gray_type.gif'); color:#555;}
+.button.signBtn, .button.signBtn *{ width:142px; height:31px; background-image:url('/web/20200604221844im_/https://account.samsung.com/images/common/button/btn_login_conv_142.gif'); color:#fff; }
+
+
+/* change */
+.btnChange button,
+.btnChange input { position:relative; display:-moz-inline-box; display:inline-block; font-family:Arial; white-space:nowrap; overflow:visible; width:60px; height:20px; margin-top:-3px; padding:2px 0 3px 0; border:1px solid #5f7ba0; font-size:11px; vertical-align:top; background-color:#c1d3ed; color:#000; cursor:pointer;}
+*:first-child+html .btnChange input { top:0; padding:1px 0 3px 0; }
+
+.btnChange *:hover,
+.btnChange *:active,
+.btnChange *:focus{ color:#000;  }
+
+
+/* Button Text Strong */
+.button.strong * { font-weight:bold !important;}
+
+
+/* area */
+.btnStepArea { text-align:center; }
+.button.ie6Top { _top:3px;}
+
+
+
+/* Button Reset
+.button,
+.button a,
+.button button,
+.button input { position:relative; margin:0; display:-moz-inline-stack; display:inline-block; text-decoration:none !important; border:0; font-size:14px !important; font-family:Arial; white-space:nowrap; overflow:visible; }
+.button { height:30px; padding:0; vertical-align:middle; margin-right:2px; background-position:left bottom; _height:27px; }
+.button a,
+.button button,
+.button input{ left:2px; vertical-align:top; cursor:pointer;}
+
+.button a,
+.button button,
+.button input { height:30px; padding:0 10px 0 8px; font-size:14px !important; line-height:30px; background-position:right top; _line-height:20px; _background-position:0;}
+
+.button *:hover,
+.button *:active,
+.button *:focus{ color:#fff;}
+
+.button.blue,
+.button.blue a,
+.button.blue button,
+.button.blue input { background-image:url('/web/20200604221844im_/https://account.samsung.com/images/common/button/btn_blue_type.gif'); color:#fff; _color:#fff; }
+.button.blue *:hover,
+.button.blue *:active,
+.button.blue *:focus{ color:#fff; _color:#fff;;}
+
+.button.gray,
+.button.gray a,
+.button.gray button,
+.button.gray input { background-image:url('/web/20200604221844im_/https://account.samsung.com/images/common/button/btn_gray_type.gif'); color:#555;}
+.button.gray *:hover,
+.button.gray *:active,
+.button.gray *:focus{ color:#555;}
+
+.button.white,
+.button.white a,
+.button.white button,
+.button.white input { background-image:url('/web/20200604221844im_/https://account.samsung.com/images/common/button/btn_white_type.gif'); color:#356096;}
+.button.white *:hover,
+.button.white *:active,
+.button.white *:focus{ color:#356096;}
+
+.button.signBtn a,
+.button.signBtn button,
+.button.signBtn input { width:101px;  height:30px; margin:0; padding:0; font-size:14px; line-height:30px; left:0; vertical-align:top; }
+
+.button.signBtn,
+.button.signBtn a,
+.button.signBtn button,
+.button.signBtn input { background-image:url('/web/20200604221844im_/https://account.samsung.com/images/common/button/btn_login_conv.gif'); color:#fff; }
+.button.signBtn *:hover,
+.button.signBtn *:active,
+.button.signBtn *:focus{ color:#fff;}*/
+
+
+
+/*
+     FILE ARCHIVED ON 22:18:44 Jun 04, 2020 AND RETRIEVED FROM THE
+     INTERNET ARCHIVE ON 07:42:58 Jul 10, 2026.
+     JAVASCRIPT APPENDED BY WAYBACK MACHINE, COPYRIGHT INTERNET ARCHIVE.
+
+     ALL OTHER CONTENT MAY ALSO BE PROTECTED BY COPYRIGHT (17 U.S.C.
+     SECTION 108(a)(3)).
+*/
+/*
+playback timings (ms):
+  captures_list: 0.559
+  exclusion.robots: 0.05
+  exclusion.robots.policy: 0.039
+  esindex: 0.009
+  cdx.remote: 7.078
+  LoadShardBlock: 354.766 (3)
+  PetaboxLoader3.datanode: 316.102 (4)
+  PetaboxLoader3.resolve: 51.655 (2)
+  load_resource: 43.526
+*/
